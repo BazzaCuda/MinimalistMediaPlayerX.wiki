@@ -64,9 +64,12 @@ Currently, each of these .seg files will remain on disk for you to delete manual
 
 **DISCLAIMER**
 
-**ALWAYS**, and I mean always! check that your output file matches the edits you wanted to make, before you delete the original file. You can always reopen the timeline and adjust your edits. If you are familiar with FFMPEG, you also have the option of adjusting the FFMPEG command lines recorded in the .log file, to adjust how FFMPEG operates on your media file. 
+**ALWAYS**, and I mean always! check that your output file matches the edits you wanted to make, before you delete the original file. You can always reopen the timeline and adjust your edits. If you are familiar with FFMPEG, you also have the option of examining the FFMPEG command lines recorded in the .log file, and then manually running the commands to adjust how FFMPEG operates on your media file.
+ 
+_**Neither myself nor the FFMPEG developers will be held responsible if you delete your original file prematurely.**_
 
 **Credits**
+
 The timeline editing facility was inspired by the excellent [LosslessCut](https://github.com/mifi/lossless-cut). It is not my intention to implement all the features that LosslessCut provides. However, there are many standard video and audio formats that the internal player in LosslessCut does not support, requiring LosslessCut to convert them to a supported format before editing can begin. Because **Minimalist Media Player** uses MPV to play media files, I have yet to find any audio or video format that it cannot play.
 
 
