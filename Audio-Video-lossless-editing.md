@@ -66,7 +66,7 @@ Each segment in your timeline is exported to a separate segment file, with the i
 ![exportjoin](https://github.com/BazzaCuda/MinimalistMediaPlayerX/assets/22550919/4d3b3ea1-66d3-4599-9926-250bd96f8eab)
 
 
-Currently, each of these segment files will remain on disk for you to delete manually. If you repeat the export, they will be overwritten, as will the output file. A future release of **Minimalist Media Player** will give you the option to delete the segment files if the join is completed successfully.
+Currently, each of these segment files will remain on disk for you to delete manually. If you repeat the export, they will be overwritten, as will the output file. A future release of **Minimalist Media Player** will give you the option to delete the segment files if the join is completed successfully. _There will never be the option to automatically delete the original media file being edited._
 
 If the export of a particular segment fails...
 
