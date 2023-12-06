@@ -34,7 +34,7 @@ The vertical cursor
 
 **C**: **C**ut the segment under the vertical cursor into two segments.
 
-**Ctrl-C**: **C**ut the segment under the vertical cursor into two segments and automatically mark the lefthand segment as deleted. This is very useful for finding the section of the segment you want to include and discarding everything that preceeds it.
+**Ctrl-C**: **C**ut the segment under the vertical cursor into two segments and automatically mark the lefthand segment as deleted. This is very useful for finding the section of the segment you want to include and discarding everything that precedes it.
 
 **I**: create an **I**n  point. Currently, this can only be done when there is just one segment for the entire media file. Find the point at which you want your edited media file to start and press **I**.
 
