@@ -20,9 +20,9 @@ Every change you make to the timeline is immediately saved to disk in a .mmp fil
 
 **Keyboard and Mouse Controls**
 
-All the keyboard controls of the main media display are available to control the media file as usual except for those keys used to control the timeline which override their corresponding usual key function.
+All the keyboard controls of the main media display are available to control the media file as usual except for those keys used to control the timeline. These will override their corresponding normal key function.
 
-The vertical cursor shows the current position within the media file. This can be grabbed with the mouse and moved to reposition the audo/video file. Alternatively, the usual tabbing functions and playback functions can be used to set the position of the media file.
+The vertical cursor shows the current position within the media file. This can be grabbed with the mouse and moved to reposition the audo/video file. Alternatively, the usual tabbing functions and playback functions can be used to set the position of the media file. The progress bar can also be clicked or ctrl-clicked or Numlock ON-clicked to reposition the playback position and the cursor.
 
 **Ctrl-Z** Undo the previous action.
 
