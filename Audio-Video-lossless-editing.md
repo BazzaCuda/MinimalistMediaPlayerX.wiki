@@ -58,9 +58,13 @@ If a media file contains chapter information (and no current .mmp file exists fo
 
 **Minimalist Media Player** uses FFMPEG to carry out the actual creation of your edited media file. FFMPEG will determine the start and end of each segment according to the keyframes in the original media file, so they are unlikely to correspond exactly to your cut points. Consequently, if you have two adjacent segments with no intervening eXcluded segment, there is likely to be some overlap (duplicated frames and audio) in the resultant file. The only way to have no overlaps at all is to either export only one segment (which may be the entire media file) or to have gaps in the timeline. If you need exact cutting of clips down to the frame level, you will need to use a standard high-end video editor. This is not the purpose of the timeline editing functions in **Minimalist Media Player** which is to provide quick-cut editing of the source file.
 
-Each segment in you timeline is exported to a .seg file. All the segments are then joined into the resulting output file.
+Each segment in your timeline is exported to a segment file, with the individual segment files listed in a .seg file. All the segments are then joined into the resulting output file.
 
-Currently, each of these .seg files will remain on disk for you to delete manually. If you repeat the export, they will be overwritten, as will the output file. A future release of **Minimalist Media Player** will give you the option of delete the .seg files if the join is completed successfully.
+![exportseg](https://github.com/BazzaCuda/MinimalistMediaPlayerX/assets/22550919/aa2e646b-f3e1-4a21-b547-15ab94605e4e)
+![exportjoin](https://github.com/BazzaCuda/MinimalistMediaPlayerX/assets/22550919/4d3b3ea1-66d3-4599-9926-250bd96f8eab)
+
+
+Currently, each of these segment files will remain on disk for you to delete manually. If you repeat the export, they will be overwritten, as will the output file. A future release of **Minimalist Media Player** will give you the option to delete the segment files if the join is completed successfully.
 
 **DISCLAIMER**
 
