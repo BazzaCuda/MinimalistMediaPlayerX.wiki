@@ -14,7 +14,7 @@ If fact, if all you want to do is remove particular streams from your file, you 
 
 As some segments can be too small for their full details to be displayed on the timeline, the side panel duplicates the segment information with some additional information about segment duration.
 
-Clicking timecode display will switch it between displaying just seconds (to correspond to the start and end diplays on each segment) to displaying the seconds as HH:MM:SS
+Clicking the timecode display will switch it between displaying just seconds (to correspond to the start and end displays on each segment) to displaying the seconds as HH:MM:SS
 
 Every change you make to the timeline is immediately saved to disk in a .mmp file named after the media file. If you switch to another media file and then return to a previous one, your most recent editing timeline will be loaded from the .mmp file. In switching to a new media file, however, you will wipe the list of changes for the Undo/Redo operations.
 
