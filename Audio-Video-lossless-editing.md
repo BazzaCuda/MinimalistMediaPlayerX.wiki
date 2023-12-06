@@ -38,7 +38,7 @@ The vertical cursor shows the current position within the media file. This can b
 
 For the remaining operations you must select a segment by clicking it.
 
-**X**: e**X**clude (i.e. delete) the segment from the output file. The trashcan icon will be displayed on all such segments to easily see which segments will included or excluded from the output file. Note that eXcluded segments can still be **C**ut in two and operated on.
+**X**: e**X**clude (i.e. delete) the segment from the output file. The trashcan icon will be displayed on all such segments to easily see which segments will be included or excluded from the output file. Note that eXcluded segments can still be **C**ut in two and operated on.
 
 **R**: **R**estore an excluded/deleted segment.
 
