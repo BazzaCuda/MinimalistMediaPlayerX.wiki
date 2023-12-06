@@ -52,7 +52,7 @@ For the remaining operations you must select a segment by clicking it.
 
 **Chapters**
 
-If a media file contains chapter information (and no current .mmp file exists for the media file), segments will be automatically created from the start and end times of the chapters. Each segment will display its chapter's title. The titles are not currently saved to the .mmp file.
+If a media file contains chapter information (and no current .mmp file exists for the media file), segments will be automatically created from the start and end times of the chapters. Each segment will display its chapter's title. The titles are not currently saved to the .mmp file. A future version will make this chapter import optional.
 
 **Exporting to a new media file**
 
