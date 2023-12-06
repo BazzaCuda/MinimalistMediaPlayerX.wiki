@@ -12,7 +12,7 @@ Video files, especially movies, often contain multiple streams with all the soun
 
 If fact, if all you want to do is remove particular streams from your file, you can open the timeline editing window (Ctrl-E), deselect the streams you don't want, and click "Export". An exact copy of your media file will be created, minus the streams you deselected. Your original media file is always left intact.
 
-As some segments can be too small for their full details to be displayed on the timeline, the side panel duplicates the segment information.
+As some segments can be too small for their full details to be displayed on the timeline, the side panel duplicates the segment information with some additional information about segment duration.
 
 Clicking timecode display will switch it between displaying just seconds (to correspond to the start and end diplays on each segment) to displaying the seconds as HH:MM:SS
 
@@ -23,8 +23,45 @@ All the keyboard controls of the main media display are available to control the
 
 The vertical cursor shows the current position within the media file. This can be grabbed with the mouse and moved to reposition the audo/video file. Alternatively, the usual tabbing functions and playback functions can be used to set the position of the media file.
 
+**Ctrl-Z** Undo the previous action.
+
+**Ctrl-Y** Redo the previously undone action.
+
 **C**: **C**ut the segment under the vertical cursor into two segments.
+
 **Ctrl-C**: **C**ut the segment under the vertical cursor into two segments and automatically mark the lefthand segment as deleted. This is very useful for finding the section of the segment you want to include and discarding everything that preceeds it.
+
+**I**: create an **I**n  point. Currently, this can only be done when there is just one segment for the entire media file. Find the point at which you want your edited media file to start and press **I**.
+
+**O**: create an **O**ut point. Currently, this can only be done when there are either just one or two segments for the entire media file. Find the point at which you want your edited media to end and press **O**. If you want both and In point and an Out point, you must set the In point first.
+
+For the remaining operations you must select a segment by clicking it.
+
+**X**: e**X**clude (i.e. delete) the segment from the output file. The trashcan icon will be displayed on all such segments to easily see which segments will included or excluded from the output file. Note that eXcluded segments can still be **C**ut in two and operated on.
+
+**R**: **R**estore an excluded/deleted segment.
+
+**M**: **M**erge the segment with the segment to its right.
+
+**N**: **M**erge the segment with the segment to its left.
+
+**S**: **S**horten the selected segment by one second. This operation cannot be performed on the final segment - to shorten the final segment, lengthen the penultimate segment.
+
+**L**: **L**engthen the selected segment by one second. This operation cannot be performed on the final segment - to lengthen the final segment, shorten the penultimate segment.
+
+**Chapters**
+
+If a media file contains chapter information (and no current .mmp file exists for the media file), segments will be automatically created from the start and end times of the chapters. Each segment will display its chapter's title. The titles are not currently saved to the .mmp file.
+
+**Exporting to a new media file**
+**Minimalist Media Player** uses FFMPEG to carry out the actual creation of your edited media file. FFMPEG will determine the start and end of each segment according the keyframes in the original media file. Consequently, if you have two adjacent segments with no intervening eXcluded segment, there is likely to be some overlap (duplicated frames and audio) in the resultant file. The only way to have no overlaps at all is to either export only one segment (which may be the entire media file) or to have gaps in the timeline. If you need exact cutting of clips down to the frame level, you will need to use a standard high-end video editor. This is not the purpose of the timeline editing functions in **Minimalist Media Player** which is to provide quick-cut editing of the source file. 
+
+**Credits**
+The timeline editing facility was inspired by 
+
+
+
+
 
 
 
