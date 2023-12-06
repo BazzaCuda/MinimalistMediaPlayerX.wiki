@@ -36,7 +36,7 @@ The vertical cursor shows the current position within the media file. This can b
 
 **I**: create an **I**n  point. Currently, this can only be done when there is just one segment for the entire media file. Find the point at which you want your edited media file to start and press **I**.
 
-**O**: create an **O**ut point. Currently, this can only be done when there are either just one or two segments for the entire media file. Find the point at which you want your edited media to end and press **O**. If you want both and In point and an Out point, you must set the In point first.
+**O**: create an **O**ut point. Currently, this can only be done when there is either just one or two segments for the entire media file. Find the point at which you want your edited media to end and press **O**. If you want both and In point and an Out point, you must set the In point first.
 
 For the remaining operations you must select a segment by clicking it.
 
