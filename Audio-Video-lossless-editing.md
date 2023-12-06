@@ -54,10 +54,19 @@ For the remaining operations you must select a segment by clicking it.
 If a media file contains chapter information (and no current .mmp file exists for the media file), segments will be automatically created from the start and end times of the chapters. Each segment will display its chapter's title. The titles are not currently saved to the .mmp file.
 
 **Exporting to a new media file**
-**Minimalist Media Player** uses FFMPEG to carry out the actual creation of your edited media file. FFMPEG will determine the start and end of each segment according the keyframes in the original media file. Consequently, if you have two adjacent segments with no intervening eXcluded segment, there is likely to be some overlap (duplicated frames and audio) in the resultant file. The only way to have no overlaps at all is to either export only one segment (which may be the entire media file) or to have gaps in the timeline. If you need exact cutting of clips down to the frame level, you will need to use a standard high-end video editor. This is not the purpose of the timeline editing functions in **Minimalist Media Player** which is to provide quick-cut editing of the source file. 
+
+**Minimalist Media Player** uses FFMPEG to carry out the actual creation of your edited media file. FFMPEG will determine the start and end of each segment according to the keyframes in the original media file, so they are unlikely to correspond exactly to your cut points. Consequently, if you have two adjacent segments with no intervening eXcluded segment, there is likely to be some overlap (duplicated frames and audio) in the resultant file. The only way to have no overlaps at all is to either export only one segment (which may be the entire media file) or to have gaps in the timeline. If you need exact cutting of clips down to the frame level, you will need to use a standard high-end video editor. This is not the purpose of the timeline editing functions in **Minimalist Media Player** which is to provide quick-cut editing of the source file.
+
+Each segment in you timeline is exported to a .seg file. All the segments are then joined into the resulting output file.
+
+Currently, each of these .seg files will remain on disk for you to delete manually. If you repeat the export, they will be overwritten, as will the output file. A future release of **Minimalist Media Player** will give you the option of delete the .seg files if the join is completed successfully.
+
+**DISCLAIMER**
+
+**ALWAYS**, and I mean always! check that your output file matches the edits you wanted to make, before you delete the original file. You can always reopen the timeline and adjust your edits. If you are familiar with FFMPEG, you also have the option of adjusting the FFMPEG command lines recorded in the .log file, to adjust how FFMPEG operates on your media file. 
 
 **Credits**
-The timeline editing facility was inspired by 
+The timeline editing facility was inspired by the excellent [LosslessCut](https://github.com/mifi/lossless-cut). It is not my intention to implement all the features that LosslessCut provides. However, there are many standard video and audio formats that the internal player in LosslessCut does not support, requiring LosslessCut to convert them to a supported format before editing can begin. Because **Minimalist Media Player** uses MPV to play media files, I have yet to find any audio or video format that it cannot play.
 
 
 
