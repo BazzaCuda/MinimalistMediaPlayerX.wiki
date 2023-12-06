@@ -70,7 +70,7 @@ _**Neither myself nor the FFMPEG developers will be held responsible if you dele
 
 **Credits**
 
-The timeline editing facility was inspired by the excellent [LosslessCut](https://github.com/mifi/lossless-cut). It is not my intention to implement all the features that LosslessCut provides. However, there are many standard video and audio formats that the internal player in LosslessCut does not support, requiring LosslessCut to convert them to a supported format before editing can begin. Because **Minimalist Media Player** uses MPV to play media files, I have yet to find any audio or video format that it cannot play.
+The timeline editing facility was inspired by the excellent [LosslessCut](https://github.com/mifi/lossless-cut). It is not my intention to implement all the features that LosslessCut provides. However, there are many standard video and audio formats that the internal [html5?] player in LosslessCut does not support, requiring LosslessCut to convert them to a supported format before editing can begin. Because **Minimalist Media Player** uses MPV to play media files, I have yet to find any audio or video format that it cannot play. Consequently, for the standard editing functions, **Minimalist Media Player** has distinct advantages over LosslessCut. Both use FFMPEG to do the actual editing.
 
 
 
