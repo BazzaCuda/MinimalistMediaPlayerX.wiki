@@ -40,6 +40,8 @@ For the remaining operations you must select a segment by clicking it.
 
 **X**: e**X**clude (i.e. delete) the segment from the output file. The trashcan icon will be displayed on all such segments to easily see which segments will be included or excluded from the output file. Note that eXcluded segments can still be **C**ut in two and operated on. In that case, the lefthand segment of the two will still be marked as deleted, while the righthand one will not. You may of course alter this if you wish.
 
+_N.B. Because X usually eXits the app, if you have the timeline open, you can exit the app by either using the ESCape key or by pressing Ctrl-0, which closes all running instances of the app._
+
 **R**: **R**estore an excluded/deleted segment.
 
 **M**: **M**erge the segment with the segment to its right.
@@ -65,6 +67,12 @@ Each segment in your timeline is exported to a separate segment file, with the i
 
 
 Currently, each of these segment files will remain on disk for you to delete manually. If you repeat the export, they will be overwritten, as will the output file. A future release of **Minimalist Media Player** will give you the option to delete the segment files if the join is completed successfully.
+
+If the export of a particular segment fails...
+
+![exportfail](https://github.com/BazzaCuda/MinimalistMediaPlayerX/assets/22550919/22bb88ef-45fe-4e4d-aa98-2592077998a7)
+
+...you will be given the option to ignore the error and continue with the next segment. Alternatively, if you click "Rerun", the app will open a command line window and rerun the FFMPEG command so that you can view the FFMPEG errors directly.
 
 **DISCLAIMER**
 
