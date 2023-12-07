@@ -20,7 +20,7 @@ Clicking the timecode display will switch it between displaying just seconds (to
 
 Every change you make to the timeline is immediately saved to disk in a .mmp file named after the media file. If you switch to another media file and then return to a previous one, your most recent editing timeline will be loaded from the .mmp file. In switching to a new media file, however, you will wipe the list of changes for the Undo/Redo operations.
 
-At any time, you can close the timeline editing facility (Ctrl-E), use the media player functions as you wish, and then reopen the timeline again with Ctrl-E. Your edits will immediately be restored. As before though, this will wipe the Undo/Redo list.
+At any time, you can close the timeline editing facility (Ctrl-E), use the media player functions as you wish, and then reopen the timeline again with Ctrl-E. _(Of course, this is only strictly necessary if you want to use the timeline key functions that use the same keys as the main media window.)_ Your edits will immediately be restored when the timeline reopens. As before though, doing this will wipe the Undo/Redo list. 
 
 **Keyboard and Mouse Controls**
 
