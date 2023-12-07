@@ -54,9 +54,9 @@ _N.B. Because X usually eXits the app, if you have the timeline open, you can ex
 
 **N**: **M**erge the segment with the segment to its left.
 
-**S**: **S**horten the selected segment by one second. This operation cannot be performed on the final segment - to shorten the final segment, lengthen the penultimate segment.
+**S**: **S**horten the selected segment by one second. This operation cannot be performed on the final segment - to shorten the final segment, lengthen the penultimate segment. You can hold down the key for rapid repetition.
 
-**L**: **L**engthen the selected segment by one second. This operation cannot be performed on the final segment - to lengthen the final segment, shorten the penultimate segment.
+**L**: **L**engthen the selected segment by one second. This operation cannot be performed on the final segment - to lengthen the final segment, shorten the penultimate segment. You can hold down the key for rapid repetition.
 
 **Chapters**
 
