@@ -79,10 +79,13 @@ If the export of a particular segment fails...
 ![exportfail](https://github.com/BazzaCuda/MinimalistMediaPlayerX/assets/22550919/22bb88ef-45fe-4e4d-aa98-2592077998a7)
 
 ...you will be given the option to ignore the error and continue with the next segment. Alternatively, if you click "Rerun", the app will open a command line window and rerun the FFMPEG command so that you can view the FFMPEG errors directly.
+**_If necessary, you can correct FFMPEG's creation of individual segments and then CTRL-click the Export button - this will run only the "Joining Segments" stage to recreate your finished output file._**
 
 **DISCLAIMER**
 
 **ALWAYS**, and I mean always! check that your output file matches the edits you wanted to make, before you delete the original file. You can always reopen the timeline and adjust your edits. If you are familiar with FFMPEG, you also have the option of examining the FFMPEG command lines recorded in the .log file, and then manually running the commands to adjust how FFMPEG operates on your media file.
+
+
  
 _**Neither myself nor the FFMPEG developers will be held responsible if you delete your original file prematurely.**_
 
