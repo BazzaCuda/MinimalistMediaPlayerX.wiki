@@ -28,7 +28,7 @@ All the keyboard controls of the main media display are available to control the
 
 The vertical cursor 
 ![cursor](https://github.com/BazzaCuda/MinimalistMediaPlayerX/assets/22550919/e2855c98-3980-4f0a-81a8-9aab50a28ea0)
- shows the current position within the media file. This can be grabbed with the mouse and moved to reposition the audo/video file. Alternatively, the usual tabbing functions and playback functions can be used to set the position of the media file. The progress bar can also be clicked or ctrl-clicked or Numlock ON-clicked to reposition the playback position and the cursor.
+ shows the current position within the media file. This can be grabbed with the mouse and moved to reposition the audo/video file. Alternatively, the usual tabbing functions and playback functions, frame forwards and frame backwards etc. can be used to set the position of the media file. The progress bar can also be clicked or ctrl-mouse-moved or Numlock ON-mouse-moved to reposition the playback position and the cursor.
 
 **Ctrl-Z** Undo the previous action.
 
