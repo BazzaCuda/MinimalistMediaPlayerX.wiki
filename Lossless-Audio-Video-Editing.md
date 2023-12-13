@@ -20,7 +20,7 @@ Clicking the timecode display will switch it between displaying just seconds (to
 
 Every change you make to the timeline is immediately saved to disk in a .mmp file named after the media file. If you switch to another media file and then return to a previous one, your most recent editing timeline will be loaded from the .mmp file. In switching to a new media file, however, you will wipe the list of changes for the Undo/Redo operations.
 
-At any time, you can close the timeline editing facility (Ctrl-E), use the media player functions as you wish, and then reopen the timeline again with Ctrl-E. _(Of course, this is only strictly necessary if you want to use the timeline key functions that use the same keys as the main media window.)_ Your edits will immediately be restored when the timeline reopens. As before though, doing this will wipe the Undo/Redo list. 
+At any time, you can close the timeline editing facility (Ctrl-[E]), use the media player functions as you wish, and then reopen the timeline again with Ctrl-[E]. _(Of course, this is only strictly necessary if you want to use the timeline key functions that use the same keys as the main media window.)_ Your edits will immediately be restored when the timeline reopens. As before though, doing this will wipe the Undo/Redo list. 
 
 **Keyboard and Mouse Controls**
 
@@ -30,41 +30,41 @@ The vertical cursor
 ![cursor](https://github.com/BazzaCuda/MinimalistMediaPlayerX/assets/22550919/e2855c98-3980-4f0a-81a8-9aab50a28ea0)
  shows the current position within the media file. This can be grabbed with the mouse and moved to reposition the audo/video file. Alternatively, the usual tabbing functions and playback functions, frame forwards and frame backwards etc. can be used to set the position of the media file. The progress bar can also be clicked or ctrl-mouse-moved or Numlock ON-mouse-moved to reposition the playback position and the cursor.
 
-**Ctrl-Z** Undo the previous action.
+**Ctrl-[Z]** Undo the previous action.
 
-**Ctrl-Y** Redo the previously undone action.
+**Ctrl-[Y]** Redo the previously undone action.
 
-**C**: **C**ut the segment under the vertical cursor into two segments.
+**[C]**: **C**ut the segment under the vertical cursor into two segments.
 
-**Ctrl-C**: **C**ut the segment under the vertical cursor into two segments and automatically mark the lefthand segment as deleted. This is very useful for finding the section of the segment you want to include and discarding everything that precedes it.
+**Ctrl-[C]**: **C**ut the segment under the vertical cursor into two segments and automatically mark the lefthand segment as deleted. This is very useful for finding the section of the segment you want to include and discarding everything that precedes it.
 
-**I**: create an **I**n  point. Currently, this can only be done when there is just one segment for the entire media file. Find the point at which you want your edited media file to start and press **I**.
+**[I]**: create an **I**n  point. Currently, this can only be done when there is just one segment for the entire media file. Find the point at which you want your edited media file to start and press **[I]**.
 
-**O**: create an **O**ut point. Currently, this can only be done when there is either just one or two segments for the entire media file. Find the point at which you want your edited media to end and press **O**. If you want both an In point and an Out point, you must set the In point first.
+**[O]**: create an **O**ut point. Currently, this can only be done when there is either just one or two segments for the entire media file. Find the point at which you want your edited media to end and press **O**. If you want both an In point and an Out point, you must set the In point first.
 
-For the remaining operations you must first select a segment by clicking it.
+**_For the remaining operations you must first select a segment by clicking it._**
 
-**X**: e**X**clude (i.e. delete) the segment from the output file. The trashcan icon will be displayed on all such segments to easily see which segments will be included or excluded from the output file. Note that eXcluded segments can still be **C**ut in two and operated on. In that case, the lefthand segment of the two will still be marked as deleted, while the righthand one will not. You may of course alter this if you wish.
+**[X]**: e**X**clude (i.e. delete) the segment from the output file. The trashcan icon will be displayed on all such segments to easily see which segments will be included or excluded from the output file. Note that eXcluded segments can still be **C**ut in two and operated on. In that case, the lefthand segment of the two will still be marked as deleted, while the righthand one will not. You may of course alter this if you wish.
 
-_N.B. Because X usually eXits the app, if you have the timeline open, you can exit the app by either using the ESCape key or by pressing Ctrl-0, which closes all running instances of the app._
+_N.B. Because [X] usually eXits the app, if you have the timeline open, you can exit the app by either using the [ESC]ape key or by pressing Ctrl-[0], which closes all running instances of the app. Of course, you can also press Ctrl-[E] to close the timeline and then press [X] to close the app._
 
-**R**: **R**estore an excluded/deleted segment.
+**[R]**: **R**estore an excluded/deleted segment.
 
-**M**: **M**erge the segment with the segment to its right.
+**[M]**: **M**erge the segment with the segment to its right. Generally speaking, you don't want adjoining segments as they will cause repitition/overlap in your edited file (see the section below on Exporting). It's better to join consecutive segments into one.
 
-**N**: **M**erge the segment with the segment to its left.
+**[N]**: **M**erge the segment with the segment to its left. (see the comment above)
 
-**S**: **S**horten the selected segment by one second. This operation cannot be performed on the final segment - to shorten the final segment, lengthen the penultimate segment. You can hold down the key for rapid repetition.
+**[S]**: **S**horten the selected segment by one second. This operation cannot be performed on the final segment - to shorten the final segment, lengthen the penultimate segment. You can hold down the key for rapid repetition.
 
-**L**: **L**engthen the selected segment by one second. This operation cannot be performed on the final segment - to lengthen the final segment, shorten the penultimate segment. You can hold down the key for rapid repetition.
+**[L]**: **L**engthen the selected segment by one second. This operation cannot be performed on the final segment - to lengthen the final segment, shorten the penultimate segment. You can hold down the key for rapid repetition.
 
 **Chapters**
 
-If a media file contains chapter information (and no current .mmp file exists for the media file), segments will be automatically created from the start and end times of the chapters. Each segment will display its chapter's title. The titles are not currently saved to the .mmp file. A future version will make this chapter import optional.
+If a media file contains chapter information (and no current .mmp file exists for the media file), segments will be automatically created from the start and end times of the chapters. Each segment will display its chapter's title. The titles are not currently saved to the .mmp file. A future version will make this chapter import optional and save the chapter titles to the .mmp file.
 
 **Exporting to a new media file**
 
-**Minimalist Media Player** uses FFMPEG to carry out the actual creation of your edited media file. FFMPEG will determine the start and end of each segment according to the location of keyframes in the original media file, so they are unlikely to correspond exactly to your cut points: an exported segment is likely to overrun slightly, while the next one is likely to start slightly early. Consequently, if you have two adjacent segments with no intervening eXcluded segment, there is likely to be some overlap (duplicated frames and audio) in the resultant file. The only way to have no overlaps at all is to either export only one segment (which may be the entire media file) or to have gaps in the timeline. If you need exact cutting of clips down to the frame level, you will need to use a standard high-end video editor. This is not the purpose of the timeline editing functions in **Minimalist Media Player** which is to provide quick-cut editing of the source file.
+**Minimalist Media Player** uses FFMPEG to carry out the actual creation of your edited media file. FFMPEG will determine the start and end of each segment according to the location of keyframes in the original media file, so they are unlikely to correspond exactly to your cut points: an exported segment is likely to start slightly early. Consequently, if you have two adjacent segments with no intervening eXcluded segment, there is likely to be some overlap (duplicated frames and audio) in the resultant file. The only way to have no overlaps at all is to either export only one segment (which may be the entire media file, or one segment defined by In and Out points) or to have gaps in the timeline. If you need exact cutting of clips down to the frame level, you will need to use a standard high-end video editor. This is not the purpose of the timeline editing functions in **Minimalist Media Player** which is to provide quick-cut editing of the source file.
 
 Unless you happen to make a cut exactly on a keyframe, FFMPEG will make the cut at the nearest keyframe _before_ your cut position. Generally speaking then, you can be confident that the start of a segment will be included in the resulting exported segment of the media file, and you should probably leave a few seconds (e.g. two?) at the end of a segment to be sure that it includes a keyframe that FFMPEG can make the cut at; that way the segment won't get cut short of what you want to include. As MMP doesn't currently delete the exported segments, you can check that each one includes everything you want.
 
