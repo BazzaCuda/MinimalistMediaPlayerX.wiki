@@ -6,7 +6,7 @@ And because it's "lossless", no re-encoding takes place. So it's quick. Very qui
 
 ![editing1](https://github.com/BazzaCuda/MinimalistMediaPlayerX/assets/22550919/705baa13-4b38-45ed-b2f7-235ae45c3f2d)
 
-Video files, especially movies, often contain multiple streams with all the soundtracks in various languages, and numerous subtitle tracks, also in various languages. **Minimalist Media Player** lets you very quickly and easily select which streams will be included in the output file. Generally speaking, you will probabaly want to only include the video stream, the audio stream in your native language and the subtitles in your native language - you might also wish to remove a director's commentary track, along with all the foreign language subtitles. This is very easy. It simply requires you to click on a stream to include or exclude it.
+Video files, especially movies, often contain multiple streams with all the soundtracks in various languages, and numerous subtitle tracks, also in various languages. ``Minimalist Media Player`` lets you very quickly and easily select which streams will be included in the output file. Generally speaking, you will probabaly want to only include the video stream, the audio stream in your native language and the subtitles in your native language - you might also wish to remove a director's commentary track, along with all the foreign language subtitles. This is very easy. It simply requires you to click on a stream to include or exclude it.
 
 ![streams3](https://github.com/BazzaCuda/MinimalistMediaPlayerX/assets/22550919/a9ea181e-bda5-4026-a91f-63be8b1bd4a6)
 
@@ -64,7 +64,7 @@ If a media file contains chapter information (and no current .mmp file exists fo
 
 **Exporting to a new media file**
 
-**Minimalist Media Player** uses FFMPEG to carry out the actual creation of your edited media file. FFMPEG will determine the start and end of each segment according to the location of keyframes in the original media file, so they are unlikely to correspond exactly to your cut points: an exported segment is likely to start slightly early. Consequently, if you have two adjacent segments with no intervening eXcluded segment, there is likely to be some overlap (duplicated frames and audio) in the resultant file. The only way to have no overlaps at all is to either export only one segment (which may be the entire media file, or one segment defined by In and Out points) or to have gaps in the timeline. If you need exact cutting of clips down to the frame level, you will need to use a standard high-end video editor. This is not the purpose of the timeline editing functions in **Minimalist Media Player** which is to provide quick-cut editing of the source file.
+``Minimalist Media Player`` uses FFMPEG to carry out the actual creation of your edited media file. FFMPEG will determine the start and end of each segment according to the location of keyframes in the original media file, so they are unlikely to correspond exactly to your cut points: an exported segment is likely to start slightly early. Consequently, if you have two adjacent segments with no intervening eXcluded segment, there is likely to be some overlap (duplicated frames and audio) in the resultant file. The only way to have no overlaps at all is to either export only one segment (which may be the entire media file, or one segment defined by In and Out points) or to have gaps in the timeline. If you need exact cutting of clips down to the frame level, you will need to use a standard high-end video editor. This is not the purpose of the timeline editing functions in ``Minimalist Media Player`` which is to provide quick-cut editing of the source file.
 
 Unless you happen to make a cut exactly on a keyframe, FFMPEG will make the cut at the nearest keyframe _before_ your cut position. Generally speaking then, you can be confident that the start of a segment will be included in the resulting exported segment of the media file, and you should probably leave a few seconds (e.g. two?) at the end of a segment to be sure that it includes a keyframe that FFMPEG can make the cut at; that way the segment won't get cut short of what you want to include. As MMP doesn't currently delete the exported segments, you can check that each one includes everything you want. (_Feel free to ask any questions over at [Discussions](https://github.com/BazzaCuda/MinimalistMediaPlayerX/discussions) and I'll do my best to answer them._
 
@@ -74,7 +74,7 @@ Each segment in your timeline is exported to a separate segment file, with the i
 ![exportjoin](https://github.com/BazzaCuda/MinimalistMediaPlayerX/assets/22550919/4d3b3ea1-66d3-4599-9926-250bd96f8eab)
 
 
-Currently, each of these segment files will remain on disk for you to delete manually. If you repeat the export, they will be overwritten, as will the output file. A future release of **Minimalist Media Player** will give you the option to delete the segment files if the join is completed successfully. _There will never be the option to automatically delete the original media file being edited._
+Currently, each of these segment files will remain on disk for you to delete manually. If you repeat the export, they will be overwritten, as will the output file. A future release of ``Minimalist Media Player`` will give you the option to delete the segment files if the join is completed successfully. _There will never be the option to automatically delete the original media file being edited._
 
 If the export of a particular segment fails...
 
@@ -93,7 +93,7 @@ _**Neither myself nor the FFMPEG developers will be held responsible if you dele
 
 **Credits**
 
-The timeline editing facility was inspired by the excellent [LosslessCut](https://github.com/mifi/lossless-cut). It is not my intention to implement all the features that LosslessCut provides. However, there are many standard video and audio formats that the internal [html5?] player in LosslessCut does not support, requiring LosslessCut to convert them to a supported format before editing can begin. Because **Minimalist Media Player** uses MPV to play media files, I have yet to find any audio or video format that it cannot play. Consequently, for the standard editing functions, **Minimalist Media Player** has distinct advantages over LosslessCut. Both use FFMPEG to do the actual editing.
+The timeline editing facility was inspired by the excellent [LosslessCut](https://github.com/mifi/lossless-cut). It is not my intention to implement all the features that LosslessCut provides. However, there are many standard video and audio formats that the internal [html5?] player in LosslessCut does not support, requiring LosslessCut to convert them to a supported format before editing can begin. Because ``Minimalist Media Player`` uses MPV to play media files, I have yet to find any audio or video format that it cannot play. Consequently, for the standard editing functions, ``Minimalist Media Player`` has distinct advantages over LosslessCut. Both use FFMPEG to do the actual editing.
 
 
 
