@@ -64,7 +64,7 @@ _N.B. Because [X] usually eXits the app, if you have the timeline open, you can 
 
 If a media file contains chapter information (and no current .mmp file exists for the media file), segments will be automatically created from the start and end times of the chapters. Each segment will display its chapter's title. The titles are not currently saved to the .mmp file. A future version will make this chapter import optional and save the chapter titles to the .mmp file.
 
-If you don't want the chapters that a media file contains, you can simply select any chapter segment (left-click with the mouse) and then use the [N] and [M] keys to very quickly merge that chapter segment with the all segments to its left and right until you have just one segment for the entire media file.
+If you don't want the chapters that a media file contains, you can simply select any chapter segment (left-click with the mouse) and then use the [N] and [M] keys to very quickly merge that chapter segment with all segments to its left and right until you have just one segment for the entire media file.
 
 **Exporting to a new media file**
 
