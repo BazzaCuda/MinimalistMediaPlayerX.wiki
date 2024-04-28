@@ -16,7 +16,7 @@ _You can scroll up and down these lists using either the scroll bars or the mous
 
 If fact, if all you want to do is remove particular streams from your file, you can open the timeline editing window (Ctrl-[E]), deselect the streams you don't want, and click "Export". An exact copy of your media file will be created, minus the streams you deselected. Your original media file is always left intact.
 
-As some segments can be too small for their full details to be displayed on the timeline, the side panel duplicates the segment information with some additional information about segment duration.
+As some segments can be too small for their full details to be displayed on the timeline, the side panel duplicates the segment information with some additional information about segment duration. Clicking a segment in the side panel selects the corresponding segment in the timeline.
 
 Clicking the timecode display will switch it between displaying just seconds (to correspond to the start and end displays on each segment) to displaying the seconds as HH:MM:SS
 
