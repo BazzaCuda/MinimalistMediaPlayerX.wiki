@@ -38,11 +38,11 @@ The vertical cursor
 
 **[C]**: **C**ut the segment under the vertical cursor into two segments.
 
-**Ctrl-[C]**: **C**ut the segment under the vertical cursor into two segments and automatically mark the lefthand segment as deleted. This is very useful for finding the section of the segment you want to include and discarding everything that precedes it.
+**Ctrl-[C]**: **C**ut the segment under the vertical cursor into two segments and automatically mark the lefthand segment as deleted. This is very useful for finding the section of the segment you want to include and discarding everything that precedes it. _This is now the same as [I]._
 
 **[I]**: create an **I**n  point. Position the cursor at the point at which you want your edited media file to start and press **[I]**. Can also be used to modify the segment under the current cursor position.
 
-**[O]**: create an **O**ut point. Position the cursor at the point at which you want your edited media file to end and press **O**. Can also be used to modify the segment under the current cursor position.
+**[O]**: create an **O**ut point. Position the cursor at the point at which you want your edited media file to end and press **[O]**. Can also be used to modify the segment under the current cursor position.
 
 **_For the remaining operations you must first select a segment by clicking it._**
 
