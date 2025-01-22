@@ -1,4 +1,4 @@
-MVVM architecture and the MMP notification mechanism - for interested Delphi developers
+MVVM architecture and MMP's notification mechanism - for interested Delphi developers
 -------------------
 
 The entire MMP project was completely rewritten back in June/July 2024 to achieve these aims:
