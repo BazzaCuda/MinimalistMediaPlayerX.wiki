@@ -5,7 +5,7 @@ The entire MMP project was completely rewritten back in June/July 2024 to achiev
 - rearchitect the entire source code to show that MVVM is achievable in, and suitable for, Delphi projects.
 - prove that 'loose coupling' is achievable in Delphi projects by drastically reducing the number of interdependent units listed in `uses` clauses
 - prove that 'loose coupling' is achievable in Delphi projects by drastically reducing the interdependence of object classes on each other.
-- implement Dependency Injection where possible.
+- implement Dependency Injection where possible and other SOLID principles where practicable.
 - achieve complete separation of the UI from the program logic, such that an entirely different UI could be implemented and hooked-up to the underlying "business logic" - something that the Delphi IDE [since v1] has never encouraged and has never facilitated, in my opinion. (see my non-existent book, "The Pitfalls of RAD" :D)
 - achieve all this in two weeks, not two months.
 
@@ -45,5 +45,6 @@ In this V-VM-M architecture:
 - `ViewModel`: the application's engine. The bulk of the code will be in the `ViewModel`. It is responsible for maintaining the application's "state" and that of the `View` and the `Model`. It is responsible for being the conduit between the `View` and the `Model`, in both directions of dataflow.
 - `Model`: the data layer. Responsible for retrieving data from files and databases etc. as instructed by the `ViewModel`. Often this will be at the behest of user-instructions received by the `ViewModel` from the `View`. The `Model` itself knows nothing about the `View`. All it knows is how to retrieve data from external sources and how to communicate with the `ViewModel`.
 
+TO BE CONTINUED
 
 
