@@ -1,15 +1,19 @@
 MVVM architecture and the MMP messaging mechanism - for interested Delphi developers
 -------------------
 
-The entire MMP project was completely rewritten back in June/July 2024 to achieve four aims:
-- rearchitect the entire source code to show that MVVM is achievable in Delphi projects.
+The entire MMP project was completely rewritten back in June/July 2024 to achieve these aims:
+- rearchitect the entire source code to show that MVVM is achievable in, and suitable for, Delphi projects.
 - prove that 'loose coupling' is achievable in Delphi projects by drastically reducing the number of interdependent units listed in `uses` clauses
 - prove that 'loose coupling' is achievable in Delphi projects by drastically reducing the interdependence of object classes on each other.
 - implement Dependency Injection where possible.
+- achieve complete separation of the UI from the program logic, such that an entirely different UI could be implemented and hooked-up to the underlying "business logic" - something that the Delphi IDE [since v1] has never encouraged and has never facilitated, in my opinion. (see my non-existent book, "The Pitfalls of RAD" :D)
 - achieve all this in two weeks, not two months.
 
-To a large degree, all of the above has been achieved; certainly as a proof of concept, the `MMP` rewrite achieved its goal.
+To a large degree, all of the above has been achieved; certainly as a proof of concept, the `MMP` rewrite achieved its goals.
 Even more could have been achieved had this approach been adopted right from the start of the project, rather than rewriting an already released product.
+There are a couple of places where I pragmatically cut corners simply from a desire not to break working code. view.mmpFormTimeLine.pas and mmpProgramUpdates.pas are two such examples. This is predominantly because I never got around to refactoring those units; again, so as not to break working code. They both started life as "proof of concept"s and ended up staying that way once I got them working.
+
+As Stephen Fry said on the first episode of Saturday Night Fry, "I'm obliged to tell you that some of you may find parts of this program rather badly written and incompetently performed; I hope not, but we shall see". I always welcome constructive feedback and discussion.
 
 Before you start your next Delphi project, you may wish to read these brief notes and study the source code to see if your project could benefit from implementing this architecture from the start.
 
