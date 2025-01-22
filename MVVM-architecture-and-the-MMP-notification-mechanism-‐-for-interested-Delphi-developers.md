@@ -1,4 +1,4 @@
-MVVM architecture and the MMP messaging mechanism - for interested Delphi developers
+MVVM architecture and the MMP notification mechanism - for interested Delphi developers
 -------------------
 
 The entire MMP project was completely rewritten back in June/July 2024 to achieve these aims:
@@ -28,7 +28,7 @@ Most of this book can be skim-read and is therefore very quick to work through a
 
 He takes a typical two-form Delphi project and adapts it to MVVM with lots of source code explanations in each chapter. This book greatly helps in being able to adapt how we usually view a typical Delphi project and how that differs from a Delphi MVVM application. 
 
-He also introduces an object-to-object messaging system which `MMP` drastically expands on to make it far more comprehensive and powerful, and to make two-way communication possible. This in itself reduces the interdependency between different object classes, as you will see.
+He also introduces an object-to-object notification system which `MMP` drastically expands on to make it far more comprehensive and powerful, and to make two-way communication possible. This in itself reduces the interdependency between different object classes, as you will see.
 
 All of this allowed me to then introduce Dependency Injection, starting with the .dpr project file which creates, for example, the media player, progress bar and captions forms, which are then passed into the ViewModel, rather than the ViewModel object class creating them in its constructor, as might normally be the case.
 
