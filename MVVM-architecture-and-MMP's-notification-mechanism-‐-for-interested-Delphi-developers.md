@@ -7,11 +7,11 @@ The entire MMP project was completely rewritten back in June/July 2024 to achiev
 - prove that 'loose coupling' is achievable in Delphi projects by drastically reducing the interdependence of object classes on each other.
 - implement Dependency Injection where possible and other SOLID principles where practicable.
 - achieve complete separation of the UI from the program logic, such that an entirely different UI could be implemented and hooked-up to the underlying "business logic" - something that the Delphi IDE [since v1] has never encouraged and has never facilitated, in my opinion. (see my non-existent book, "The Pitfalls of RAD" :D)
-- achieve all this in two weeks, not two months.
+- accomplish all this in two weeks, not two months.
 
 To a large degree, all of the above has been achieved; certainly as a proof of concept, the `MMP` rewrite achieved its goals.
 Even more could have been achieved had this approach been adopted right from the start of the project, rather than rewriting an already released product.
-There are a couple of places where I pragmatically cut corners simply from a desire not to break working code. view.mmpFormTimeLine.pas and mmpProgramUpdates.pas are two such examples. This is predominantly because I never got around to refactoring those units; again, so as not to break working code. They both started life as "proof of concept"s and ended up staying that way once I got them working.
+There are a couple of places where I pragmatically cut corners simply from a desire not to break working code. view.mmpFormTimeLine.pas and mmpProgramUpdates.pas are two such examples. This is predominantly because I never got around to refactoring those units as I should have; again, so as not to break somewhat involved, working code. They both started life as "proof of concept"s and ended up staying that way once I got them working.
 
 As Stephen Fry said on the first episode of Saturday Night Fry, "I'm obliged to tell you that some of you may find parts of this program rather badly written and incompetently performed; I hope not, but we shall see". I always welcome constructive feedback and discussion.
 
@@ -43,8 +43,16 @@ Because Delphi projects are largely governed by the TForms we create (especially
 In this V-VM-M architecture:
 - `View`: encapsulates every form that is displayed to the user. It doesn't necessarily include MessageBox error messages or confirmations, but it could have done. In the project, all form units are prefixed with `model.` Objects in the `View` are only permitted to display information to the user (as directed by the `ViewModel`) and to pass the results of user-interactions to the `ViewModel`. The `View` is not permitted to directly communicate with objects in the `Model`. It is not even permitted to know that the `Model` exists. All it knows about is how to display information to the user, how to interact with the user, and how to communicate those interactions to the `ViewModel`.
 - `ViewModel`: the application's engine. The bulk of the code will be in the `ViewModel`. It is responsible for maintaining the application's "state" and that of the `View` and the `Model`. It is responsible for being the conduit between the `View` and the `Model`, in both directions of dataflow. In the project, all units of the `ViewModel` are prefixed with `viewModel.`
-- `Model`: the data layer. Responsible for retrieving data from files and databases etc. as instructed by the `ViewModel` or triggered by external data changes. Often this data retrieval will be at the behest of user-instructions received by the `ViewModel` from the `View`. In `MMP` of course, the audio, video and image data being supplied by MVP is sent from the `Model` to the `ViewModel` and by the `ViewModel` to the `View`. The `Model` itself knows nothing about the `View`. All it knows is how to retrieve data from external sources and how to communicate with the `ViewModel`. In the project, all units of the `Model` are prefixed with `model.`
+- `Model`: the data layer. Responsible for retrieving data from files and databases etc. as instructed by the `ViewModel` or triggered by external data changes. Often this data retrieval will be at the behest of user-instructions received by the `ViewModel` from the `View`. In `MMP` of course, the audio, video and image data being supplied by MVP is exposed by the `Model`, and provided to the `View` via the `ViewModel`. The `Model` itself knows nothing about the `View` or the `ViewModel`. All it knows is how to retrieve data from external sources and how to satisfy requests for data. In the project, all units of the `Model` are prefixed with `model.`
+
+The other mmp... .pas units contain general purpose functions grouped by category; the T...Class.pas units contain classes which support specific `MMP` functionality.
+
+The original project relied heavily on the use of singletons. These have been greatly reduced. The config file singleton CF, and the global state singleton GS are two of the few survivors of the rewrite.
+
+MMP's Notification Mechanism
+--------------
+
+
 
 TO BE CONTINUED
-
 
