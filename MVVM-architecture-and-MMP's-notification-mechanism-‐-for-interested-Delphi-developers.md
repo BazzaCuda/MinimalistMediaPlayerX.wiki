@@ -6,6 +6,7 @@ The entire MMP project was completely rewritten back in June/July 2024 to achiev
 - prove that 'loose coupling' is achievable in Delphi projects by drastically reducing the number of interdependent units listed in `uses` clauses
 - prove that 'loose coupling' is achievable in Delphi projects by drastically reducing the interdependence of object classes on each other.
 - implement Dependency Injection where possible and other SOLID principles where practicable.
+- program to interfaces not implementations.
 - achieve complete separation of the UI from the program logic, such that an entirely different UI could be implemented and hooked-up to the underlying "business logic" - something that the Delphi IDE [since v1] has never encouraged and has never facilitated, in my opinion. (see my non-existent book, "The Pitfalls of RAD" :D)
 - accomplish all this in two weeks, not two months.
 
