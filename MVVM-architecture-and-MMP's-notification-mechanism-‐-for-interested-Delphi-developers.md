@@ -60,7 +60,7 @@ TO BE CONTINUED
 No IFs (, BUTs, MAYBEs, or Do-you-mind-if-I-DONTs)
 ---------------
 
-Thanks to Delphi's boolean case statement (case <boolean> of TRUE/FALSE: ...), I stopped using IF statements in all my code some time ago. I regard the resultant code as more elegant, especially when it eliminates nested IFs, which have always been a potential maintenance nightmare, in my opinion.
+Thanks to Delphi's boolean case statement (case \<boolean\> of TRUE/FALSE: ...), I stopped using IF statements in all my code some time ago. I regard the resultant code as more elegant, especially when it eliminates nested IFs, which have always been a potential maintenance nightmare, in my opinion.
 
 I am currently playing with functional programming (see mmpFuncProcs.pas) and seeing how many of the case statements can now be replaced with purely declarative statements. I haven't yet found a solution to the "if <this> then EXIT" paradigm, other than not calling a method in the first place if the condition isn't met. Not sure how practical such an approach would be. It's fun to experiment with, and challenge, programming "norms".
 
