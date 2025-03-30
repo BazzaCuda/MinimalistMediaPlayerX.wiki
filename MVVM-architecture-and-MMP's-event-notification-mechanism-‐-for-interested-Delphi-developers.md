@@ -63,7 +63,7 @@ MMP's Event Notification Mechanism
 7. Finally, in the case of a request-issuing class, it has no knowledge of the class that services the request, only that it can provide the required information. In `MMP`, the majority of request events are application-wide, so the requesting object has no clue which object responded with the required data.
 
 There are two types of notice:
-1. Application-wide notices which objects filter in order to respond only to those they're interested in.
+1. Application-wide notices which subscribed objects filter in order to respond only to those they're interested in.
 2. Object-specific notices which an object can subscribe to receive direct from a particular class object.
 
 The way objects react to certain event notices is very reminiscent of the Windows messaging system, e.g. WM_MOUSEMOVE and the way Delphi programs can choose to respond to such a message or ignore it. In fact, the Windows messaging system was a direct influence on the writing of `MMP`'s event notices.
