@@ -1,4 +1,4 @@
-MVVM architecture and MMP's notification mechanism - for interested Delphi developers
+MVVM architecture and MMP's event notification mechanism - for interested Delphi developers
 -------------------
 
 The entire MMP project was completely rewritten back in June/July 2024 to achieve these aims:
@@ -50,7 +50,7 @@ The other mmp... .pas units contain general purpose functions grouped by categor
 
 The original project relied heavily on the use of singletons. These have been greatly reduced. The config file singleton CF, and the global state singleton GS are two of the few survivors of the rewrite.
 
-MMP's Notification Mechanism
+MMP's Event Notification Mechanism
 --------------
 
 `MMP` implements what could be described as a two-way variation of the Observer Pattern, and this can be summarized as follows:
