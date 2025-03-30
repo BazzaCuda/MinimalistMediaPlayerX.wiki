@@ -160,7 +160,7 @@ A natural extension of the event notice payload is that if an object class can r
 One common example of this is that objects can ask `TPlaylist` if it contains any items:
 ```Delphi
   ...
-  var vHasItems := notifyApp(newNotice(evPLReqHasItems)).tf; // e.g. from _viewModel.mmpVM.pas_
+  var vHasItems := notifyApp(newNotice(evPLReqHasItems)).tf; // e.g. from viewModel.mmpVM.pas
   ...
 ```
 This issues an application-wide `evPLReqHasItems` notice and stores the boolean TRUE/FALSE result that comes back. It has no clue where from.
@@ -172,7 +172,7 @@ begin
   ...
   case aNotice.event of
   ...
-    evPLReqHasItems: aNotice.tf := SELF.hasItems;
+    evPLReqHasItems: aNotice.tf := SELF.hasItems; // set the boolean field (.tf) in the received notice
   ...
   end;
   result := aNotice;
