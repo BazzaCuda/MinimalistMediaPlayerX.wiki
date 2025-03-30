@@ -102,7 +102,7 @@ When `TTickTimer` calls
   for subscriber in subscribers do subscriber.notifySubscriber(aNotice);
 ```
 
-which, in turn, calls each `ISubscriber`'s callback method passing the event notice as a parameter to the method, just like any Delphi event handler procedure:
+...which, in turn, calls each `ISubscriber`'s callback method passing the event notice as a parameter to the method, just like any Delphi event handler procedure:
 ```Delphi
   case assigned(FNotifyMethod) of TRUE: FNotifyMethod(aNotice); end;
 ```
