@@ -53,7 +53,53 @@ The original project relied heavily on the use of singletons. These have been gr
 MMP's Notification Mechanism
 --------------
 
-Explanation pending.
+`MMP` implements what could be described as a two-way variation of the Observer Pattern, and this can be summarized as follows:
+1. Class objects issue one or more event notices when some underlying condition (or data) changes.
+2. Multiple other objects can subscribe to receive those event notices and react to them as appropriate.
+3. Objects can also issue requests (e.g. for particular data) in the form of notices, to which other objects respond.
+4. Neither the objects issuing the notices, nor the receiving objects, nor the request-responding objects, have any knowledge of each other's implementations. 
+5. In the case of request notices, the responding class has no knowledge of the class that made the request; it simply services the request.
+6. In the case of a receiving class, it has no knowledge of the class that issued the notice; it simply responds to it.
+7. Finally, in the case of a request-issuing class, it has no knowledge of the class that services the request, only that it can provide the required information.
+
+There are two types of notice:
+1. Application-wide notices which objects filter in order to respond only to those they're interested in.
+2. Object-specific notices which an object can subscribe to receive direct from a particular class object.
+
+The way objects react to certain event notices is very reminiscent of the Windows messaging system, e.g. WM_MOUSEMOVE and the way Delphi programs can choose to respond to such a message or ignore it. In fact, the Windows messaging system was a direct influence on the writing of `MMP`'s event notices.
+
+### Specific Examples
+It's probably easier to give some specific examples at this point.
+
+_The event notice mechanism is implemented in mmpNotify.notices.pas, mmpNotify.notifier.pas and mmpNotify.subscriber.pas_
+
+`TTickTimer` in mmpTickTimer.pas issues an `evTickTimer` event notice every second for the entire time that `MMP` is running. This is a technique borrowed from the gaming community to which I have made some very modest contributions (see Caesar III Augustus on GitHub). For performance reasons, objects must subscribe directly to ITickTimer in order to receive these tick events. TTickTimer doesn't issue evTickTimer events as application-wide notices; they're only sent to the list of subscribers.
+
+So, each second TTickerTimer issues, in effect, the following:
+`  INotifier.notifySubscribers(newNotice(evTickTimer));`
+
+TMediaPlayer in model.mmpMediaPlayer.pas is one such subscriber:
+
+```Delphi
+constructor TMediaPlayer.create;
+begin
+  TT.notifier.subscribe(newSubscriber(onTickTimer)); // subscribe to TickTimer's event notices
+  appNotifier.subscribe(newSubscriber(onNotify));    // subscribe to receive all application-wide event notices
+end;
+```
+
+Both of these statements create a new ISubscriber instance and specifies a callback method ("procedure of object") within TMediaPlayer to which TTickTimer's INotifier and the application-wide INotifier will send the event notices. _(The application-wide INotifier is created on the first call to "notifyApp()" in the .dpr project file)_
+
+
+
+
+
+
+
+
+
+
+
 
 TO BE CONTINUED
 
