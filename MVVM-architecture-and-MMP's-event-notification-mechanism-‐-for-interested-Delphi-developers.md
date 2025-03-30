@@ -73,7 +73,7 @@ It's probably easier to give some specific examples at this point.
 
 _The event notice mechanism is implemented in mmpNotify.notices.pas, mmpNotify.notifier.pas and mmpNotify.subscriber.pas_
 
-`TTickTimer` in mmpTickTimer.pas issues an `evTickTimer` event notice every second for the entire time that `MMP` is running. This is a technique borrowed from the gaming community to which I have made some very modest contributions (see Caesar III Augustus on GitHub). For performance reasons, objects must subscribe directly to ITickTimer in order to receive these tick events. TTickTimer doesn't issue evTickTimer events as application-wide notices; they're only sent to the list of subscribers.
+`TTickTimer` in _mmpTickTimer.pas_ issues an `evTickTimer` event notice every second for the entire time that `MMP` is running. This is a technique borrowed from the gaming community to which I have made some very modest contributions (see Caesar III Augustus on GitHub). For performance reasons, objects must subscribe directly to ITickTimer in order to receive these tick events. TTickTimer doesn't issue evTickTimer events as application-wide notices; they're only sent to the list of subscribers.
 
 So, each second TTickerTimer issues, in effect, the following:
 `  INotifier.notifySubscribers(newNotice(evTickTimer));`
