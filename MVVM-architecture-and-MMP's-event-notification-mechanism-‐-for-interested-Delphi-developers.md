@@ -138,7 +138,7 @@ function TProgressBar.onNotify(const aNotice: INotice): INotice;
 end;
 ```
 
-Because `TProgressBar` is subscribed to the application-wide `INotifier`, it has no idea where this event notice came from, nor does it know anything about `TMediaPlayer`, nor about audio or video files. It simply responds to the event notice by updating the progress bar position. It had previously received an `evMPDuration` event notice to set the maximum for the progress bar.
+Because `TProgressBar` is subscribed to the application-wide `INotifier`, it has no idea where this event notice came from, nor does it know anything about `TMediaPlayer`, nor about audio or video files. It simply responds to the event notice by updating the progress bar position. It will have previously received an `evMPDuration` event notice to set the maximum for the progress bar.
 
 ### Payload Types
 As well as an integer, an INotice can also currently carry 
