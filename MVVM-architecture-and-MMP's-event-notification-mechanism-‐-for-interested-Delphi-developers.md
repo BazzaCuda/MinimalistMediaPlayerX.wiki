@@ -88,7 +88,7 @@ begin
 end;
 ```
 
-Both of these statements create a new `ISubscriber` instance and specifies a callback method ("procedure of object") within `TMediaPlayer` to which `TTickTimer`'s `INotifier` and the application-wide `INotifier` will send the event notices. _(The application-wide `INotifier` is created on the first call to "notifyApp()" in the .dpr project file)_
+Both of these statements create a new `ISubscriber` instance and specifies a callback method ("function of object") within `TMediaPlayer` to which `TTickTimer`'s `INotifier` and the application-wide `INotifier` will send the event notices. _(The application-wide `INotifier` is created on the first call to "notifyApp()" in the .dpr project file)_
 
 `.subscribe()` simply adds the new `ISubscriber` to each `INotifier`'s list of subscribers.
 
@@ -104,8 +104,45 @@ When `TTickTimer` calls
 
 ...which, in turn, calls each `ISubscriber`'s callback method passing the event notice as a parameter to the method, just like any Delphi event handler procedure:
 ```Delphi
+function TSubscriber.notifySubscriber(const aNotice: INotice): INotice;
+begin
+  result := aNotice;
   case assigned(FNotifyMethod) of TRUE: FNotifyMethod(aNotice); end;
+end;
 ```
+
+### Payloads
+Event notices fall into two categories: basic event alerts and those that carry a payload - a data cargo.
+
+`evTickTimer` is of the former category: it simply notifies subscribers that the event occurred.
+
+`TMediaPlayer` responds to this event notice in its `onTickTimer` method:
+```Delphi
+function TMediaPlayer.onTickTimer(const aNotice: INotice): INotice;
+begin
+  ...
+  case FMediaType of mtAudio, mtVideo: FNotifier.notifySubscribers(newNotice(evMPPosition, mpvPosition(mpv))); end;
+  ...
+end;
+```
+
+`onTickTimer` responds to the `evTickTimer` event by creating a new event notice, `evMPPosition` which in addition to the event notice constant, can also carry an integer. In this case, it notifies all `TMediaPlayer` subscribers of the current playback position (in seconds) of the audio or video file. 
+
+One subscriber to `TMediaPlayer`'s INotifier is `TProgressBar` in _view.mmpProgressBar.pas_ which adjusts the position of the progress bar based on the integer received in the event notice:
+```Delphi
+function TProgressBar.onNotify(const aNotice: INotice): INotice;
+  case
+  ...
+    evMPPosition: progressBar.position := aNotice.integer;
+  ...
+end;
+```
+
+Because `TProgressBar` is subscribed to the application-wide `INotifier`, it has no idea where this event notice came from, nor does it know anything about `TMediaPlayer`, nor about audio or video files. It simply responds to the event notice by updating the progress bar position. It had previously received an `evMPDuration` event notice to set the maximum for the progress bar.
+
+   
+
+
 
 
 
