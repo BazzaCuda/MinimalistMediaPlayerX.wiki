@@ -126,7 +126,7 @@ begin
 end;
 ```
 
-`onTickTimer` responds to the `evTickTimer` event by creating a new event notice, `evMPPosition` which in addition to the event notice constant, can also carry an integer. In this case, it notifies all `TMediaPlayer` subscribers of the current playback position (in seconds) of the audio or video file. 
+`TMediaPlayer.onTickTimer` responds to the `evTickTimer` event by creating a new event notice, `evMPPosition` which in addition to the event notice constant, can also carry an integer. In this case, it notifies all `TMediaPlayer` subscribers of the current playback position (in seconds) of the audio or video file being played. Thanks to TTickTimer, this happens every second that such a media file is being played - every subscriber that needs to know when the audio/video file changes playback position gets notified. 
 
 One subscriber to `TMediaPlayer`'s INotifier is `TProgressBar` in _view.mmpProgressBar.pas_ which adjusts the position of the progress bar based on the integer received in the event notice:
 ```Delphi
@@ -140,7 +140,47 @@ end;
 
 Because `TProgressBar` is subscribed to the application-wide `INotifier`, it has no idea where this event notice came from, nor does it know anything about `TMediaPlayer`, nor about audio or video files. It simply responds to the event notice by updating the progress bar position. It had previously received an `evMPDuration` event notice to set the maximum for the progress bar.
 
-   
+### Payload Types
+As well as an integer, an INotice can also currently carry 
+- a string
+- a boolean
+- a TComponent reference
+- a TPoint
+- a TMediaType
+- a TMessage (_winApi.messages.pas_)
+- a TShiftState
+- even an entire record (see `TWndRec` in _mmpConsts.pas_)
+
+You can of course extend these depending on your requirements.
+
+  
+### Request Notices
+A natural extension of the event notice payload is that if an object class can receive and use an item of data present in the notice, it can also respond to the event notice by populating one of the fields, e.g. the integer, and the calling class will receive that data. The `INotice` instance will exist for as long as it's "in scope" in the code block that issues the `...notify(newNotice(...))`.
+
+One common example of this is that objects can ask `TPlaylist` if it contains any items:
+```Delphi
+  ...
+  var vHasItems := notifyApp(newNotice(evPLReqHasItems)).tf; // e.g. from _viewModel.mmpVM.pas_
+  ...
+```
+This issues an application-wide `evPLReqHasItems` notice and stores the boolean TRUE/FALSE result that comes back. It has no clue where from.
+
+As it happens, it's `TPlaylist` that responds because `TPlaylist` is subscribed to the application-wide `INotifier`, and `evPLReqHasItems` is one of the notices that its `onNotify` method checks for:
+```Delphi
+function TPlaylist.onNotify(const aNotice: INotice): INotice;
+begin
+  ...
+  case aNotice.event of
+  ...
+    evPLReqHasItems: aNotice.tf := SELF.hasItems;
+  ...
+  end;
+  result := aNotice;
+end;
+```
+
+`TPlaylist.onNotify` returns the `INotice` it received, now with its boolean payload, back to the caller.
+
 
 
 
@@ -165,3 +205,5 @@ Thanks to Delphi's boolean case statement (case \<boolean\> of TRUE/FALSE: ...),
 I am currently playing with functional programming (see mmpFuncProcs.pas) and seeing how many of the case statements can now be replaced with purely declarative statements. I haven't yet found a declarative/functional programming solution to the "if <this> then EXIT" guard clause paradigm, other than not calling a method in the first place if the condition isn't met in advance. Not sure how practical, or elegant such an approach would be. It's fun though to experiment with, and challenge, programming "norms".
 
 A final word of warning: On my large, curved, widescreen monitor, I use a Delphi code editor which is 200-300 characters wide, and I use the full width to arrange my code into blocks which are visually distinct from other blocks, so as to emphasize their logical and semantic purpose. This makes my code much clearer and easier to come back to at a later date. Pascal with its ubiquitous `begin...end` blocks is naturally clunky. Embarcadero take this clunkiness and make it even worse, in my opinion, with their coding style - in fact, I find their code downright ugly. By contrast, I try to reduce the inherent clunkiness of Pascal. Having done some programming both in C# and C and other C-like languages such as Javascript, I will admit to have "curly-brace envy" :D - hence why you will often find all my "end"s on the same line. In these days of 3,440+ pixel-wide monitors, why people still stick to a narrow statement width which is a hangover from punched cards, Fortran coding sheets and 80-character-line text-only monitors, I will never understand. Maybe it's just me. But at least you've now been warned :P
+
+(c) 2025, Baz Cuda
