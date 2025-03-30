@@ -88,7 +88,7 @@ begin
 end;
 ```
 
-Both of these statements create a new `ISubscriber` instance and specifies a callback method ("function of object") within `TMediaPlayer` to which `TTickTimer`'s `INotifier` and the application-wide `INotifier` will send the event notices. _(The application-wide `INotifier` is created on the first call to "notifyApp()" in the .dpr project file)_
+Both of these statements create a new `ISubscriber` instance and specify a callback method ("function of object") within `TMediaPlayer` to which `TTickTimer`'s `INotifier` and the application-wide `INotifier` will send the event notices. _(The application-wide `INotifier` is created on the first call to "notifyApp()" in the .dpr project file)_
 
 `.subscribe()` simply adds the new `ISubscriber` to each `INotifier`'s list of subscribers.
 
