@@ -99,7 +99,7 @@ When `TTickTimer` calls
 
 ...`INotifier` simply runs through its `TList<ISubscriber>`
 ```Delphi
-  for vSubscriber in FSubscribers do vSubscriber.notifySubscriber(aNotice);
+  for subscriber in subscribers do subscriber.notifySubscriber(aNotice);
 ```
 
 which, in turn, calls each `ISubscriber`'s callback method passing the event notice as a parameter to the method, just like any Delphi event handler procedure:
