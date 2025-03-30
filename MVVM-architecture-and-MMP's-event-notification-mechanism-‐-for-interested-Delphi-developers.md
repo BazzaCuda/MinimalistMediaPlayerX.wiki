@@ -73,12 +73,12 @@ It's probably easier to give some specific examples at this point.
 
 _The event notice mechanism is implemented in mmpNotify.notices.pas, mmpNotify.notifier.pas and mmpNotify.subscriber.pas_
 
-`TTickTimer` in _mmpTickTimer.pas_ issues an `evTickTimer` event notice every second for the entire time that `MMP` is running. This is a technique borrowed from the gaming community to which I have made some very modest contributions _(see Caesar III Augustus on GitHub)_. For performance reasons, objects must subscribe directly to ITickTimer in order to receive these tick events. TTickTimer doesn't issue evTickTimer events as application-wide notices; they're only sent to the list of subscribers.
+`TTickTimer` in _mmpTickTimer.pas_ issues an `evTickTimer` event notice every second for the entire time that `MMP` is running. This is a technique borrowed from the gaming community to which I have made some very modest contributions _(see Caesar III Augustus on GitHub)_. For performance reasons, objects must subscribe directly to `ITickTimer` in order to receive these tick events. `TTickTimer` doesn't issue `evTickTimer` events as application-wide notices; they're only sent to the list of subscribers.
 
-So, each second TTickerTimer issues, in effect, the following:
+So, each second `TTickTimer` issues, in effect, the following:
 `  INotifier.notifySubscribers(newNotice(evTickTimer));`
 
-TMediaPlayer in model.mmpMediaPlayer.pas is one such subscriber:
+`TMediaPlayer` in _model.mmpMediaPlayer.pas_ is one such subscriber:
 
 ```Delphi
 constructor TMediaPlayer.create;
@@ -88,7 +88,7 @@ begin
 end;
 ```
 
-Both of these statements create a new ISubscriber instance and specifies a callback method ("procedure of object") within TMediaPlayer to which TTickTimer's INotifier and the application-wide INotifier will send the event notices. _(The application-wide INotifier is created on the first call to "notifyApp()" in the .dpr project file)_
+Both of these statements create a new `ISubscriber` instance and specifies a callback method ("procedure of object") within `TMediaPlayer` to which `TTickTimer`'s `INotifier` and the application-wide `INotifier` will send the event notices. _(The application-wide `INotifier` is created on the first call to "notifyApp()" in the .dpr project file)_
 
 
 
