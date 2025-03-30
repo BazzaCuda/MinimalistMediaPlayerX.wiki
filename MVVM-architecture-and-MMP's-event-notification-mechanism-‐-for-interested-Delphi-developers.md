@@ -83,12 +83,29 @@ So, each second `TTickTimer` issues, in effect, the following:
 ```Delphi
 constructor TMediaPlayer.create;
 begin
-  TT.notifier.subscribe(newSubscriber(onTickTimer)); // subscribe to TickTimer's event notices
+  TT.notifier.subscribe(newSubscriber(onTickTimer)); // subscribe to TTickTimer's event notices
   appNotifier.subscribe(newSubscriber(onNotify));    // subscribe to receive all application-wide event notices
 end;
 ```
 
 Both of these statements create a new `ISubscriber` instance and specifies a callback method ("procedure of object") within `TMediaPlayer` to which `TTickTimer`'s `INotifier` and the application-wide `INotifier` will send the event notices. _(The application-wide `INotifier` is created on the first call to "notifyApp()" in the .dpr project file)_
+
+`.subscribe()` simply adds the new `ISubscriber` to each `INotifier`'s list of subscribers.
+
+When `TTickTimer` calls
+```Delphi
+  INotifier.notifySubscribers(newNotice(evTickTimer));
+``` 
+
+...`INotifier` simply runs through its `TList<ISubscriber>`
+```Delphi
+  for vSubscriber in FSubscribers do vSubscriber.notifySubscriber(aNotice);
+```
+
+which, in turn, calls each `ISubscriber`'s callback method passing the event notice as a parameter to the method, just like any Delphi event handler procedure:
+```Delphi
+  case assigned(FNotifyMethod) of TRUE: FNotifyMethod(aNotice); end;
+```
 
 
 
