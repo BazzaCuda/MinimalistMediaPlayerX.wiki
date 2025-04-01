@@ -205,6 +205,8 @@ end;
 
 In fact, unsubscribing during shutdown is the only reason for remembering the subscriber references (FSubscriber and FSubscriberTT in the above example). During the operation of the event notification mechanism they serve no purpose, having been recorded by each INotifier to which it subscribed.
 
+### Uses Clause Dependencies
+
 
 
 
