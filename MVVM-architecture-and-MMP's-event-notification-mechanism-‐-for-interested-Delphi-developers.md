@@ -184,7 +184,7 @@ end;
 ### Cleanup
 The event notification mechanism is built entirely on interfaces. In theory they should all free their resources when they finally go "out of scope" when the application closes and all the object classes that were subscribers and/or notifiers are destroyed.
 
-Nevertheless, it is good practice to explicitly unsubscribe from all notifiers, so there is no chance that some may respond and keep interfaced resources alive during the shutdown process.
+Nevertheless, it is good practice to explicitly unsubscribe from all notifiers so there is no chance that some may respond and keep interfaced resources alive during the shutdown process.
 
 Viz, the view model (TVM) in _viewModel.mmpVM.pas_:
 ```Delphi
