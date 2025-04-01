@@ -120,6 +120,8 @@ Event notices fall into two categories: basic event alerts and those that carry 
 ```Delphi
 function TMediaPlayer.onTickTimer(const aNotice: INotice): INotice;
 begin
+  result := aNotice;
+  case aNotice = NIL of TRUE: EXIT; end;
   ...
   case FMediaType of mtAudio, mtVideo: FNotifier.notifySubscribers(newNotice(evMPPosition, mpvPosition(mpv))); end;
   ...
@@ -131,6 +133,10 @@ end;
 One subscriber to `TMediaPlayer`'s INotifier is `TProgressBar` in _view.mmpProgressBar.pas_ which adjusts the position of the progress bar based on the integer received in the event notice:
 ```Delphi
 function TProgressBar.onNotify(const aNotice: INotice): INotice;
+begin
+  result := aNotice;
+  case aNotice = NIL of TRUE: EXIT; end;
+  ...
   case
   ...
     evMPPosition: progressBar.position := aNotice.integer;
@@ -169,6 +175,8 @@ As it happens, it's `TPlaylist` that responds because `TPlaylist` is subscribed 
 ```Delphi
 function TPlaylist.onNotify(const aNotice: INotice): INotice;
 begin
+  result := aNotice;
+  case aNotice = NIL of TRUE: EXIT; end;
   ...
   case aNotice.event of
   ...
@@ -212,6 +220,9 @@ In fact, unsubscribing during shutdown is the only reason for remembering the su
 ### Speed
 
 
+### Always Return the INotice
+  result := aNotice;
+  case aNotice = NIL of TRUE: EXIT; end;
 
 
 
