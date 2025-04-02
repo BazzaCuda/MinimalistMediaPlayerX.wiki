@@ -224,6 +224,9 @@ In fact, unsubscribing during shutdown is the only reason for remembering the su
   result := aNotice;
   case aNotice = NIL of TRUE: EXIT; end;
 
+### Calling an object's Notify method directly
+
+
 
 
 
