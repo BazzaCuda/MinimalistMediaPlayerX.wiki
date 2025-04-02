@@ -214,11 +214,11 @@ end;
 In fact, unsubscribing during shutdown is the only reason for remembering the subscriber references (FSubscriber and FSubscriberTT in the above example). During the operation of the event notification mechanism they serve no purpose, having been recorded by each INotifier to which it subscribed.
 
 ### Uses Clause Dependencies
-
+Loose coupling
 
 
 ### Speed
-
+It's fast.
 
 ### Always Return the INotice
   result := aNotice;
@@ -226,6 +226,7 @@ In fact, unsubscribing during shutdown is the only reason for remembering the su
 
 ### Calling an object's Notify method directly
 
+e.g. GS.notify(newNotice(evGSAutoCenter, TRUE));
 
 
 
