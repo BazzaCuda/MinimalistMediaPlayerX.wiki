@@ -213,7 +213,7 @@ end;
 
 In fact, unsubscribing during shutdown is the only reason for remembering the subscriber references (FSubscriber and FSubscriberTT in the above example). During the operation of the event notification mechanism they serve no purpose, having been recorded by each INotifier to which it subscribed.
 
-Having said that, during INotifier's `Destroy` method, it forcefully unsubscribes all [remaining] subscribers anyway, so the need for an ISubscriber to manually unsubscribe may be purely down to addressing edge cases. For example, `TMediaPlayer` subscribes both to ITickTimer's notifier and to the application-wide notifier, but leaves them to unsubscribe TMediaPlayer as a "listener" during their respective shutdowns.
+Having said that, during `INotifier`'s Destroy method, it forcefully unsubscribes all [remaining] subscribers anyway, so the need for an `ISubscriber` to manually unsubscribe may be purely down to addressing edge cases. For example, `TMediaPlayer` subscribes both to `ITickTimer`'s notifier and to the application-wide notifier, but leaves them to unsubscribe `TMediaPlayer` as a "listener" during their respective shutdowns.
 ```Delphi
 constructor TMediaPlayer.create;
 begin
@@ -227,7 +227,7 @@ begin
   inherited;
 end;
 ```
-
+My advice, as a general principle, would be to _not_ store the `ISubscriber` instances created by each call to newSubscriber and to let each `INotifier` unsubscribe all its subscribers during its Destroy method, unless there is a particular reason to do otherwise.
 
 ### Uses Clause Dependencies
 Loose coupling
