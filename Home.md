@@ -6,4 +6,6 @@ It contains a [steadily growing] comprehensive and detailed explanation of all o
 
 [Lossless Audio/Video Editing](https://github.com/BazzaCuda/MinimalistMediaPlayerX/wiki/Lossless-Audio-Video-editing)
 
+For interested Delphi developers: [MVVM Architecture and `MMP`'s Event Notification Mechanism (two-way Observer Pattern)](https://github.com/BazzaCuda/MinimalistMediaPlayerX/wiki/MVVM-architecture-and-MMP's-event-notification-mechanism-%E2%80%90-for-interested-Delphi-developers)
+
 
