@@ -226,6 +226,13 @@ begin
   case mpv = NIL of FALSE: mpv.free; end;
   inherited;
 end;
+
+destructor TNotifier.Destroy;
+begin
+  for var vSubscriber in FSubscribers do unsubscribe(vSubscriber);
+  FSubscribers.free;
+  inherited;
+end;
 ```
 My advice, as a general principle, would be to _not_ store the `ISubscriber` instances created by each call to newSubscriber and to let each `INotifier` unsubscribe all its subscribers during its Destroy method, unless there is a particular reason to do otherwise.
 
