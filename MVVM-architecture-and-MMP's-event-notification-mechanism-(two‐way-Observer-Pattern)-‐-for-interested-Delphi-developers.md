@@ -93,6 +93,8 @@ From a purest point of view it would have been good to go the whole [Dependency 
 
 However, that would then have brought Delphi's underlying `TApplication` mechanism to the fore and that just seemed like dogmatic overkill. Maybe I'll do that with a future project when I'm feeling particularly masochistic :D - as it stands, the project architecture has greatly benefited from the pragmatic Dependency Injection decisions taken.
 
+### RAD
+
 A quick look at the code in _view.mmpFormMain.pas_ will show that, unlike most Delphi projects, it contains no real code; it is simply a proxy by which user interactions are sent to the View Model.
 
 One of the major pitfalls of RAD (Rapid Application Design) is that it encourages the developer to write code directly in the event handler procedures. Right from version 1 of Delphi I was as guilty of this as anyone. Even now, I will often still do this in small, throw-away projects. But for major projects I follow three self-imposed rules:
