@@ -82,6 +82,9 @@ begin
   ...
 end;
 ```
+Notice that even the `initUI` function doesn't know which form instance it's operating on. This is the essence of Dependency Injection:
+* callers should provide _to_ functions, procedures and object classes whatever it is they're being asked to operate on; they never create them themselves.
+* methods _are_ permitted to create minor temporary objects that they need to perform the required action on whatever was passed to them.
 
 One major benefit of this approach is that `TMediaPlayer` is entirely generic, allowing multiple instances to be created and to operate entirely independently. So the `TMediaPlayer` used for images, audio and video in the main `TMMPUI` media window, is entirely independent of the `TMediaPlayer` used to display images in the `Image & Thumbnail Browser`. The same goes for `TPlaylist`, `TProgressBar`, etc.
 
