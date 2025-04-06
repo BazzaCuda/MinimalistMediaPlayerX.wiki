@@ -286,7 +286,7 @@ begin
 end;
 ```
 
-This definitely works but consumers of `ITickTimer` shouldn't be given the impression in the first place that there might be a legitimate reason why they would ever want to call `notifySubscribers`. This is the unwritten rule about interfaces that I mentioned earlier: don't expose methods and properties via an interface that the consumer shouldn't use.
+This definitely works but consumers of `ITickTimer` shouldn't be given the impression in the first place that there might be a legitimate reason why they would ever want to call `notifySubscribers`. This is the [possibly] unwritten rule about interfaces that I mentioned earlier: don't expose methods and properties via an interface that the consumer shouldn't use.
 
 Fortunately, the solution is both easy and elegant. We split the `INotifier` interface into two interfaces, with the first interface only having the `subscribe` and `unsubscribe` methods, and the second only having the `notifySubscribers` method:
 ```Delphi
