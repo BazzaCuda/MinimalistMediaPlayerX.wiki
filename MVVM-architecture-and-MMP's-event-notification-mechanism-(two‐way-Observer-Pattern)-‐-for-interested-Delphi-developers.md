@@ -97,10 +97,11 @@ However, that would then have brought Delphi's underlying `TApplication` mechani
 
 A quick look at the code in _view.mmpFormMain.pas_ will show that, unlike most Delphi projects, it contains no real code; it is simply a proxy by which user interactions are sent to the View Model.
 
-One of the major pitfalls of RAD (Rapid Application Design) is that it encourages the developer to write code directly in the event handler procedures. Right from version 1 of Delphi I was as guilty of this as anyone. Even now, I will often still do this in small, throw-away projects. But for major projects I follow three self-imposed rules:
+One of the major pitfalls of RAD (Rapid Application Design) is that it encourages the developer to write code directly in the event handler procedures. Right from version 1 of Delphi, I was as guilty of this as anyone. Even now, I will often still do this in small, throw-away projects. But for more substantial projects I follow four self-imposed rules:
 1. When a user interacts with a `TForm`, prefer having a separate object class to which those interactions are delegated.
 2. If it's probably only going to be a one-unit project and Rule 1 seems like overkill, at least put all the logic in functions and procedures that the event handlers have to call.
 3. The only code allowed in an event handler should be to modify the UI in response to user interactions and to call other methods.
+4. When it all gets a bit messy, remember that you really should have followed Rule 1 instead.
 
 _An example of allowable code in an event handler of a small project might be that when the user alters the text in a `TEdit`, the `TEdit`'s onChange event handler might enable a save TButton. An event handler certainly shouldn't be doing anything more substantial than that._
 
