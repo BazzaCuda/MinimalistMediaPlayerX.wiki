@@ -108,9 +108,7 @@ One of the major pitfalls of RAD (Rapid Application Design) is that it encourage
 
 _An example of allowable code in an event handler of a small project might be that when the user alters the text in a `TEdit`, the `TEdit`'s onChange event handler might enable a save TButton. An event handler certainly shouldn't be doing anything more substantial than that._
 
-
-
-
+This separates the User Interface from the "business logic" right from the start which is an essential GUI design principle. And if it turns out that the project does grow into a multi-unit one, you already have a good foundation for entirely removing all the business logic from the form unit.
 
 
 
