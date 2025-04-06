@@ -48,7 +48,67 @@ In this V-VM-M architecture:
 
 The other mmp... .pas units contain general purpose functions grouped by category; the T...Class.pas units contain classes which support specific `MMP` functionality.
 
-The original project relied heavily on the use of singletons. These have been greatly reduced. The config file singleton CF, and the global state singleton GS are two of the few survivors of the rewrite.
+_The original project relied heavily on the use of singletons. These have been greatly reduced. The config file singleton CF, and the global state singleton GS are two of the few survivors of the rewrite._
+
+### Dependency Injection
+Typically, in a Delphi project, the main form (in fact, every `TForm`) creates its major visual and non-visual components and other internal objects during `formCreate`.
+
+By contrast in `MMP`, the only component that the main form creates itself is the TApplicationEvents component.
+![2025-04-06_113311 mainform](https://github.com/user-attachments/assets/451a3643-0cad-4abe-ae91-1d34bf54074d)
+
+ _There was only ever going to be one instance of this component in the project, so for expedient or pragmatic [as opposed to dogmatic] reasons, there were no good reasons for creating an instance of `TApplicationEvents` and injecting it into the main form._
+
+All the work of building the major components of the user interface is carried out in the project (.dpr) file. These objects are then provided ("injected"), fully formed, to the current instantiation of TMMPUI:
+
+```Delphi
+
+function initUI(const aMainForm: TForm): boolean;
+var
+  vVideoPanel: TPanel;
+begin
+  ...
+  vVideoPanel                   := mmpThemeCreateVideoPanel(aMainForm);
+  ...
+  MMPUI.viewModel               := newViewModel;
+  MMPUI.viewModel.mediaPlayer   := newMediaPlayer;
+  MMPUI.viewModel.initUI(aMainForm, vVideoPanel);
+
+  MC(aMainForm).initCaption(vVideoPanel, CF.asInteger[CONF_MAIN_CAPTION]);  // Main Caption: single caption at the top of the window
+  ST(aMainForm).initCaptions(vVideoPanel, CF.asInteger[CONF_TIME_CAPTION]); // Sub-Titles: multiple captions at the bottom of the window
+  
+  MMPUI.viewModel.progressBar   := newProgressBar.initProgressBar(ST.captionsForm, CF.asInteger[CONF_PROGRESS_BAR], 0);
+  ...
+  MMPUI.viewModel.playlist      := newPlaylist;
+  ...
+end;
+```
+
+One major benefit of this approach is that `TMediaPlayer` is entirely generic, allowing multiple instances to be created and to operate entirely independently. So the `TMediaPlayer` used for images, audio and video in the main `TMMPUI` media window, is entirely independent of the `TMediaPlayer` used to display images in the `Image & Thumbnail Browser`. The same goes for `TPlaylist`, `TProgressBar`, etc.
+
+From a purest point of view it would have been good to go the whole [Dependency Injection] hog and not call:
+```Delphi
+  Application.CreateForm(TMMPUI, MMPUI);
+```
+...in the .dpr file but, rather, to create the instance of TMMPUI manually and set it up as the application's foreground window.
+
+However, that would then have brought Delphi's underlying `TApplication` mechanism to the fore and that just seemed like dogmatic overkill. Maybe I'll do that with a future project when I'm feeling particularly masochistic :D - as it stands, the project architecture has greatly benefited from the pragmatic Dependency Injection decisions taken.
+
+A quick look at the code in _view.mmpFormMain.pas_ will show that, unlike most Delphi projects, it contains no real code; it is simply a proxy by which user interactions are sent to the View Model.
+
+One of the major pitfalls of RAD (Rapid Application Design) is that it encourages the developer to write code directly in the event handler procedures. Right from version 1 of Delphi I was as guilty of this as anyone. Even now, I will often still do this in small, throw-away projects. But for major projects I follow three self-imposed rules:
+1. When a user interacts with a `TForm`, prefer having a separate object class to which those interactions are delegated.
+2. If it's probably only going to be a one-unit project and Rule 1 seems like overkill, at least put all the logic in functions and procedures that the event handlers have to call.
+3. The only code allowed in an event handler should be to modify the UI in response to user interactions and to call other methods.
+
+_An example of allowable code in an event handler of a small project might be that when the user alters the text in a `TEdit`, the `TEdit`'s onChange event handler might enable a save TButton. An event handler certainly shouldn't be doing anything more substantial than that._
+
+
+
+
+
+
+
+
 
 MMP's Event Notification Mechanism
 --------------
