@@ -236,6 +236,23 @@ end;
 ```
 My advice, as a general principle, would be to _not_ store the `ISubscriber` instances created by each call to newSubscriber and to let each `INotifier` unsubscribe all its subscribers during its Destroy method, unless there is a particular reason to do otherwise.
 
+### Interface Rejig
+Now that we fully understand our two-way Observer Pattern, it's time to slightly modify the interfaces in keeping with common OOP practices, common applications of the Observer Pattern, and a possibly unwritten rule about interfaces.
+
+Instead of calling
+```Delphi
+  TT.notifier.subscribe(...
+```
+we really should be calling
+```Delphi
+  TT.subscribe(...
+```
+
+In the case of ITickTimer, the quickest way to achieve this is by simply defining ITickTimer as implementing INotice
+
+  
+
+
 ### Uses Clause Dependencies
 Loose coupling
 
