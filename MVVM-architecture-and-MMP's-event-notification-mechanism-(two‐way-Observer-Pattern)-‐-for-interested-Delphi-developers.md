@@ -304,7 +304,7 @@ Fortunately, the solution is both easy and elegant. We split the `INotifier` int
 
 Notice that because `INotifier` now inherits from `ISubscribable`, any class that implements `INotifier` must still implement all three methods, just as they did before, which means their current code is completely unaffected by this change.
 
-Now, instead of `ITickTimer` inheriting from `INotifier`, it can inherit from `ISubscribable`, and `ITickTimer` now only has two methods that it must implement:
+Now, instead of `ITickTimer` inheriting from `INotifier`, it can inherit from `ISubscribable`, and `TTickTimer` now only has two methods that it must implement:
 ```Delphi
 type
   ITickTimer = interface(ISubscribable)
