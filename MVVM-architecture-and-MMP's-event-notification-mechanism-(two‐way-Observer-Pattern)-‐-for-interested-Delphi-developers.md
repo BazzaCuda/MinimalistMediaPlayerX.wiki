@@ -248,9 +248,86 @@ we really should be calling
   TT.subscribe(...
 ```
 
-In the case of ITickTimer, the quickest way to achieve this is by simply defining ITickTimer as implementing INotice
+In the case of `ITickTimer`, the quickest way to achieve this is by simply defining `ITickTimer` as implementing `INotifier`, and then implementing `INotifier's` three methods in TTickTimer:
+```Delphi
+type
+  ITickTimer = interface(INotifier)
+    ['{520972A9-0FDF-4557-A9A2-BE8B3D5B143A}']
+  end;
 
-  
+  TTickTimer = class(TInterfacedObject, ITickTimer)
+  ...
+  public
+    function    subscribe(const aSubscriber: ISubscriber): ISubscriber;
+    procedure   unsubscribe(const aSubscriber: ISubscriber);
+    procedure   notifySubscribers(const aNotice: INotice);
+  end;
+
+  ...
+
+function TTickTimer.subscribe(const aSubscriber: ISubscriber): ISubscriber;
+begin
+  result := FNotifier.subscribe(aSubscriber);
+end;
+
+procedure TTickTimer.unsubscribe(const aSubscriber: ISubscriber);
+begin
+  FNotifier.unsubscribe(aSubscriber);
+end;
+```
+
+So far, so good: calls to `TT.subscribe` and `TT.unsubscribe` are now simply proxies for the original calls to `FNotifier.subscribe` and `FNotifier.unsubscribe`.
+
+However, we have a problem. Because ITickTimer now inherits from `INotifier` we must also implement `notifySubscribers`. But `TTickTimer` should be the only class that notifies its subscribers - it alone knows the conditions which should trigger that notification. We could get around this by having `TTickTimer`'s implementation of `notifySubscribers` do nothing:
+```Delphi
+procedure TTickTimer.notifySubscribers(const aNotice: INotice);
+begin
+// ignore any attempt to call this from outside TTickTimer
+end;
+```
+
+This definitely works but consumers of `ITickTimer` shouldn't be given the impression in the first place that there might be a legitimate reason why they would ever want to call `notifySubscribers`. This is the unwritten rule about interfaces that I mentioned earlier: don't expose methods and properties via an interface that the consumer shouldn't use.
+
+Fortunately, the solution is both easy and elegant. We split the `INotifier` interface into two interfaces, with the first interface only having the `subscribe` and `unsubscribe` methods, and the second only having the `notifySubscribers` method:
+```Delphi
+  ISubscribable = interface
+    ['{6E55B835-3C16-404E-AAA0-8C4354BBEB59}']
+    function  subscribe(const aSubscriber: ISubscriber): ISubscriber;
+    procedure unsubscribe(const aSubscriber: ISubscriber);
+  end;
+
+  INotifier = interface(ISubscribable)
+    ['{DD326AE1-5049-43AA-9215-DF53DB5FC958}']
+    procedure notifySubscribers(const aNotice: INotice);
+  end;
+```
+
+Notice that because `INotifier` now inherits from `ISubscribable`, any class that implements `INotifier` must still implement all three methods, just as they did before, which means their current code is completely unaffected this change.
+
+Now, instead of `ITickTimer` inheriting from `INotifier`, it can inherit from `ISubscribable`, and `ITickTimer` now only has two methods that it must implement:
+```Delphi
+type
+  ITickTimer = interface(ISubscribable)
+    ['{520972A9-0FDF-4557-A9A2-BE8B3D5B143A}']
+  end;
+  ...
+  TTickTimer = class(TInterfacedObject, ITickTimer)
+  public
+  ...
+    // ISubscribable
+    function    subscribe(const aSubscriber: ISubscriber): ISubscriber;
+    procedure   unsubscribe(const aSubscriber: ISubscriber);
+  end;
+```
+
+An added bonus is that by implementing `ISubscribable`, `ITickTimer` indicates to any potential consumers that it can be subscribed to.
+
+
+
+
+
+
+
 
 
 ### Uses Clause Dependencies
