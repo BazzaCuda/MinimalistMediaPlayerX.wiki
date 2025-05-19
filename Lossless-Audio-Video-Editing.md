@@ -85,13 +85,13 @@ Each segment in your timeline is exported to a separate `.segnn.` segment file, 
 ![exportjoin](https://github.com/BazzaCuda/MinimalistMediaPlayerX/assets/22550919/4d3b3ea1-66d3-4599-9926-250bd96f8eab)
 
 
-Currently, each of these segment files will remain on disk for you to delete manually. If you repeat the export, they will be overwritten, as will the `[edited]` output file. With `Ctrl-Shift-[C]` you can now `[C]leanup` all the leftover editing files in the current folder _(`.mmp`, `.seg`, `.segnn.`)_.
+Currently, each of these segment files will remain on disk for you to delete manually. If you repeat the export, they will be overwritten, as will the `[edited]` output file. With `Ctrl-Shift-[C]` you can now `[C]leanup` all the leftover editing files in the current folder _(`.mmp`, `.seg`, `.segnn.`, `.log`)_.
 
 If the export of a particular segment fails...
 
 ![exportfail](https://github.com/BazzaCuda/MinimalistMediaPlayerX/assets/22550919/22bb88ef-45fe-4e4d-aa98-2592077998a7)
 
-...you will be given the option to ignore the error and continue with the next segment. Alternatively, if you click "Rerun", the app will open a command line window and rerun the FFmpeg command so that you can view the FFmpeg errors directly.
+...you will be given the option to ignore the error and continue with the next segment. Alternatively, if you click "Rerun", the app will open a command line window and rerun the FFmpeg command so that you can view the FFmpeg errors directly. All the FFmpeg commands that `MMP` runs are recorded in a `.log` file for each media file. 
 **_If necessary, you can correct FFmpeg's creation of individual segments and then CTRL-click the Export button - this will run only the "Joining Segments" stage to recreate your finished output file._**
 
 **DISCLAIMER**
