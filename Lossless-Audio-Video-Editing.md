@@ -67,9 +67,9 @@ Note that this gives you an approximation of the Exported media file because FFm
 
 **Chapters**
 
-If a media file contains chapter information (and no current .mmp file exists for the media file), segments will be automatically created from the start and end times of the chapters. Each segment will display its chapter's title. The titles are not currently saved to the .mmp file. A future version will make this chapter import optional and save the chapter titles to the .mmp file.
+If a media file contains chapter information (and no current .mmp file exists for the media file), segments will be automatically created from the start and end times of the chapters. Each segment will display its chapter's title. The titles are not currently saved to the .mmp file.
 
-If you don't want the chapters that a media file contains, you can simply select any chapter segment (left-click with the mouse) and then use the [N] and [M] keys to very quickly merge that chapter segment with all segments to its left and right until you have just one segment for the entire media file.
+If you don't want the chapters that a media file contains, you can simply select any chapter segment (left-click with the mouse) and then use the [N] and [M] keys to very quickly merge that chapter segment with all segments to its left and right until you have just one segment for the entire media file. Alternatively, you can now `Ctrl-[Z]` which will immediately gives you one segment covering the entirety of the media file.
 
 **Exporting to a new media file**
 
@@ -85,7 +85,7 @@ Each segment in your timeline is exported to a separate segment file, with the i
 ![exportjoin](https://github.com/BazzaCuda/MinimalistMediaPlayerX/assets/22550919/4d3b3ea1-66d3-4599-9926-250bd96f8eab)
 
 
-Currently, each of these segment files will remain on disk for you to delete manually. If you repeat the export, they will be overwritten, as will the output file. A future release of ``Minimalist Media Player`` will give you the option to delete the segment files if the join is completed successfully. _There will never be the option to automatically delete the original media file being edited._
+Currently, each of these segment files will remain on disk for you to delete manually. If you repeat the export, they will be overwritten, as will the `[edited]` output file. With `Ctrl-Shift-[C]` you can now `[C]leanup` all the leftover editing files in the current folder.
 
 If the export of a particular segment fails...
 
