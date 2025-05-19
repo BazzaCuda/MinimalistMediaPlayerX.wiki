@@ -44,7 +44,7 @@ The vertical cursor
 
 **[C]**: **C**ut the segment under the vertical cursor into two segments.
 
-**_For the remaining operations you must first select a segment by clicking it._**
+**_For the remaining operations you must first select a segment by clicking it. You can also click the segment in the `Segments & Streams Panel` which will select the segment in the Timeline_**
 
 **[X]**: e**X**clude (i.e. delete) the segment from the output file. The trashcan icon will be displayed on all such segments to easily see which segments will be included or excluded from the output file. Note that eXcluded segments can still be **C**ut in two and operated on. In that case, the lefthand segment of the two will still be marked as deleted, while the righthand one will not. You may of course alter this if you wish.
 
@@ -79,13 +79,13 @@ Having said that, some fine control can be achieved by exporting your edits, che
 
 Unless you happen to make a cut exactly on a keyframe, FFmpeg will make the cut at the nearest keyframe _before_ your cut position. Generally speaking then, you can be confident that the start of a segment will be included in the resulting exported segment of the media file, and you should probably leave a few seconds (e.g. two?) at the end of a segment to be sure that it includes a keyframe that FFmpeg can make the cut at; that way the segment won't get cut short of what you want to include. As MMP doesn't currently delete the exported segments, you can check that each one includes everything you want. (_Feel free to ask any questions over at [Discussions](https://github.com/BazzaCuda/MinimalistMediaPlayerX/discussions) and I'll do my best to answer them._
 
-Each segment in your timeline is exported to a separate segment file, with the individual segment files listed in a .seg file. All the segments are then joined into the resulting output file.
+Each segment in your timeline is exported to a separate `.segnn.` segment file, with the individual segment files listed in a .seg file. All the segments are then joined into the resulting output file.
 
 ![exportseg](https://github.com/BazzaCuda/MinimalistMediaPlayerX/assets/22550919/aa2e646b-f3e1-4a21-b547-15ab94605e4e)
 ![exportjoin](https://github.com/BazzaCuda/MinimalistMediaPlayerX/assets/22550919/4d3b3ea1-66d3-4599-9926-250bd96f8eab)
 
 
-Currently, each of these segment files will remain on disk for you to delete manually. If you repeat the export, they will be overwritten, as will the `[edited]` output file. With `Ctrl-Shift-[C]` you can now `[C]leanup` all the leftover editing files in the current folder.
+Currently, each of these segment files will remain on disk for you to delete manually. If you repeat the export, they will be overwritten, as will the `[edited]` output file. With `Ctrl-Shift-[C]` you can now `[C]leanup` all the leftover editing files in the current folder _(`.mmp`, `.seg`, `.segnn.`)_.
 
 If the export of a particular segment fails...
 
