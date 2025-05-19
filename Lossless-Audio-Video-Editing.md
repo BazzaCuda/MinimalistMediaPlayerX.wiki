@@ -34,15 +34,15 @@ The vertical cursor
 ![cursor](https://github.com/BazzaCuda/MinimalistMediaPlayerX/assets/22550919/e2855c98-3980-4f0a-81a8-9aab50a28ea0)
  shows the current position within the media file. This can be grabbed with the mouse and moved to reposition the audo/video file. Alternatively, the usual tabbing functions and playback functions, frame forwards and frame backwards etc. can be used to set the position of the media file. The progress bar can also be clicked or ctrl-mouse-moved or Numlock ON-mouse-moved to reposition the playback position and the cursor.
 
-**Ctrl-[Z]** Undo the previous action.
+**Ctrl-[Z]** Undo the previous action
 
-**Ctrl-[Y]** Redo the previously undone action.
+**Ctrl-[Y]** Redo the previously undone action
 
-**[I]**: create an **I**n  point. Position the cursor at the point at which you want your edited media file to start and press **[I]**. Can also be used to modify the segment under the current cursor position.
+**[I]**: create an **I**n  point. Position the cursor at the point at which you want your edited media file to start and press **[I]**
 
-**[O]**: create an **O**ut point. Position the cursor at the point at which you want your edited media file to end and press **[O]**. Can also be used to modify the segment under the current cursor position.
+**[O]**: create an **O**ut point. Position the cursor at the point at which you want your edited media file to end and press **[O]**
 
-**[C]**: **C**ut the segment under the vertical cursor into two segments.
+**[C]**: **C**ut the segment under the vertical cursor into two segments
 
 **_For the remaining operations you must first select a segment by clicking it. You can also click the segment in the `Segments & Streams Panel` which will select the segment in the Timeline_**
 
@@ -50,17 +50,17 @@ The vertical cursor
 
 _N.B. Because [X] usually eXits the app, if you have the timeline open, you can exit the app by either using the [ESC]ape key or by pressing Ctrl-[0], which closes all running instances of the app. Of course, you can also press Ctrl-[E] to close the timeline and then press [X] to close the app._
 
-**[R]**: **R**estore an excluded/deleted segment.
+**[R]**: **R**estore an excluded/deleted segment
 
-**[M]**: **M**erge the segment with the segment to its right. Generally speaking, you don't want adjoining segments as they will cause repitition/overlap in your edited file (see the section below on Exporting). It's better to join consecutive segments into one.
+**[M]**: **M**erge the segment with the segment to its right. Generally speaking, you don't want adjoining segments as they will cause repitition/overlap in your edited file (see the section below on Exporting). It's better to join consecutive segments into one
 
 **[N]**: **M**erge the segment with the segment to its left. (see the comment above)
 
-**[S]**: **S**horten the selected segment by one second. This operation cannot be performed on the final segment - to shorten the final segment, lengthen the penultimate segment. You can hold down the key for rapid repetition.
+**[S]**: **S**horten the selected segment by one second. This operation cannot be performed on the final segment - to shorten the final segment, lengthen the penultimate segment. You can hold down the key for rapid repetition
 
-**[L]**: **L**engthen the selected segment by one second. This operation cannot be performed on the final segment - to lengthen the final segment, shorten the penultimate segment. You can hold down the key for rapid repetition.
+**[L]**: **L**engthen the selected segment by one second. This operation cannot be performed on the final segment - to lengthen the final segment, shorten the penultimate segment. You can hold down the key for rapid repetition
 
-**Shift-[E]**: play the [E]dited, [E]xported media file in a new instance of `MMP`. You can set autoplay `[edited]` after a successful Export as the default action in the `Shift-[\]` config dialog.
+**Shift-[E]**: play the [E]dited, [E]xported media file in a new instance of `MMP`. You can set autoplay `[edited]` after a successful Export as the default action in the `Shift-[\]` config dialog
 
 **Ctrl-[S]**: toggle [S]kip excluded segments during playback. When set on, this setting will stay in effect until you close MMP, even if you close and reopen the Timeline editor. If you turn auto-[S]kip on during playback it will take immediate effect, and if MMP is currently playing an excluded segment, playback will immediately jump to the next included segment _(or to the end of the media file if there are no more included segments)_. You can click anywhere on the progress bar or drag the cursor to any position and playback will immediately jump to the start of the next included segment.
 Note that this gives you an approximation of the Exported media file because FFmpeg will make the actual cuts on keyframes (see [cut points](https://minimalistmediaplayer.com/video/cutpoints) for a more comprehensive explanation)
