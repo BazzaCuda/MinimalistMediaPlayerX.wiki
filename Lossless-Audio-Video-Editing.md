@@ -38,13 +38,11 @@ The vertical cursor
 
 **Ctrl-[Y]** Redo the previously undone action.
 
-**[C]**: **C**ut the segment under the vertical cursor into two segments.
-
-**Ctrl-[C]**: **C**ut the segment under the vertical cursor into two segments and automatically mark the lefthand segment as deleted. This is very useful for finding the section of the segment you want to include and discarding everything that precedes it. _This is now the same as [I]._
-
 **[I]**: create an **I**n  point. Position the cursor at the point at which you want your edited media file to start and press **[I]**. Can also be used to modify the segment under the current cursor position.
 
 **[O]**: create an **O**ut point. Position the cursor at the point at which you want your edited media file to end and press **[O]**. Can also be used to modify the segment under the current cursor position.
+
+**[C]**: **C**ut the segment under the vertical cursor into two segments.
 
 **_For the remaining operations you must first select a segment by clicking it._**
 
@@ -61,6 +59,11 @@ _N.B. Because [X] usually eXits the app, if you have the timeline open, you can 
 **[S]**: **S**horten the selected segment by one second. This operation cannot be performed on the final segment - to shorten the final segment, lengthen the penultimate segment. You can hold down the key for rapid repetition.
 
 **[L]**: **L**engthen the selected segment by one second. This operation cannot be performed on the final segment - to lengthen the final segment, shorten the penultimate segment. You can hold down the key for rapid repetition.
+
+**Shift-[E]**: play the [E]dited, [E]xported media file in a new instance of `MMP`. You can set autoplay `[edited]` after a successful Export as the default action in the `Shift-[\]` config dialog.
+
+**Ctrl-[S]**: toggle [S]kip excluded segments during playback. When set on, this setting will stay in effect until you close MMP, even if you close and reopen the Timeline editor. If you turn auto-[S]kip on during playback it will take immediate effect, and if MMP is currently playing an excluded segment, playback will immediately jump to the next included segment _(or to the end of the media file if there are no more included segments)_. You can click anywhere on the progress bar or drag the cursor to any position and playback will immediately jump to the start of the next included segment.
+Note that this gives you an approximation of the Exported media file because FFmpeg will make the actual cuts on keyframes (see [cut points](https://minimalistmediaplayer.com/video/cutpoints) for a more comprehensive explanation)
 
 **Chapters**
 
