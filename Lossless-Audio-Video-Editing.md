@@ -63,7 +63,7 @@ _N.B. Because [X] usually eXits the app, if you have the timeline open, you can 
 **Shift-[E]**: play the [E]dited, [E]xported media file in a new instance of `MMP`. You can set autoplay `[edited]` after a successful Export as the default action in the `Shift-[\]` config dialog
 
 **Ctrl-[S]**: toggle [S]kip excluded segments during playback. When set on, this setting will stay in effect until you close MMP, even if you close and reopen the Timeline editor. If you turn auto-[S]kip on during playback it will take immediate effect, and if MMP is currently playing an excluded segment, playback will immediately jump to the next included segment _(or to the end of the media file if there are no more included segments)_. You can click anywhere on the progress bar or drag the cursor to any position and playback will immediately jump to the start of the next included segment.
-Note that this gives you an approximation of the Exported media file because FFmpeg will make the actual cuts on keyframes (see [cut points](https://minimalistmediaplayer.com/video/cutpoints) for a more comprehensive explanation)
+Note that this gives you an approximation of the Exported media file because FFmpeg will make the actual cuts on keyframes (see the `Ctrl-[W]` wiki article [cut points](https://minimalistmediaplayer.com/video/cutpoints) for a more comprehensive explanation)
 
 **Chapters**
 
