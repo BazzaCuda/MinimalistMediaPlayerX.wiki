@@ -10,13 +10,13 @@ And because it's "lossless", no re-encoding takes place. So it's quick. Very qui
 
 ![editing1](https://github.com/BazzaCuda/MinimalistMediaPlayerX/assets/22550919/705baa13-4b38-45ed-b2f7-235ae45c3f2d)
 
-Video files, especially movies, often contain multiple streams with all the soundtracks in various languages, and numerous subtitle tracks, also in various languages. ``MMP: Minimalist Media Player`` lets you very quickly and easily select which streams will be included in the output file. Generally speaking, you will probabaly want to only include the video stream, the audio stream in your native language and the subtitles in your native language - you might also wish to remove a director's commentary track, along with all the foreign language subtitles. This is very easy. It simply requires you to click on a stream to include or exclude it.
+Video files, especially movies, often contain multiple streams with all the soundtracks in various languages, and numerous subtitle tracks, also in various languages. `MMP: Minimalist Media Player` lets you very quickly and easily select which streams will be included in the output file. Generally speaking, you will probabaly want to only include the video stream, the audio stream in your native language and the subtitles in your native language - you might also wish to remove a director's commentary track, along with all the foreign language subtitles. This is very easy. It simply requires you to click on a stream to include or exclude it.
 
 ![streams3](https://github.com/BazzaCuda/MinimalistMediaPlayerX/assets/22550919/a9ea181e-bda5-4026-a91f-63be8b1bd4a6)
 
 _You can scroll up and down these lists using either the scroll bars or the mouse wheel._
 
-If fact, if all you want to do is remove particular streams from your file, you can open the timeline editing window (Ctrl-[E]), deselect the streams you don't want, and click "Export". An exact copy of your media file will be created, minus the streams you deselected. Your original media file is always left intact.
+If fact, if all you want to do is remove particular streams from your file, you can open the timeline editing window (`Ctrl-[E]`), deselect the streams you don't want, and click `Export`. An exact copy of your media file will be created, minus the streams you deselected. Your original media file is always left intact.
 
 As some segments can be too small for their full details to be displayed on the timeline, the side panel duplicates the segment information with some additional information about segment duration. Clicking a segment in the side panel selects the corresponding segment in the timeline.
 
@@ -24,11 +24,11 @@ Clicking the timecode display will switch it between displaying just seconds (to
 
 Every change you make to the timeline is immediately saved to disk in a .mmp file named after the media file. If you switch to another media file and then return to a previous one, your most recent editing timeline will be loaded from the .mmp file. In switching to a new media file, however, you will wipe the list of changes for the Undo/Redo operations.
 
-At any time, you can close the timeline editing facility (Ctrl-[E]), use the media player functions as you wish, and then reopen the timeline again with Ctrl-[E]. _(Of course, this is only strictly necessary when keys have a different function in the timeline window to what they have in the main media window, namely [C], [I]/[O], [N]/[M], [L]/[S], [R]/[X], [Y]/[Z] - for the majority of keys, you can operate the media window as normal with the timeline open.)_ Your edits will immediately be restored when the timeline reopens. As before though, doing this will wipe the Undo/Redo list. 
+At any time, you can close the `Audio & Video Timeline Editor` (`Ctrl-[E]`), use the media player functions as you wish, and then reopen the Timeline editor again with `Ctrl-[E]`. _(Of course, this is only strictly necessary when keys have a different function in the timeline window to what they have in the main media window, namely [C], [I]/[O], [N]/[M], [L]/[S], [R]/[X], [Y]/[Z] - for the majority of keys, you can operate the media window as normal with the Timeline editor open.)_ Your edits will immediately be restored when the timeline reopens. As before though, doing this will wipe the Undo/Redo list. 
 
 **Keyboard and Mouse Controls**
 
-All the keyboard controls of the main media display are available to control the media file as usual except for those keys used to control the timeline. These will override their corresponding normal key function.
+All the keyboard controls of the main media display are available to control the media file as usual except for those keys used to control the Timeline editor; these will override their corresponding normal key function.
 
 The vertical cursor 
 ![cursor](https://github.com/BazzaCuda/MinimalistMediaPlayerX/assets/22550919/e2855c98-3980-4f0a-81a8-9aab50a28ea0)
@@ -62,14 +62,14 @@ _N.B. Because [X] usually eXits the app, if you have the timeline open, you can 
 
 **Shift-[E]**: play the [E]dited, [E]xported media file in a new instance of `MMP`. You can set autoplay `[edited]` after a successful Export as the default action in the `Shift-[\]` config dialog
 
-**Ctrl-[S]**: toggle [S]kip excluded segments during playback. When set on, this setting will stay in effect until you close MMP, even if you close and reopen the Timeline editor. If you turn auto-[S]kip on during playback it will take immediate effect, and if MMP is currently playing an excluded segment, playback will immediately jump to the next included segment _(or to the end of the media file if there are no more included segments)_. You can click anywhere on the progress bar or drag the cursor to any position and playback will immediately jump to the start of the next included segment.
+**Ctrl-[S]**: toggle [S]kip excluded segments during playback. When set on, this setting will stay in effect until you close `MMP`, even if you close and reopen the Timeline editor. If you turn auto-[S]kip on during playback it will take immediate effect, and if MMP is currently playing an excluded segment, playback will immediately jump to the next included segment _(or to the end of the media file if there are no more included segments)_. You can click anywhere on the progress bar or drag the cursor to any position and playback will immediately jump to the start of the next included segment.
 Note that this gives you an approximation of the Exported media file because FFmpeg will make the actual cuts on keyframes (see the `Ctrl-[W]` wiki article [cut points](https://minimalistmediaplayer.com/video/cutpoints) for a more comprehensive explanation)
 
 **Chapters**
 
-If a media file contains chapter information (and no current .mmp file exists for the media file), segments will be automatically created from the start and end times of the chapters. Each segment will display its chapter's title. The titles are not currently saved to the .mmp file.
+If a media file contains chapter information (and no current `.mmp` file exists for the media file), segments will be automatically created from the start and end times of the chapters. Each segment will display its chapter's title. The titles are not currently saved to the .mmp file.
 
-If you don't want the chapters that a media file contains, you can simply select any chapter segment (left-click with the mouse) and then use the [N] and [M] keys to very quickly merge that chapter segment with all segments to its left and right until you have just one segment for the entire media file. Alternatively, you can now `Ctrl-[Z]` which will immediately give you one segment covering the entirety of the media file.
+If you don't want the chapters that a media file contains, you can simply select any chapter segment (left-click with the mouse) and then use the `[N]` and `[M]` keys to very quickly merge that chapter segment with all segments to its left and right until you have just one segment for the entire media file. Alternatively, you can now `Ctrl-[Z]` which will immediately give you one segment covering the entirety of the media file.
 
 **Exporting to a new media file**
 
@@ -77,7 +77,7 @@ If you don't want the chapters that a media file contains, you can simply select
 
 Having said that, some fine control can be achieved by exporting your edits, checking the output and then [L]ength-ing or [S]horten-ing a segment by a couple of seconds (for example), re-exporting and re-checking the output.
 
-Unless you happen to make a cut exactly on a keyframe, FFmpeg will make the cut at the nearest keyframe _before_ your cut position. Generally speaking then, you can be confident that the start of a segment will be included in the resulting exported segment of the media file, and you should probably leave a few seconds (e.g. two?) at the end of a segment to be sure that it includes a keyframe that FFmpeg can make the cut at; that way the segment won't get cut short of what you want to include. As `MMP` doesn't currently delete the exported segments, you can check that each one includes everything you want. (_Feel free to ask any questions over at [Discussions](https://github.com/BazzaCuda/MinimalistMediaPlayerX/discussions) and I'll do my best to answer them._
+Unless you happen to make a cut exactly on a keyframe, FFmpeg will make the cut at the nearest keyframe _before_ your cut position. Generally speaking then, you can be confident that the start of a segment will be included in the resulting exported segment of the media file, and you should probably leave a few seconds (e.g. two?) at the end of a segment to be sure that it includes a keyframe that FFmpeg can make the cut at; that way the segment won't get cut short of what you want to include. As `MMP` doesn't currently delete the exported segments, you can check that each one includes everything you want. For a 30fps video, encoders tend to adopt the policy of writing a keyframe every 60 frames _(2 x the fps)_. So in most cases, leaving 2 seconds at the end of every segment should be adequate. (_Feel free to ask any questions over at [Discussions](https://github.com/BazzaCuda/MinimalistMediaPlayerX/discussions) and I'll do my best to answer them._
 
 Each segment in your timeline is exported to a separate `.segnn.` segment file, with the individual segment files listed in a .seg file. All the segments are then joined into the resulting output file.
 
