@@ -1,4 +1,4 @@
-For more info, see the official Wiki over at [Wiki](https://minimalistmediaplayer.com) _(`Ctrl-[W]' from `MMP`)_
+For more info, see the official Wiki over at [Wiki](https://minimalistmediaplayer.com) _(`Ctrl-[W]` from `MMP`)_
 
 Version 2 of **MMP: Minimalist Media Player** provides timeline editing features, along with media file stream-selection.
 
