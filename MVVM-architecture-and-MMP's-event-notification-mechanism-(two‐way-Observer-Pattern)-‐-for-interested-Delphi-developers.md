@@ -402,15 +402,22 @@ An added bonus is that by implementing `ISubscribable`, `ITickTimer` indicates t
 
 
 ### Uses Clause Dependencies
-Loose coupling
+Loose coupling, both between units and object classes.
+To be continued.
 
 
 ### Speed
 It's fast.
 
 ### Always Return the INotice
+```Delphi
+function TSomeClass.onNotify(const aNotice: INotice): INotice;
+begin
   result := aNotice;
   case aNotice = NIL of TRUE: EXIT; end;
+  ...
+end;
+```
 
 ### Calling an object's Notify method directly
 
