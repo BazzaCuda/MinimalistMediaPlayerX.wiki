@@ -349,7 +349,7 @@ end;
 
 So far, so good: calls to `TT.subscribe` and `TT.unsubscribe` are now simply proxies for the original calls to `FNotifier.subscribe` and `FNotifier.unsubscribe`, and we no longer have to expose `TTickTimer`'s internal `FNotifier` member to consumers.
 
-However, we have a problem. Because `ITickTimer` now inherits from `INotifier` it must also implement `notifySubscribers`. But `TTickTimer` should be the only class that notifies its subscribers - it alone knows the conditions which should trigger that notification. We could get around this by having `TTickTimer`'s implementation of `notifySubscribers` do nothing:
+However, we have a problem. Because `ITickTimer` now inherits from `INotifier` it must also implement `notifySubscribers` which would immediately allow consumers to call `TT.notifySubscribers`. But `TTickTimer` should be the only class that notifies its subscribers - it alone knows the conditions which should trigger that notification. We could get around this by having `TTickTimer`'s implementation of `notifySubscribers` do nothing:
 ```Delphi
 procedure TTickTimer.notifySubscribers(const aNotice: INotice);
 begin
