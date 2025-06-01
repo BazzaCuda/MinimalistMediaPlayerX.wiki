@@ -407,7 +407,7 @@ To be continued.
 
 
 ### Speed
-It's fast.
+It's fast. Also, to be continued.
 
 ### Always Return the INotice
 ```Delphi
