@@ -16,7 +16,7 @@ There are a couple of places where I pragmatically cut corners simply from a des
 
 As Stephen Fry said on the first episode of Saturday Night Fry, "I'm obliged to tell you that some of you may find parts of this program rather badly written and incompetently performed; I hope not, but we shall see". I always welcome constructive feedback and discussion.
 
-Before you start your next Delphi project, you may wish to read these brief notes and study the source code to see if your project could benefit from implementing this architecture from the start.
+Before you start your next Delphi project, you may wish to read these brief notes and study the source code to see if your project could benefit from implementing this architecture from the start. Certainly, all _my_ major projects from now on will be written this way.
 
 -------------------
 
