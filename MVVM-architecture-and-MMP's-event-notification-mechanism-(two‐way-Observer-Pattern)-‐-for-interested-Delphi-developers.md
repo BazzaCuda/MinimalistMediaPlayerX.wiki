@@ -58,7 +58,7 @@ By contrast in `MMP`, the only component that the main form creates itself is th
 
  _There was only ever going to be one instance of this component in the project, so for expedient or pragmatic [as opposed to dogmatic] reasons, there were no good reasons for creating an instance of `TApplicationEvents` and injecting it into the main form._
 
-All the work of building the major components of the user interface is carried out in the project (.dpr) file. These objects are then provided ("injected"), fully formed, to the current instantiation of TMMPUI:
+All the work of building the major components of the user interface is carried out in the project (.dpr) file. These objects are then provided ("injected"), fully formed, to the current instantiation of TMMPUI's viewModel:
 
 ```Delphi
 
