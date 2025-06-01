@@ -27,7 +27,7 @@ MVVM in Delphi - Architecting and Building Model View ViewModel Applications - b
 Firstly, I recommend reading this short 142-page book by John Kouraklis.
 Most of this book can be skim-read and is therefore very quick to work through and to digest what its teaching.
 
-He takes a typical two-form Delphi project and adapts it to MVVM with lots of source code explanations in each chapter. This book greatly helps in being able to adapt how we usually view a typical Delphi project and how that differs from a Delphi MVVM application. 
+John takes a typical two-form Delphi project and adapts it to MVVM with lots of source code explanations in each chapter. This book greatly helps in being able to adapt how we usually view a typical Delphi project and how that differs from a Delphi MVVM application. 
 
 He also introduces an object-to-object notification system which `MMP` significantly expands on to make it far more comprehensive and powerful, and to make two-way communication possible. This in itself reduces the interdependency between different object classes, as you will see.
 
