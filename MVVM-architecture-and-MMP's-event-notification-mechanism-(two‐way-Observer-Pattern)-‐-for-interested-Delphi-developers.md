@@ -418,6 +418,12 @@ begin
   ...
 end;
 ```
+Amongst other reasons, this allows the caller to immediately check whether the required payload member was set by the receiver:
+```Delphi
+...
+  case notifyApp(newNotice(evPLReqCurrentFolder)).text = '' of TRUE: EXIT; end;
+...
+```
 
 ### Calling an object's Notify method directly
 
