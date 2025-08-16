@@ -254,7 +254,6 @@ begin
     evPLReqHasItems: aNotice.tf := SELF.hasItems; // set the boolean field (.tf) in the received notice
   ...
   end;
-  result := aNotice;
 end;
 ```
 
