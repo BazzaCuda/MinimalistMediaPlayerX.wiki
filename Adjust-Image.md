@@ -31,8 +31,8 @@ Control | Action
 **[4]**                     | reset rotation to normal/not rotated
 &nbsp; ||
 **Saturation** ||
-**[{]**                     | decrease saturation. Can be held down for rapid decrease
-**[}]**                     | increase saturation. Can be held down for rapid increase
+**{**                     | decrease saturation. Can be held down for rapid decrease
+**}**                     | increase saturation. Can be held down for rapid increase
 **[;]**                     | reset saturation to normal
 &nbsp; ||
 **Zoom** ||
