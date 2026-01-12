@@ -3,7 +3,7 @@ You can make adjustments to the displayed image or video picture/frame to alter<
 
 An HD screenshot of the image/frame will include your adjustments (see **Screenshots**)
 
-- if you navigate to a different media file, your current adjustments will remain in effect until you cancel any or all of them
+- if you navigate to a different media file, your current adjustments will remain in effect and be applied to the next media as well, until you cancel any or all of them
 - increasing the Gamma can often give better results than increasing the Brightness
 
 Control | Action
