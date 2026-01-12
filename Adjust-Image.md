@@ -5,39 +5,41 @@ An HD screenshot of the image/frame will include your adjustments (see **Screens
 
 If you navigate to a different media file, your current adjustments will remain in effect until you cancel any or all of them
 
+NB increasing the Gamma can often give better results than increasing the Brightness
+
 Control | Action
 ------- | ------
-**BACKSPACE**             | reset all adjustments to their defaults:<br /> brightness, contrast, gamma, pan, rotation, saturation, speed, zoom
+**[BACKSPACE]**             | reset all adjustments to their defaults:<br /> brightness, contrast, gamma, pan, rotation, saturation, speed, zoom
 &nbsp; ||
 **Brightness** ||
-**-**                     | decrease brightness. Can be held down for rapid decrease
-**=**                     | increase brightness. Can be held down for rapid increase
-**0**                     | reset brightness to normal
+**[-]** (hyphen)            | decrease brightness. Can be held down for rapid decrease
+**[=]**                     | increase brightness. Can be held down for rapid increase
+**[0]**                     | reset brightness to normal
 &nbsp; ||
 **Contrast** ||
-**8** (Hyphen)            | decrease contrast. Can be held down for rapid decrease
-**9**                     | increase contrast. Can be held down for rapid increase
-**2**                     | reset contrast to normal
+**[8]**                     | decrease contrast. Can be held down for rapid decrease
+**[9]**                     | increase contrast. Can be held down for rapid increase
+**[2]**                     | reset contrast to normal
 &nbsp; ||
 **Gamma** ||
-**[**                     | decrease gamma. Can be held down for rapid decrease
-**]**                     | increase gamma. Can be held down for rapid increase
-**'** (single quote)      | reset gamma
+**[**                       | decrease gamma. Can be held down for rapid decrease
+**]**                       | increase gamma. Can be held down for rapid increase
+**[']** (single quote)      | reset gamma
 &nbsp; ||
 **Rotate** ||
-**Pg Up**                 | rotate video left/anti-clockwise (you must have first rotated right at least once)
-**Pg Dn**                 | rotate video right/clockwise (you must do this at least once before you can rotate left)
-**4**                     | reset rotation to normal/not rotated
+**[Pg Up]**                 | rotate video left/anti-clockwise (you must have first rotated right at least once)
+**[Pg Dn]**                 | rotate video right/clockwise (you must do this at least once before you can rotate left)
+**[4]**                     | reset rotation to normal/not rotated
 &nbsp; ||
 **Saturation** ||
-**{**                     | decrease saturation. Can be held down for rapid decrease
-**}**                     | increase saturation. Can be held down for rapid increase
-**;**                     | reset saturation to normal
+**[{]**                     | decrease saturation. Can be held down for rapid decrease
+**[}]**                     | increase saturation. Can be held down for rapid increase
+**[;]**                     | reset saturation to normal
 &nbsp; ||
 **Zoom** ||
-**I**                     | zoom **[I]**n. Can be held down for rapid zooming in
-**O**                     | zoom **[O]**ut. Can be held down for rapid zooming out
-**U**                     | **[U]**nzoom, i.e. re-fit the video to the window
+**[I]**                     | zoom **[I]**n. Can be held down for rapid zooming in
+**[O]**                     | zoom **[O]**ut. Can be held down for rapid zooming out
+**[U]**                     | **[U]**nzoom, i.e. re-fit the video to the window
 &nbsp; ||
 **Image & Thumbnail Browser** ||
 Ctrl and **Mouse Wheel** up/down       | zoom image in/out. add **[Shift]** to increase zoom amount
