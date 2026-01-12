@@ -7,7 +7,7 @@ If you navigate to a different media file, your current adjustments will remain 
 
 Control | Action
 ------- | ------
-**BACKSPACE**             | reset all adjustments to their defaults: brightness, contrast, gamma, pan, rotation, saturation, speed, zoom
+**BACKSPACE**             | reset all adjustments to their defaults:<br /> brightness, contrast, gamma, pan, rotation, saturation, speed, zoom
 &nbsp; ||
 **Brightness** ||
 **-**                     | decrease brightness. Can be held down for rapid decrease
