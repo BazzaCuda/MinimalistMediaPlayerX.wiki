@@ -26,5 +26,6 @@ In **MMP** this is called _tabbing_
 Caps Lock On | &nbsp; | [T] | Tab forwards 1/200th of the total duration
 Caps Lock On | Ctrl   | [T] | Tab _backwards_ 1/200th of the total duration
 
-
-N.B. tabbing by a 50th/100th/200th of the total duration, rather than by a set number of seconds, allows you to tab through all audio and video files at the same rate relative to their various durations
+<div align="center">
+N.B. tabbing by a 50th/100th/200th of the total duration <br /> rather than by a set number of seconds <br />allows you to tab through all audio and video files at the same rate<br /> relative to their various durations
+</div>
