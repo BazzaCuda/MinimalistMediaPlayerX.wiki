@@ -27,4 +27,4 @@ Caps Lock On | &nbsp; | [T] | Tab forwards 1/200th of the total duration
 Caps Lock On | Ctrl   | [T] | Tab _backwards_ 1/200th of the total duration
 
 
-N.B. tabbing by a 50th/100th/200th of the total duration, rather than a set number of seconds, allows you to tab through all audio and video files at the same rate relative to their various durations
+N.B. tabbing by a 50th/100th/200th of the total duration, rather than by a set number of seconds, allows you to tab through all audio and video files at the same rate relative to their various durations
