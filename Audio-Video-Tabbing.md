@@ -32,12 +32,10 @@ Caps Lock On | Ctrl   | [T] | Tab _backwards_ 1/200th of the total duration
 
 Control | Action
 ------- | ------
-[Ctrl] and mouse | hold down a Ctrl key and move your mouse along the progress bar
-**MMP** will rapidly "scrub"/"jog" backwards and forwards through your audio or video file
+[Ctrl] and mouse | hold down a Ctrl key and move your mouse along the progress bar **MMP** will rapidly "scrub"/"jog" backwards and forwards through your audio or video file
 &nbsp; ||
 Audio & Video Timeline Editor | (see **Editiing**)
-vertical cursor | grap the vertical cursor and move it along the Timeline
-**MMP** will rapidly "scrub"/"jog" backwards and forwards through your audio or video file
+vertical cursor | grap the vertical cursor and move it along the Timeline **MMP** will rapidly "scrub"/"jog" backwards and forwards through your audio or video file
 
 <div align="center">
 N.B. tabbing by a 50th/100th/200th of the total duration <br /> rather than by a set number of seconds <br />allows you to tab through all audio and video files at the same rate<br /> relative to their various durations
