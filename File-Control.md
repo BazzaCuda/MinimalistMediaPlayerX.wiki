@@ -2,7 +2,7 @@
 
 Control | Action
 ------- | ------
-**[INSERT]**                | copy media file name (without the extension) to the clipboard. e.g. for saving the project file after [F12]
+**[INSERT]**                | copy the media file name (without the extension) to the clipboard<br />useful for saving a project file after opening the media file in an external app using [F10], [F11] or [F12]
 **[DEL]**                   | [D]elete current media file (after confirmation)
 Ctrl-**[DEL]**              | [D]elete all files in the current media file's folder (after user confirmation)<br />subfolders are not affected<br />deletion functions can be disabled in _MinimalistMediaPlayer.conf_
 Ctrl-Shift-**[C]**          | [C]leanup leftover audio and video editing files in the current playlist folder (.key, .log, .mmp, .seg, etc.)
