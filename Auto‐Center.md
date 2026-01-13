@@ -12,8 +12,8 @@ Unless you explicitly move the **MMP** window off-center, somehow, it will alway
 
 Control | Action
 ------- | ------
-**[H]** | reactivate [H]orizontal _(and vertical)_ "Auto-Center" and reposition the window
-**[M]** | reactivate [H]orizontal _(and vertical)_ "Auto-Center" and _resize_ and reposition the window
+**[H]** | reactivate [H]orizontal _(and vertical)_ "Auto-Center" and re-center the window
+**[M]** | reactivate [H]orizontal _(and vertical)_ "Auto-Center" and _resize_ and re-center the window
 <br />
 <br />
 <br />
