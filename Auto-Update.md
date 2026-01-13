@@ -6,7 +6,7 @@ Setting | Effect
 [autoUpdate=yes] | opening the About Box with Ctrl-**[A]** will check for updates |
 
 - with _Auto Update_ turned on, when you then open the Ctrl-**[A]** About Box, **MMP** will check the version you are currently running against the latest version that has been released
-- the ability to check online is dependent on two files being in your **MMP** folder: libeay32.dll and ssleay32.dll
+- the ability to check online is dependent on two files being in your **MMP** folder: _libeay32.dll_ and _ssleay32.dll_
 - without these two files, **MMP** is unable to make a secure connection to the internet
 - if your **MMP** version is out of date, **MMP** will automatically download the latest .zip file and unpack _MinimalistMediaPlayer.exe_
 - your currently-running version will be renamed and replaced by the newly-unpacked version
