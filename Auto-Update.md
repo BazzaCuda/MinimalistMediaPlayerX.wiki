@@ -19,8 +19,8 @@ Setting | Effect
 - when you do, you are advised to make backup copies of your existing files in case you decide to revert to them
 <br />
 
-- the release notes for each new version of **MMP** lists the versions of all the files in the latest .zip file<br />
-For example:
+- the release notes for each new version of **MMP** lists the versions of all the files in the latest .zip file
+- for example, the remaining text is taken directly from the 2026/01/05 Release Notes for v5.4.0
 
 **Asset files**<br />
 The "...full.zip" release file below contains everything you need to run **MMP: Minimalist Media Player**<br />
