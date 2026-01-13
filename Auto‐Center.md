@@ -9,9 +9,12 @@ The **MMP** window will resize (if necessary) in situ, to accommodate the dimens
 
 At any time, having moved the **MMP** window off-center, you can re-active _Auto-Center_ using **[H]**
 
+This is also true with **[M]**, which resizes **MMP** to the [M]aximum allowable for your desktop while also maintaining the media file's aspect ratio
+
 Control | Action
 ------- | ------
-**[H]** | reactivate "Auto-Center" and reposition the window
+**[H]** | reactivate [H]orizontal _(and vertical)_ "Auto-Center" and reposition the window
+**[M]** | reactivate [H]orizontal _(and vertical)_ "Auto-Center" and _resize_ and reposition the window
 <br />
 <br />
 <br />
