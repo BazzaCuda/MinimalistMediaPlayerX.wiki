@@ -1,9 +1,9 @@
 
 You can turn on _Auto Update_ either from the Shift-**[\\]** Config Dialog, or manually in the _MinimalistMediaPlayer.conf_ file
 
-Setting | Effect
-------  | ------
-[autoUpdate=yes] | opening the About Box with Ctrl-**[A]** will check for updates |
+| Setting | Effect|
+| ------  | ------ |
+| [autoUpdate=yes] | opening the About Box with Ctrl-**[A]** will check for updates |
 
 - with _Auto Update_ turned on, when you then open the Ctrl-**[A]** About Box, **MMP** will check the version you are currently running against the latest version that has been released
 - the ability to check online is dependent on two files being in your **MMP** folder: _libeay32.dll_ and _ssleay32.dll_
