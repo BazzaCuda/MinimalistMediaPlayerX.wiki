@@ -5,7 +5,7 @@ With the **MMP** media library management facilities, you get a lot of control o
 Control | Action
 ------- | ------
 **[R]**                     | [R]ename the current media file
-Ctrl-Shift-**[R]**          | [R]ename to a clean file name by replacing dirty characters with spaces
+Ctrl-Shift-**[R]**          | [R]ename to a clean file name by replacing dirty characters with spaces - see _Clean File Name_ in the Config Dialog
 **[F1]**                    | rename media file with category prefix 1 defined in _MinimalistMediaPlayer.conf_
 **[F2]**                    | rename media file with category prefix 2 defined in _MinimalistMediaPlayer.conf_
 **[F3]**                    | rename media file with category prefix 3 defined in _MinimalistMediaPlayer.conf_
@@ -29,6 +29,7 @@ Ctrl-**[U]** | undo Save/Move
 
 
 **Deleting Files**
+
 In order to delete a file or the contents of an entire folder
 1. that functionality must be enabled either from the Ctrl-**[\\]** Config Dialog, or manually in the _MinimalistMediaPlayer.conf_ file
 2. you must confirm, at least once, that you wish **MMP** to proceed
