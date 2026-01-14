@@ -1,4 +1,4 @@
-Welcome to the **MMP: Minimalist Media Player**'s Github wiki!
+Welcome to the **MMP: Minimalist Media Player** GitHub wiki!
 
 The official Wiki is steadily growing over at [Wiki](https://minimalistmediaplayer.com).
 
