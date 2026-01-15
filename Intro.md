@@ -17,7 +17,7 @@ _This_ Ctrl-_Shift_-**[H]** Full Help panel, on the other hand, gives a concise 
 All of the alphabetical controls (and many of the others, too) were chosen so that there was 
   - some direct link to a related word in English starting with that letter, or 
   - some relation between the key and the **MMP** control it represents, or
-  - some relation to other nearby keys on a typical, full-sized QWERTY keyboard, 
+  - some relation to other keys on a typical, full-sized QWERTY keyboard, 
   - this was [and is] a concerted effort to make all the controls as straight-forward to remember as possible
   - the ability for users to define custom keyboard overrides is in the development pipeline for **MMP**
 <br />
