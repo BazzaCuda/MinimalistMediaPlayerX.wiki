@@ -21,13 +21,13 @@ Shift-[**\\**] Config Dialog: Keyframes<br />
 - keyframe processing is now so fast that it is viable to leave keyframe processing turned on by default in the Config Dialog
 - with keyframes turned on, the vertical cursor will change color to indicate how accurate a cut will be if you start a segment at the cursor position
 - the vertical cursor coincides with the currently viewed position of the video file (or the audio file being listened to)
-- a segment will always contain at least the audio/video content you require, give or take a few frames - keyframes do not factor into where segments end
-- whether or not it might also include some content just prior to where you want the segment to start will be indicated by the vertical cursor
+- a segment will always contain at least the audio/video content you require, give or take a few frames - keyframes are not a factor in where segments end
+- whether or not it might also include some content just prior to where you want the segment to start will be indicated by the vertical cursor:
 <br />
 
-- a white cursor  (rough cut) indicates that the segment will start at least 1.0 seconds prior to where your segment starts
-- a yellow cursor (good cut)  indicates that the segment will start 0.5 seconds to 1.0 seconds prior to where your segment starts
-- a purple cursor (best cut)  indicates that the segment will start 0.0 to 0.5 seconds prior to where you segment starts
+- a white cursor  (rough cut) indicates that the exported segment will start at least 1.0 seconds prior to where your segment starts
+- a yellow cursor (good cut)  indicates that the exported segment will start 0.5 seconds to 1.0 seconds prior to where your segment starts
+- a purple cursor (best cut)  indicates that the exported segment will start 0.0 to 0.5 seconds prior to where you segment starts
 <br />
 
 | Control | Action |
