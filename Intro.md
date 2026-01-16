@@ -8,9 +8,12 @@ _This_ Ctrl-_Shift_-**[H]** Full Help panel, on the other hand, gives a concise 
 
 - **MMP** user options can be set via the Ctrl-**[\\]** Config Dialog and are recorded in the _MinimalistMediaPlayer.conf_ file
 - for user options, any reference to the _MinimalistMediaPlayer.conf_ file in these topics is also an implied reference to the Shift-**[\\]** Config Dialog
-- you can open the Shift-**[\\]** Config Dialog without closing this Full Help panel
 - when either Help Panel is open, all **MMP** controls are available to use
 - consequently, you can read up on a particular topic while also trying it out
+- you can also open the Shift-**[\\]** Config Dialog without closing this Full Help panel
+
+<br />
+
 - when opened from the **Image & Thumbnail Browser** this panel will be set to "Stay On Top"
 - this is an unavoidable consequence of how the **Main Media Window** interacts with the **Image & Thumbnail Browser**
 <br />
