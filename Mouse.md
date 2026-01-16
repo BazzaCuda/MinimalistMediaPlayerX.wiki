@@ -1,4 +1,4 @@
-[Help Page: Aspect Ratio](Aspect Ratio)<br />
+[Help Page: Aspect Ratio](Aspect_Ratio)<br />
 
 | Control | Action |
 | ------- | ------ |
