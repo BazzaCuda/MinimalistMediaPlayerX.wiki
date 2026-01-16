@@ -22,7 +22,18 @@ If you are listening through an external device (e.g. via a Bluetooth transmitte
 | Ctrl-**[\\]** | bring audio forward, relative to the video |
 | Ctrl-**[/]**  | delay the audio, relative to the video |
 | &nbsp; ||
-| **Mouse Wheel** up/down | increase/decrease volume |
-| **&uarr;** (up arrow) | increase volume |
-| **&darr;** (down arrow) | decrease volume |
+| **[E]**                    | [E]ars - mute/unmute sound
+| &nbsp; ||
+| **[&uarr;]** up arrow     | increase the volume. Can be held down for rapid increase
+| **[&darr;]** down arrow   | decrease the volume. Can be held down for rapid decrease
+| &nbsp; ||
+| **Mouse Wheel** up/down   | increase/decrease the volume
+| &nbsp; ||
+| media keys ||
+| **Vol+**         | increase the volume. Can be held down for rapid increase
+| **Vol-**         | decrease the volume. Can be held down for rapid decrease
+| **Vol-mute**     | mute/unmute sound
+| &nbsp; ||
+| Ctrl-**[V]**     | set System [V]olume to Max
+
 
