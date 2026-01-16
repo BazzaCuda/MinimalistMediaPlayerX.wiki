@@ -10,7 +10,7 @@ _This_ Ctrl-_Shift_-**[H]** Full Help panel, on the other hand, gives a concise 
 - for user options, any reference to the _MinimalistMediaPlayer.conf_ file in these topics is also an implied reference to the Shift-**[\\]** Config Dialog
 - when either Help Panel is open, all **MMP** controls are available to use
 - consequently, you can read up on a particular topic while also trying it out
-- you can also open the Shift-**[\\]** Config Dialog without closing this Full Help panel
+- you can also open the Shift-**[\\]** Config Dialog without closing this Full Help panel first
 
 <br />
 
