@@ -32,6 +32,5 @@ Shift-[**\\**] Config Dialog: Keyframes<br />
 
 | Control | Action |
 | ------- | ------ |
-| &nbsp; ||
 | **[F]** | toggle key[F]rames on/off |
 
