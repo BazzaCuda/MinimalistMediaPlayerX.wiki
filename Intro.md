@@ -23,7 +23,7 @@ All of the alphabetical controls (and many of the others, too) were chosen so th
 <br />
 
 - the full Wiki for **MMP: Minimalist Media Player** can be read at [MinimalistMediaPlayer.com](https://minimalistmediaplayer.com)<br />
-- this can be accessed at any time from within *MMP** using Ctrl-**[W]**
+- this can be accessed at any time from within **MMP** using Ctrl-**[W]**
 <br />
 <br />
 
