@@ -1,8 +1,9 @@
-
 <br />
-
 Shift-[**\\**] Config Dialog: User-Defined Folders<br />
 <br />
+
+In the **Image & Thumbnail Browser** all of the Function Keys are reserved for you to assign folders to
+
 
 
 - up to 15 user folders can be set for moving your files with one keystroke
