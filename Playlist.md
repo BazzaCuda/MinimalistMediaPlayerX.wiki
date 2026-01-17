@@ -20,10 +20,10 @@ _For audio and video formats, Ctrl-[P] is now redundant because the Main Media W
 | Control | Action |
 | ------- | ------ |
 | Shift-**[Home]**            | toggle shuffle mode on and off
-| **[A]**                     | play the first media file in the playlist ([Z]/[END] plays last)
-| **[HOME]**                  | play the first media file in the playlist ([Z]/[END] plays last)
-| **[Z]**                     | play the last media file in the playlist ([A]/[HOME] plays the first)
-| **[END]**                   | play the last media file in the playlist ([A]/[HOME] plays the first)
+| **[A]**                     | play the first media file in the playlist - [Z]/[END] plays last
+| **[HOME]**                  | play the first media file in the playlist - [Z]/[END] plays last
+| **[Z]**                     | play the last media file in the playlist - [A]/[HOME] plays the first
+| **[END]**                   | play the last media file in the playlist - [A]/[HOME] plays the first
 | **[W*]*                     | [W]atch the next video in the list (or play the next audio)
 | **Numpad [ENTER**           | [W]atch the next video in the list (or play the next audio)
 | **[P]**                     | show/hide the [P]laylist
