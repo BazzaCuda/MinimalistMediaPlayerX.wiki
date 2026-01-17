@@ -30,4 +30,4 @@ _For audio and video formats, Ctrl-[P] is now redundant because the Main Media W
 | **[Q]**                     | play the previous media file in the [Q]ueue/playlist
 | **[L]**                     | re[L]oad the playlist with all supported media files from the current folder that match your filter<br />Useful when you have knowingly changed the folder contents while the app is running<br />Saves having to restart the app to access the new folder contents
 | &nbsp; ||
-| Ctrl-**[P]**                | toggle [P]laylist filtering on/off in the Main Media Window (images only and now synonymous with [spacebar] play/pause/resume slideshow |
+| Ctrl-**[P]**                | toggle [P]laylist filtering on/off in the Main Media Window (images only and now synonymous with [spacebar] play/pause/resume slideshow) |
