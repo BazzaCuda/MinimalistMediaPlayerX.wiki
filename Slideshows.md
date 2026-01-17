@@ -27,6 +27,7 @@ In the Main Media Window's slideshow, the following slideshow control is availab
 - if you are running a slideshow in the Main Media Window and you switch to the **Image & Thumbnail Browser** (Ctrl-**[I]**, **[T]** or **[Y]**) the slideshow will be paused automatically
 
 **Image & Thumbnail Browser**
+
 The following slideshow controls are available in the **Image & Thumbnail Browser**
 
 | Control | Action |
