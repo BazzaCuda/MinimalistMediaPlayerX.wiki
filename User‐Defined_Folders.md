@@ -2,6 +2,8 @@
 Shift-[**\\**] Config Dialog: User-Defined Folders<br />
 <br />
 
+Currently being edited!
+
 This functionality is only available in the ''Image & Thumbnail Browser''. It is not available from the main window.<br />
 In the **Image & Thumbnail Browser** all of the Function Keys are reserved for you to assign folders to
 
