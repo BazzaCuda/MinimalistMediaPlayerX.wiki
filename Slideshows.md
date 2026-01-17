@@ -1,9 +1,13 @@
 [Wiki Page: Slideshows](https://minimalistmediaplayer.com/image/slideshow)
+[Help Page: Playlist Filter](Playlist)<br />
+<br />
+[Config Dialog: Playlist Filter](ConfigDialog:Playlist Filter)<br />
+<br />
 
 Both the **Main Media Window** and the **Image & Thumbnail Browser** provide slideshows
 
 - the slideshow in the **Image & Thumbnail Browser** is more specialized towards images and has more controls
-- the slideshow in the main **MMP** is more generalized (and will include audio and video files in a mixed folder)
+- the slideshow in the main **MMP** is more generalized (and will include audio and video files with a mixed folder and a mixed playlist filter)
 - both are useful depending on your requirements at the time
 - both slideshows make use of a setting in the _minimalistmediaplayer.conf_ file: _slideshowIntervalMs=500_, followed by the number of milliseconds to display each image.
 - if you set this duration, both slideshows will take this as the starting speed
