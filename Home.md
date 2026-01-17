@@ -4,7 +4,7 @@ The official Wiki is steadily growing over at [Wiki](https://minimalistmediaplay
 
 It contains a [steadily growing] comprehensive and detailed explanation of all of `MMP`'s many controls and features to help you get the most out of `MMP`.
 
-The majority of the pages _here_ are copies of the topics displayed in the Ctrl-Shift-[H] "Full Help" panel, released in `V5.5.0`...
+The majority of the pages _here_ are copies of the topics displayed in the Ctrl-Shift-[H] "Full Help" panel, due to be released in `v6.0.0`...
 
 ...except these two<br />
 1. [Lossless Audio/Video Editing](https://github.com/BazzaCuda/MinimalistMediaPlayerX/wiki/Lossless-Audio-Video-editing)
