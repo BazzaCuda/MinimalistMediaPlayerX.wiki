@@ -16,7 +16,6 @@ and to also set "Open Image in Browser" and "Exit Browser = Exit MMP"**
 NB: _With the filter format set to Image Ctrl-[P]laylist Filter on/off is now the same as [Spacebar] slideshow on/off_<br />
 _For audio and video formats, Ctrl-[P] is now redundant because the playlist will now always match your filter_
 
-
 | Control | Action |
 | ------- | ------ |
 | Shift-**[Home]**            | toggle shuffle mode on and off
@@ -26,7 +25,8 @@ _For audio and video formats, Ctrl-[P] is now redundant because the playlist wil
 | **[END]**                   | play the last media file in the playlist ([A]/[HOME] plays the first)
 | **[W*]*                     | [W]atch the next video in the list (or play the next audio)
 | **Numpad [ENTER**           | [W]atch the next video in the list (or play the next audio)
-| **[P]**                     | show/hide the [P]laylist
 | Ctrl-**[P]**                | toggle [P]laylist filtering on/off in the Main Media Window (images only and now synonymous with [spacebar] play/pause/resume slideshow |
 | **[Q]**                     | play the previous media file in the [Q]ueue/playlist
 | **[L]**                     | re[L]oad the playlist with all supported media files from the current folder. Useful when you have knowingly changed the folder contents while the app is running. Saves having to restart the app to access the new folder contents
+| &nbsp; ||
+| **[P]**                     | show/hide the [P]laylist
