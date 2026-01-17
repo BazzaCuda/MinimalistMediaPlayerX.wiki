@@ -25,7 +25,7 @@
 - keyframe processing is now so fast that it is viable to leave keyframe processing turned on by default in the [Config Dialog](ConfigDialog:Keyframes)
 - with keyframes turned on, the vertical cursor will change color to indicate how accurate a cut will be if you start a segment at the cursor position
 - the vertical cursor coincides with the currently viewed position of the video file
-- a segment will always contain at least the audio/video content you require, give or take a few frames - keyframes are not a factor in where segments end
+- a segment will always contain at least the video content you require, give or take a few frames - keyframes are not a factor in where segments end
 - whether or not a segment might also include some content just prior to where you want the segment to start will be indicated by the vertical cursor:
 <br />
 
