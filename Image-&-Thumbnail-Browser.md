@@ -55,7 +55,7 @@ You can return to the **Image & Thumbnail Browser** or launch it at any time fro
 | Main Media Window ||
 | Ctrl-**[I]**                | on an image, open this [I]mage in the [I]mage & Thumbnail Browser |
 | **[T]**                     | on an image, open the Image & [T]humbnail Browser in Thumbnail Mode |
-| **[T]**                     | on an audio or video file, [[T]ab](Tabbing) as normal |
+| **[T]**                     | on an audio or video file, [Tab](Tabbing) forwards as normal |
 | **[Y]**                     | on any media file, open the Image & Thumbnail Browser in Thumbnail Mode |
 | &nbsp; ||
 | Additional ||
