@@ -151,7 +151,10 @@ When showing a page of thumbnails, you can resize the window to show more thumbn
 **Zoom**<br />
 [Help Page: Zoom](Zoom)<br />
 
-**Slideshow**
+**Slideshows**<br />
+[Help Page: Slideshows](Slideshows)<br />
+
+**Slideshow Controls**
 
 | Control | Action |
 | ------ | ------ |
