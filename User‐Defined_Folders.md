@@ -64,16 +64,9 @@ folder12=<br />
 
 | Control | Action |
 | ------- | ------ |
-| **[K]** | Mark the current file as "[K]ept" - the file will be renamed with a leading "! "<br />This will bring the file to the top of the folder in your File Explorer software |
-| Ctrl-**[K]** | Delete all except the "[K]ept" files in the current folder - requires user-confirmation
-
-
-To //**copy**// an image to the ''Copied'' folder, press ''[C]''
-
-To //**save**// (i.e. move) an image to the ''Saved'' folder, press ''[S]'';
-
-To //**move**// an image to any of the other folders, just press the corresponding function key, ''[F1]'' to ''[F12]''((a future release of ''MMP'' will display a handy panel listing your folder settings));
-
-Whether you've moved an image using ''[S]'' or any of the functions keys, you can [U]ndo the move by pressing ''Ctrl [U]''\\ ''MMP'' will move the image back to the folder you're working on. ''MMP'' maintains an unlimited list of undos
-
-You can quickly mark an image as ''Keep'' by pressing ''[K]''. This will rename the file to have a leading exclamation mark/point and a space ''! '' to bring the file to the top of the folder in your File Explorer. You can then return to your File Explorer and the ''Keep'' files will be separated from the others in that folder
+| **[K]** | Mark the current file as "[K]ept" - the file will be renamed with a leading "! "<br />This will bring the file to the top of the folder in your File Explorer software, separated from the other files |
+| Ctrl-**[K]** | Delete all except the "[K]ept" files in the current folder - requires user-confirmation |
+| **[C]** | copy the current image to the _copied=_ folder |
+| **[S]** | save/move the current image to the _saved=_ folder |
+| **[F1]** to **[F12]** | move the current image to the corresponding _folder1=_, _folder2=_ folder |
+| Ctrl-**[U]** | [U]ndo any "Move" operation and move the image back to the folder you're working on<br />**MMP** maintains an unlimited undo list |
