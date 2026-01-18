@@ -1,12 +1,9 @@
 [Help Page: User-Defined Folders](User-Defined_Folders)<br />
 [Config Dialog: File Deletion](ConfigDialog:File_Deletion)<br />
 <br />
-
-Shift-[**\\**] Config Dialog: File Deletion<br />
-<br />
 With the **MMP** media library management facilities, you get a lot of control over what media files are called and where they reside
 
-Each of the file-deletion categories must be explicitly enabled in the Config Dialog or **MMP** will reject the deletion command
+- each of the file-deletion categories must be explicitly enabled in the Config Dialog or **MMP** will reject the deletion command
 
 **Renaming Files**
 
