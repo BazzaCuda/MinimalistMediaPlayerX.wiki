@@ -1,72 +1,71 @@
 <br />
-Shift-[**\\**] Config Dialog: User-Defined Folders<br />
+[Config Dialog: User-Defined Folders](ConfigDialog:User-Defined_Folders)<br />
 <br />
 
 Currently being edited!
 
-This functionality is only available in the ''Image & Thumbnail Browser''. It is not available from the main window.<br />
-In the **Image & Thumbnail Browser** all of the Function Keys are reserved for you to assign folders to
+**User-Defined Folders for Managing your Image Library**
 
-- up to 15 user folders can be set for moving your files with one keystroke
+The majority of this functionality is only available in the **Image & Thumbnail Browser**<br />
+A small subset (save, move, keep) is available from the main window.<br />
+
+**Image & Thumbnail Browser**
+
+- in the **Image & Thumbnail Browser** all of the Function Keys are reserved for you to assign folders to
+- up to 15 user folders can be set for copying and moving your files to with one keystroke
+- this allows you to go through your image collection and organize the images into folders based on category or subject matter, or whatever designations you require
 - Each folder can be specified as either the fully-qualified path to a folder, e.g. C:\Pictures\...
-- ... or it can be the name of a subfolder within the Base Folder
+- ... or it can be the name of a subfolder within the Base Folder, e.g. "Funny Memes"
+- the Base Folder is always a fully-qualified path to a folder, e.g. "B:\Image Library\"
 - you can mix-and-match these settings according to your requirements
-- **MMP** will create a folder for you the first time you use its corresponding key
+- **MMP** will create the required folder for you the first time you use its corresponding key
+- you can copy or move a file to any folder, anywhere on your computer.
+<br />
+
+**The 15 User-Defined Folders**
+
+In the copy of the _MinimalistMediaPlayer.conf_ file that ships with **MMP** you can see the blank entries for the Base Folder and the 15 User-Defined Folders that are the subject of the Move, Save, Copy operations:<br />
+<br />
+baseFolder=<br />
+copied=<br />
+saved=<br />
+moved=<br />
+folder1=<br />
+folder2=<br />
+folder3=<br />
+folder4=<br />
+folder5=<br />
+folder6=<br />
+folder7=<br />
+folder8=<br />
+folder9=<br />
+folder10=<br />
+folder11=<br />
+folder12=<br />
+<br />
+- you only need to define the Base Folder if you set any of the other folders as the name of a sub-folder
+- if all the folders you use are fully-qualified paths then you don't need the Base Folder at all
+- if you _do_ set the Base Folder then, strictly speaking, you're not required to set any of the others
+- in that case, when you Move, Save or Copy a file, **MMP** will automatically create subfolders called 'moved', 'saved', 'copied', 'folder1', 'folder2', etc., within the Base Folder
+
+
+**Main Media Window**
 
 | Control | Action |
 | ------- | ------ |
-| &nbsp; ||
+| **[K]** | Mark the current file as "[K]ept" - the file will be renamed with a leading "! "<br />This will bring the file to the top of the folder in your File Explorer software |
+| Ctrl-**[K]** | Delete all except the "[K]ept" files in the current folder - requires user-confirmation
+| Ctrl-**[M]** | [M]ove the file to the "moved=" user folder
+| Shift-**[M]** | _same_ - alias for Ctrl-[M]
+| Shift-**[S]** | [S]ave/move the file to the "saved=" user folder
+| &nbsp; | There is no undo function in the **Main Media Window** |
 
+**Image & Thumbnail Browser**
 
-
-
-
-You can //**copy**// or //**move**// an image to any of 15 user-defined folders, anywhere on your computer. 
-
-This allows you to go through your image collection and organize the images into folders based on category or subject matter, or whatever designations you require
-
-All 12 function keys can be assigned a destination folder on your computer.
-
-There are also two special folders, ''Copied'' and ''Saved''.
-
-Where the files are actually copied or moved to is determined by how you setup your ''MinimalistMediaPlayer.conf''((a future release of ''MMP'' will have an //options// panel for configuring this file)) file.
-
-When you first install ''MMP'' it contains the following entries:
-
-<WRAP border>''\\
-baseFolder=\\
-Copied=\\
-Saved=\\
-folder1=\\
-folder2=\\
-folder3=\\
-folder4=\\
-folder5=\\
-folder6=\\
-folder7=\\
-folder8=\\
-folder9=\\
-folder10=\\
-folder11=\\
-folder12=\\
-''</WRAP>
-\\
-The base folder is optional, but if you set it, strictly speaking you don't //need// to set any of the others. In that case, when you move or copy a file, ''MMP'' will create folders called 'Saved', 'Copied', 'folder1', 'folder2', etc., within the base folder.
-
-If you want to call the folders something else you may do so by placing your preferred name after the equals sign((what comes //before// the equals sign is mandatory!)).\\
-e.g. ''Saved=keep these for later''
-
-Alternatively, any of the folders can be specified as fully-qualified paths, e.g.\\
-''Copied=c:\copied images\''\\
-''folder1=D:\memes\''\\
-
-You can also setup any combination of the two: a mixture of 
-  * folder names within the base folder, and 
-  * full paths to folders anywhere on your computer.
-
-<WRAP box tip round>It's always good practice to include the backslash at the end of fully-qualified folder paths, but ''MMP'' will always add one if you haven't.\\ //**Don't**// include a backslash if you're just specifying a named folder within the base folder.</WRAP>
-
-<WRAP box tip round>Base folder, if specified, must always be a full path to a folder, e.g. ''baseFolder=C:\My Image Library\''</WRAP>
+| Control | Action |
+| ------- | ------ |
+| **[K]** | Mark the current file as "[K]ept" - the file will be renamed with a leading "! "<br />This will bring the file to the top of the folder in your File Explorer software |
+| Ctrl-**[K]** | Delete all except the "[K]ept" files in the current folder - requires user-confirmation
 
 
 To //**copy**// an image to the ''Copied'' folder, press ''[C]''
@@ -75,6 +74,6 @@ To //**save**// (i.e. move) an image to the ''Saved'' folder, press ''[S]'';
 
 To //**move**// an image to any of the other folders, just press the corresponding function key, ''[F1]'' to ''[F12]''((a future release of ''MMP'' will display a handy panel listing your folder settings));
 
-<WRAP box tip round>Whether you've moved an image using ''[S]'' or any of the functions keys, you can [U]ndo the move by pressing ''Ctrl [U]''\\ ''MMP'' will move the image back to the folder you're working on. ''MMP'' maintains an unlimited list of undos.</WRAP>
+Whether you've moved an image using ''[S]'' or any of the functions keys, you can [U]ndo the move by pressing ''Ctrl [U]''\\ ''MMP'' will move the image back to the folder you're working on. ''MMP'' maintains an unlimited list of undos
 
-<WRAP box tip round>You can quickly mark an image as ''Keep'' by pressing ''[K]''. This will rename the file to have a leading exclamation mark/point and a space ''! '' to bring the file to the top of the folder in your File Explorer. You can then return to your File Explorer and the ''Keep'' files will be separated from the others in that folder.</WRAP>
+You can quickly mark an image as ''Keep'' by pressing ''[K]''. This will rename the file to have a leading exclamation mark/point and a space ''! '' to bring the file to the top of the folder in your File Explorer. You can then return to your File Explorer and the ''Keep'' files will be separated from the others in that folder
