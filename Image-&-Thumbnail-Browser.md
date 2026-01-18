@@ -84,9 +84,9 @@ You can return to the **Image & Thumbnail Browser** or launch it at any time fro
 | **[&darr;]**&nbsp;down&nbsp;arrow| go DOWN one folder |
 | **[&uarr;]**&nbsp;up&nbsp;arrow | go UP one folder |
 | &nbsp; ||
-| **[D]** || go DOWN one folder/[D]irectory |
-| **[E]** || go UP one folder/Directory (E is up from D on a QWERTY keyboard) |
-| Ctrl-**[D]** || go UP one folder/[D]irectory |
+| **[D]** | go DOWN one folder/[D]irectory |
+| **[E]** | go UP one folder/Directory (E is up from D on a QWERTY keyboard) |
+| Ctrl-**[D]** | go UP one folder/[D]irectory |
 
 _**Folders which don't contain any images will be skipped until MMP finds a folder which does!**_
 <br />
