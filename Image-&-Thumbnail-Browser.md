@@ -23,7 +23,11 @@
 - conversely, opening an _image_ file from your File Explorer software will launch **MMP** directly into the **Image & Thumbnail Browser**
 - hitting **[Escape]** to exit either of the windows will close **MMP**
 
------- 
+------
+<div align="center">
+<b>Image & Thumbnail Browser</b>
+</div>
+<br />
 With the **Image & Thumbnail Browser** you can browse through your entire image library as thumbnails and/or full size
 <br />
 <br />
