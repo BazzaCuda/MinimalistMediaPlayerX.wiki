@@ -1,6 +1,14 @@
 [Wiki Page: Screenshots](https://minimalistmediaplayer.com/image/screenshots)<br />
 [Help Page: Screenshots](Screenshots)<br />
+[Help Page: Auto-Center](Auto-Center)<br />
 <br />
+
+The **Main Media Window** can be resized using either keyboard controls or the mouse
+
+- as you resize the window, the new dimensions will be displayed in the Notification Area (bottom right corner)
+- if you take an **MMP** screenshot, the High Definition .png file will have the same dimensions as the window*
+
+* actually, the height will have one pixel extra - in the Image & Thumbnail Browser both width and height will be exact
 
 | Control | Action |
 | ------- | ------ |
@@ -15,3 +23,5 @@
 | Ctrl-**[9]**          | Auto-arrange up to 4 (or more) simultaneous videos
 | Ctrl-**[0]**          | close all running instances of **MMP**
 | Left button down      | drag the media window around the screen
+
+**[H]** and **[M]** re-establish [Auto-Center](Auto-Center)
