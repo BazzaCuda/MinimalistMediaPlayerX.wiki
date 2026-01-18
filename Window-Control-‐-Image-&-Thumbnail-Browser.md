@@ -15,8 +15,8 @@ Control | Action |
 | **[G]**               | [G]reater window size. Can be held down for rapid increase
 | Ctrl-**[G]**          | reduce, i.e. un[G]reater, the window size. Can be held down for rapid decrease
 | **[H]**               | position the window [H]orizontally (and Vertically) in the center of the screen
-| **[J]**               |
-| **[M]**               | Maximize the video to the largest allowable by the screen whilst maintaining the correct aspect ratio.<br />Very occasionally, the window might be positioned so that the bottom edge is behind the Windows taskbar. This corrects that
+| **[J]**               | ad[J]ust the window to fit the aspect ratio of the image
+| **[M]**               | [M]aximize the video to the largest allowable by the screen whilst maintaining the correct aspect ratio.<br />Very occasionally, the window might be positioned so that the bottom edge is behind the Windows taskbar. This corrects that
 | **[N]**               | mi[N]imize window to the Windows taskbar
 | Left button down      | drag the media window around the screen - this cancels _Auto-Center_
 | &nbsp; ||
