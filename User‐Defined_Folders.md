@@ -56,7 +56,10 @@ folder12=<br />
 | Ctrl-**[M]** | [M]ove the file to the "moved=" user folder
 | Shift-**[M]** | _same_ - alias for Ctrl-[M]
 | Shift-**[S]** | [S]ave/move the file to the "saved=" user folder
-| &nbsp; | There is no undo function in the **Main Media Window** |
+| &nbsp; | There is no undo function in the **Main Media Window**
+
+In the Main Media Window, Move and Save do exactly the same thing (move a file) but their destinations are different<br />
+This gives you a cut-down way _(in comparison to the full-blown functionality in the Image & Thumbnail Browser)_ to put audio and video files into two different categories
 
 **Image & Thumbnail Browser**
 
@@ -69,3 +72,5 @@ folder12=<br />
 | **[F1]** to **[F12]** | move the current image to the corresponding _folder1=_, _folder2=_ folder |
 | Ctrl-**[U]** | [U]ndo any "Move" operation and move the image back to the folder you're working on<br />**MMP** maintains an unlimited undo list |
 | Ctrl-**[Z]** | _same_ - alias for Ctrl-[U] |
+
+In the Image & Thumbnail Browser, Copy and Save operate differently, as you would expect, _and_ their destinations are different<br />
