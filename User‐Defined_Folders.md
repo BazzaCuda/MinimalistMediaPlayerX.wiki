@@ -53,9 +53,9 @@ folder12=<br />
 | ------- | ------ |
 | **[K]** | Mark the current file as "[K]ept" - the file will be renamed with a leading "! "<br />This will bring the file to the top of the folder in your File Explorer software |
 | Ctrl-**[K]** | Delete all except the "[K]ept" files in the current folder - requires user-confirmation
-| Ctrl-**[M]** | [M]ove the file to the "moved=" user folder
+| Ctrl-**[M]** | [M]ove the file to the _moved=_ user folder
 | Shift-**[M]** | _same_ - alias for Ctrl-[M]
-| Shift-**[S]** | [S]ave/move the file to the "saved=" user folder
+| Shift-**[S]** | [S]ave/move the file to the _saved=_ user folder
 | &nbsp; | There is no undo function in the **Main Media Window**
 
 In the Main Media Window, Move and Save do exactly the same thing (move a file) but their destinations are different<br />
