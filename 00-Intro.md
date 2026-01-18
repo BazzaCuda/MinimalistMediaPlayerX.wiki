@@ -7,7 +7,7 @@ _To close this help panel, either hit **[Escape]** or use Ctrl-Shift-**[H]** aga
 The Ctrl-**[H]** Quick Help panels (available from the **Main Media Window** and the **Image & Thumbnail Browser**) give a compact summary of all the user-controls available in those windows
 
 **_This_** Ctrl-_Shift_-**[H]** Full Help panel, on the other hand, gives a concise but much more detailed explanation for each topic. It is therefore more suitable for quickly understanding a particular aspect of **MMP**
-- it will adjust its contents depending on whether you invoke it from the **Main Media Window** or the **Image & Thumbnail Browser**
+- it will adjust its contents depending on whether you invoke it<br /> from the **Main Media Window** or the **Image & Thumbnail Browser**
 <br />
 <br />
 
