@@ -12,7 +12,7 @@ A small subset (save, move, keep) is available from the Main Media Window<br />
 **Image & Thumbnail Browser**
 
 - in the **Image & Thumbnail Browser** all of the Function Keys are reserved for you to assign folders to
-- up to 15 user folders can be set for copying and moving your files to with one keystroke
+- up to 15 user folders can be set for copying and moving your files with one keystroke
 - this allows you to go through your image collection and organize the images into folders based on category or subject matter, or whatever designations you require
 - Each folder can be specified as either the fully-qualified path to a folder, e.g. C:\Pictures\...
 - ... or it can be the name of a subfolder within the Base Folder, e.g. "Funny Memes"
