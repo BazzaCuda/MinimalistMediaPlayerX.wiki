@@ -7,7 +7,7 @@ Currently being edited!
 **User-Defined Folders for Managing your Image Library**
 
 The majority of this functionality is only available in the **Image & Thumbnail Browser**<br />
-A small subset (save, move, keep) is available from the main window.<br />
+A small subset (save, move, keep) is available from the Main Media Window<br />
 
 **Image & Thumbnail Browser**
 
