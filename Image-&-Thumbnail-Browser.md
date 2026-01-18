@@ -63,8 +63,8 @@ You can return to the **Image & Thumbnail Browser** or launch it at any time fro
 
 | Control | Action |
 | ------ | ------ |
-|**[&rarr;]** right&nbsp;arrow| show NEXT image or thumbnail page |
-|**[&larr;]** left&nbsp;arrow | show PREVIOUS image or thumbnail page |
+|**[&rarr;]**&nbsp;right&nbsp;arrow| show NEXT image or thumbnail page |
+|**[&larr;]**&nbsp;left&nbsp;arrow | show PREVIOUS image or thumbnail page |
 | &nbsp; ||
 |**[W]** | [W]atch, ie.show, NEXT image or thumbnail page |
 |**[Q]** | show PREVIOUS image or thumbnail page (Q is previous to W on a QWERTY keyboard) |
@@ -81,8 +81,8 @@ You can return to the **Image & Thumbnail Browser** or launch it at any time fro
 
 | Control | Action |
 | ------ | ------ |
-| **[&darr;]** down&nbsp;arrow| go DOWN one folder |
-| **[&uarr;]** up&nbsp;arrow | go UP one folder |
+| **[&darr;]**&nbsp;down&nbsp;arrow| go DOWN one folder |
+| **[&uarr;]**&nbsp;up&nbsp;arrow | go UP one folder |
 | &nbsp; ||
 | **[D]** || go DOWN one folder/[D]irectory |
 | **[E]** || go UP one folder/Directory (E is up from D on a QWERTY keyboard) |
@@ -96,8 +96,8 @@ _**Folders which don't contain any images will be skipped until MMP finds a fold
 | Control | Action |
 | ------ | ------ |
 | **[T]** | show a page of thumbnails starting with the current image |
-|**Shift [&uarr;]** up arrow| increase the size of the thumbnails |
-|**Shift [&darr;]** down arrow| decrease the size of the thumbnails |
+|**Shift [&uarr;]**&nbsp;up&nbsp;arrow| increase the size of the thumbnails |
+|**Shift [&darr;]**&nbsp;down&nbsp;arrow| decrease the size of the thumbnails |
 | **[M]** | resize the window to show the maximum of **rows** which fit your screen |
 
 When showing a page of thumbnails, you can resize the window to show more thumbnails per row<br />
@@ -118,6 +118,3 @@ When showing a page of thumbnails, you can resize the window to show more thumbn
 |Ctrl-**[Spacebar]** | start (or pause) a slideshow in reverse order - will loop to last image |
 |**[/]** | increase slideshow speed by 100ms |
 |**[\\]** | decrease slideshow speed by 100ms |
-
-
-
