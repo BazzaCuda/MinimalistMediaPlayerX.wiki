@@ -45,7 +45,7 @@ You can drop back to the **Main Media Window** at any time
 
 <br />
 
-You can return to the **Image & Thumbnail Browser** or launch it at any time from the **Main Media Window**
+You can return to the **Image & Thumbnail Browser** or launch it at any time<br /> from the **Main Media Window**
 <br />
 
 | Control | Action |
@@ -58,6 +58,15 @@ You can return to the **Image & Thumbnail Browser** or launch it at any time fro
 | &nbsp; ||
 | Additional ||
 | Ctrl-**[F]**                | open your [F]ile Explorer at the current [F]older |
+
+**Window Control**
+
+| Control | Action |
+| ------ | ------ |
+| **[G]** | [G]reater window size |
+| Ctrl-**[G]** | un[G]reater window size |
+| **[H]** | Center window [H]orizontally and Vertically and re-activate _Auto_Center_
+| &nbsp; ||
 
 **Browsing Folders of Images**
 
@@ -99,8 +108,9 @@ _**Folders which don't contain any images will be skipped until MMP finds a fold
 |**Shift [&uarr;]**&nbsp;up&nbsp;arrow| increase the size of the thumbnails |
 |**Shift&nbsp;[&darr;]**&nbsp;down&nbsp;arrow| decrease the size of the thumbnails |
 | **[M]** | resize the window to show the maximum of **rows** which fit your screen |
+| left click | click on a thumbnail to view the full image |
 
-**Resizing Thumbnails**
+**Resizing the Thumbnails Page**
 
 When showing a page of thumbnails, you can resize the window to show more thumbnails per row<br />
 - you can resize either by grabbing the window border and dragging or by using **[G]** and Ctrl-**[G]**
@@ -111,6 +121,23 @@ When showing a page of thumbnails, you can resize the window to show more thumbn
 - resizing the window and redrawing the thumbnails is quicker this way
 - once you have reached the maximum number of rows (with **[M]** or **[G]**), subsequently pressing **[G]** will expand the number of columns width-ways until the maximum window size is reached
 
+**Adjust Image** (Brightness, Contrast, Gamma, Rotation, Saturation, Zoom)<br />
+[Help Page: Adjust Image](Adjust_Image)<br />
+
+**File Control** (renaming and deleting files)<br />
+[Help Page: File Control](File_Control)<br />
+
+**Panning**<br />
+[Help Page: Panning](Panning)<br />
+
+**Rotation**<br />
+[Help Page: Rotation](Rotation)<br />
+
+**Screenshots**<br />
+[Help Page: Screenshots](Screenshots)<br />
+
+**User-Defined Folders**<br />
+[Help Page: User-Defined Folders](User_Folders)<br />
 
 **Slideshow**
 
