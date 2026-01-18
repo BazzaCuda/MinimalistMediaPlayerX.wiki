@@ -1,3 +1,7 @@
+[Wiki Page: Screenshots](https://minimalistmediaplayer.com/image/screenshots)<br />
+[Help Page: Screenshots](Screenshots)<br />
+<br />
+
 | Control | Action |
 | ------- | ------ |
 | **[ESC] ape**         | exit Fullscreen mode, or exit the app if not in fullscreen mode. Also closes all popup dialog boxes and messages
