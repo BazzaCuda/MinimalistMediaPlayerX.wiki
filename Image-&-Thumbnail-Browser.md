@@ -8,12 +8,26 @@
 
 You can browse through your entire image library as thumbnails and/or full size
 
-- best practice is to set _Open Image in Browser_ and _Exit Browser = Exit MMP_
+**Best/Recommended Practice**
+
+- best practice is to set [_Open Image in Browser_ and _Exit Browser = Exit MMP_](ConfigDialog:General)
 - also set your [Playlist Filter](ConfigDialog:Playlist_Filter) to _Audio & Video_
 - this will operate **MMP** as, in effect, two applications in one
 - the **Main Media Window** will handle audio and video files - the **Image & Thumbnail Browser** will handle images
-- after running the _mmp-install.bat_ file that ships with **MMP**, opening an audio or video file from your File Explorer software will launch **MMP** into the **Main Media Window**
+- after running the _mmp-install.bat_ file that ships with **MMP**, opening an _audio_ or _video_ file from your File Explorer software will launch **MMP** into the **Main Media Window**
 - conversely, opening an _image_ file from your File Explorer software will launch **MMP** directly into the **Image & Thumbnail Browser**
+- hitting **[Escape]** to exit either of the windows will close **MMP**
+<br />
+You can drop back the **Main Media Window** at any time
+<br />
+
+| Control | Action |
+| ------- | ------ |
+| Ctrl-**[X]** | e[X]it the Image & Thumbnail Browser and drop back into the Main Media Window  |
+| click "x"    | click the standard Windows "x" in the top righthand corner - _same as above_ |
+| click Audio/Video panel | click the Audio/Video alert panel in the status bar, even when it's not lit up - _same as above_ |
+
+
 
 
 
