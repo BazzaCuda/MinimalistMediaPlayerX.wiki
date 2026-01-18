@@ -8,6 +8,12 @@
 - the status bar _also_ shows the dimensions that the image is currently being displayed at, e.g. **D: 1880 x 1200**
 - as you resize the window, the **D: ??? x ???** dimensions will change
 - if you take an **MMP** screenshot (Ctrl-**[S]**), the High Definition .png file will have the _exact_ same dimensions as shown in the **D: ???** status bar panel
+<br />
+
+- as you resize the window, you will find that the image display will compensate by adding black borders around the image
+- you can remove these by hitting **[J]** to ad[J]ust the window to match the aspect ratio of the image
+- this takes your resized _height_ of the window and ad[J]usts the _width_ so that together they now match the image's aspect ratio
+<br />
 
 Control | Action |
 | ------- | ------ |
@@ -16,7 +22,7 @@ Control | Action |
 | **[G]**               | [G]reater window size. Can be held down for rapid increase
 | Ctrl-**[G]**          | reduce, i.e. un[G]reater, the window size. Can be held down for rapid decrease
 | **[H]**               | position the window [H]orizontally (and Vertically) in the center of the screen
-| **[J]**               | ad[J]ust the window to fit the aspect ratio of the image
+| **[J]**               | ad[J]ust the window width so that the window matches the aspect ratio of the image
 | **[M]**               | [M]aximize the video to the largest allowable by the screen whilst maintaining the correct aspect ratio.<br />Very occasionally, the window might be positioned so that the bottom edge is behind the Windows taskbar. This corrects that
 | **[N]**               | mi[N]imize window to the Windows taskbar
 | Left button down      | drag the media window around the screen - this cancels [Auto-Center](Auto-Center)
