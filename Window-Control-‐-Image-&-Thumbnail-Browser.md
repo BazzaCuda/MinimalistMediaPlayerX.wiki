@@ -7,7 +7,7 @@
 - the status bar displays the dimensions of the image file itself, e.g. **800 x 600**
 - the status bar _also_ shows the dimensions that the image is currently being displayed at, e.g. **D: 1880 x 1200**
 - as you resize the window, the **D: ??? x ???** dimensions will change
-- if you take an **MMP** screenshot, the High Definition .png file will have the _exact_ same dimensions as shown in the **D: ???** status bar panel
+- if you take an **MMP** screenshot (Ctrl-**[S]**), the High Definition .png file will have the _exact_ same dimensions as shown in the **D: ???** status bar panel
 
 Control | Action |
 | ------- | ------ |
