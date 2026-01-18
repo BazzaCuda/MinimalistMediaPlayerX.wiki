@@ -20,7 +20,7 @@ The Ctrl-**[H]** Quick Help panels (available from the **Main Media Window** and
 <br />
 
 - when opened from the **Image & Thumbnail Browser** this panel will be set to "Stay On Top"
-- this is an unavoidable consequence of how the **Main Media Window** interacts with the **Image & Thumbnail Browser**
+- this is an unavoidable consequence of how the **Main Media Window** operates in the background with the **Image & Thumbnail Browser**
 <br />
 
 All of the alphabetical controls (and many of the others, too) were chosen so that there was 
