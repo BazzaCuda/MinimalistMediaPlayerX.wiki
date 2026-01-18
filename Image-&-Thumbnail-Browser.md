@@ -100,6 +100,8 @@ _**Folders which don't contain any images will be skipped until MMP finds a fold
 |**Shift&nbsp;[&darr;]**&nbsp;down&nbsp;arrow| decrease the size of the thumbnails |
 | **[M]** | resize the window to show the maximum of **rows** which fit your screen |
 
+**Resizing Thumbnails**
+
 When showing a page of thumbnails, you can resize the window to show more thumbnails per row<br />
 - you can resize either by grabbing the window border and dragging or by using **[G]** and Ctrl-**[G]**
 - this will cause **MMP** to immediately refresh the thumbnails to draw as many per row as possible, and as many columns as possible
