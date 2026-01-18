@@ -1,4 +1,6 @@
 [Wiki Page: Image & Thumbnail Browser Overview](https://minimalistmediaplayer.com/image/overview)<br />
+[Help Page: Adjust Image](Adjust_Image)<br />
+[Help Page: File Control](File_Control)<br />
 <br />
 [Config Dialog: Slideshows](ConfigDialog:Slideshows)<br />
 [Config Dialog: Repeat Delay](ConfigDialog:Repeat_Delay)<br />
@@ -22,31 +24,74 @@
 - hitting **[Escape]** to exit either of the windows will close **MMP**
 
 ------ 
-<br />
-
 With the **Image & Thumbnail Browser** you can browse through your entire image library as thumbnails and/or full size
-
 <br />
-You can drop back the **Main Media Window** at any time
+<br />
+You can drop back to the **Main Media Window** at any time
+<br />
 <br />
 
 | Control | Action |
 | ------- | ------ |
+| **[Esc]ape** | exit **MMP** |
 | Ctrl-**[X]** | e[X]it the Image & Thumbnail Browser and drop back into the Main Media Window  |
-| click "x"    | click the standard Windows "x" in the top righthand corner - _same as above_ |
+| click "**x**"    | click the standard Windows "x" in the top righthand corner - _same as above_ |
 | click Audio/Video panel | click the Audio/Video alert panel in the status bar, even when it's not lit up - _same as above_ |
 
 <br />
+
 You can return to the **Image & Thumbnail Browser** or launch it at any time from the **Main Media Window**
+<br />
 
 | Control | Action |
 | ------- | ------ |
 | Main Media Window ||
 | Ctrl-**[I]**                | on an image, open this [I]mage in the [I]mage & Thumbnail Browser |
 | **[T]**                     | on an image, open the Image & [T]humbnail Browser in Thumbnail Mode |
-| **[T]**                     | on an audio or video file, [[T]ab](Tabbing) as normal<br /> |
-| **[Y]**                     | any media file, open the Image & Thumbnail Browser in Thumbnail Mode |
+| **[T]**                     | on an audio or video file, [[T]ab](Tabbing) as normal |
+| **[Y]**                     | on any media file, open the Image & Thumbnail Browser in Thumbnail Mode |
 | &nbsp; ||
 | Additional ||
 | Ctrl-**[F]**                | open your [F]ile Explorer at the current [F]older |
+
+**Browsing Folders of Images**
+
+| Control | Action |
+| ------ | ------ |
+|**[&larr;]** left arrow | show PREVIOUS image or thumbnail page |
+|**[&rarr;]** right arrow| show NEXT image or thumbnail page |
+| &nbsp; ||
+|**[Q]** | show PREVIOUS image or thumbnail page |
+|**[W]** | [W]atch, ie.show, NEXT image or thumbnail page |
+| &nbsp; ||
+|**[ENTER]** | show NEXT image or thumbnail page |
+| &nbsp; ||
+|**[A]** | show FIRST image or thumbnail page |
+|**[HOME]** | show FIRST image or thumbnail page |
+| &nbsp; ||
+|**[Z]** | show LAST image or thumbnail page |
+|**[END]** | show LAST image or thumbnail page |
+
+**Folder Navigation**
+
+| Control | Action |
+| ------ | ------ |
+|**[&uarr;]** up arrow | go UP one folder |
+|**[&darr;]** down arrow| go DOWN one folder |
+
+**Thumbnails**
+
+| Control | Action |
+| ------ | ------ |
+|**Shift [&uarr;]** up arrow| increase the size of the thumbnails |
+|**Shift [&darr;]** down arrow| decrease the size of the thumbnails |
+
+**Slideshow**
+
+| Control | Action |
+| ------ | ------ |
+|**[Spacebar]** | start or pause a slideshow - will loop to first image |
+|Ctrl-**[Spacebar]** | start (or pause) a slideshow in reverse order - will loop to last image |
+|**[/]** | increase slideshow speed by 100ms |
+|**[\\]** | decrease slideshow speed by 100ms |
 
