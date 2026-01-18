@@ -70,3 +70,4 @@ folder12=<br />
 | **[S]** | save/move the current image to the _saved=_ folder |
 | **[F1]** to **[F12]** | move the current image to the corresponding _folder1=_, _folder2=_ folder |
 | Ctrl-**[U]** | [U]ndo any "Move" operation and move the image back to the folder you're working on<br />**MMP** maintains an unlimited undo list |
+| Ctrl-**[Z]** | _same_ - alias for Ctrl-[U] |
