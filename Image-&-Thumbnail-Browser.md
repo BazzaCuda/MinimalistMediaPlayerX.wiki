@@ -1,6 +1,7 @@
 [Wiki Page: Image & Thumbnail Browser Overview](https://minimalistmediaplayer.com/image/overview)<br />
 [Help Page: Adjust Image](Adjust_Image)<br />
 [Help Page: File Control](File_Control)<br />
+[Help Page: Window Control](Window_Control)<br />
 <br />
 [Config Dialog: Slideshows](ConfigDialog:Slideshows)<br />
 [Config Dialog: Repeat Delay](ConfigDialog:Repeat_Delay)<br />
