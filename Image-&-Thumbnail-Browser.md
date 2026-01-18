@@ -61,6 +61,15 @@ You can return to the **Image & Thumbnail Browser** or launch it at any time fro
 | Additional ||
 | Ctrl-**[F]**                | open your [F]ile Explorer at the current [F]older |
 
+**Window Control**
+
+| Control | Action |
+| ------ | ------ |
+| **[G]** | [G]reater window size |
+| Ctrl-**[G]** | un[G]reater window size |
+| **[H]** | Center window [H]orizontally and Vertically and re-activate _Auto_Center_
+| &nbsp; ||
+
 **Browsing Folders of Images**
 
 | Control | Action |
@@ -92,6 +101,15 @@ You can return to the **Image & Thumbnail Browser** or launch it at any time fro
 | ------ | ------ |
 |**Shift [&uarr;]** up arrow| increase the size of the thumbnails |
 |**Shift [&darr;]** down arrow| decrease the size of the thumbnails |
+
+**Adjust Image (Brightness, Contrast, Gamma, Pan, Rotation, Saturation, Zoom)**<br />
+[Help Page: Adjust Image](Adjust_Image)<br />
+
+**File Control (renaming and deleting files)**<br />
+[Help Page: File Control](File_Control)<br />
+
+**User-Defined Folders**<br />
+[Help Page: User-Defined Folders](User_Folders)<br />
 
 **Slideshow**
 
