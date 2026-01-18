@@ -127,6 +127,9 @@ When showing a page of thumbnails, you can resize the window to show more thumbn
 **File Control** (renaming and deleting files)<br />
 [Help Page: File Control](File_Control)<br />
 
+**Opening an Image in an External App**
+[Help Page: External Apps](External_Apps)<br />
+
 **Panning**<br />
 [Help Page: Panning](Panning)<br />
 
