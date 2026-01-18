@@ -18,7 +18,7 @@ Control | Action |
 | **[J]**               | ad[J]ust the window to fit the aspect ratio of the image
 | **[M]**               | [M]aximize the video to the largest allowable by the screen whilst maintaining the correct aspect ratio.<br />Very occasionally, the window might be positioned so that the bottom edge is behind the Windows taskbar. This corrects that
 | **[N]**               | mi[N]imize window to the Windows taskbar
-| Left button down      | drag the media window around the screen - this cancels _Auto-Center_
+| Left button down      | drag the media window around the screen - this cancels [Auto-Center](Auto-Center)
 | &nbsp; ||
 | _fine window control_ | _you can resize the displayed image to the _exact_ dimensions that you want your Ctrl-**[S]** screenshot .png file to have_  |
 | Numpad **[-]**        | reduce height by 1 pixel |
