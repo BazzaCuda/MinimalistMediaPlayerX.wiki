@@ -97,7 +97,7 @@ _**Folders which don't contain any images will be skipped until MMP finds a fold
 | ------ | ------ |
 | **[T]** | show a page of thumbnails starting with the current image |
 |**Shift [&uarr;]**&nbsp;up&nbsp;arrow| increase the size of the thumbnails |
-|**Shift [&darr;]**&nbsp;down&nbsp;arrow| decrease the size of the thumbnails |
+|**Shift&nbsp;[&darr;]**&nbsp;down&nbsp;arrow| decrease the size of the thumbnails |
 | **[M]** | resize the window to show the maximum of **rows** which fit your screen |
 
 When showing a page of thumbnails, you can resize the window to show more thumbnails per row<br />
