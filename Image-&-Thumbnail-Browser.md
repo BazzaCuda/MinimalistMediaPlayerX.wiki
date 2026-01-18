@@ -28,9 +28,11 @@
 <b>Image & Thumbnail Browser</b>
 </div>
 <br />
+
 With the **Image & Thumbnail Browser** you can browse through your entire image library as thumbnails and/or full size
 <br />
 <br />
+
 You can drop back to the **Main Media Window** at any time
 <br />
 <br />
