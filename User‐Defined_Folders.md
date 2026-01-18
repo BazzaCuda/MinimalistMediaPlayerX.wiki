@@ -2,8 +2,6 @@
 [Config Dialog: User-Defined Folders](ConfigDialog:User-Defined_Folders)<br />
 <br />
 
-Currently being edited!
-
 **User-Defined Folders for Managing your Image Library**
 
 The majority of this functionality is only available in the **Image & Thumbnail Browser**<br />
