@@ -74,11 +74,11 @@ You can return to the **Image & Thumbnail Browser** or launch it at any time fro
 
 | Control | Action |
 | ------ | ------ |
-|**[&larr;]** left arrow | show PREVIOUS image or thumbnail page |
 |**[&rarr;]** right arrow| show NEXT image or thumbnail page |
+|**[&larr;]** left arrow | show PREVIOUS image or thumbnail page |
 | &nbsp; ||
-|**[Q]** | show PREVIOUS image or thumbnail page |
 |**[W]** | [W]atch, ie.show, NEXT image or thumbnail page |
+|**[Q]** | show PREVIOUS image or thumbnail page |
 | &nbsp; ||
 |**[ENTER]** | show NEXT image or thumbnail page |
 | &nbsp; ||
