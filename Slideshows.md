@@ -35,7 +35,7 @@ The following slideshow controls are available in the **Image & Thumbnail Browse
 | **[Spacebar]**      | pause/resume slideshow |
 | Ctrl-**[Spacebar]** | switch the slideshow direction and resume the slideshow |
 | **[/]**             | speed Up by 100ms      |
-| **[\]**             | speed Dn by 100ms      |
+| **[\\]**             | speed Dn by 100ms      |
 | **[1]**             | reset speed            |
 
 - the slideshow direction is shown when you press **[Spacebar]** or Ctrl-**[Spacebar]**
