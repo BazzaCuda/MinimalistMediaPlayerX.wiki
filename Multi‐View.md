@@ -1,4 +1,5 @@
 [Wiki Page: Multi-View](https://minimalistmediaplayer.com/video/multiview)
+[Help Page: Aspect Ratio](Aspect_Ratio)<br />
 
 You can view and control any number of **MMP** instances simultaneously
 
@@ -32,6 +33,8 @@ There are two ways to launch more than one instance of **MMP**.
 2. double-click a single video file in your File Explorer to launch it in **MMP**
     - repeat with other video files
 
+Or a combination of the above: launch two, add a third and a fourth, etc
+
 **Auto-Arrange MMP Windows**
 
 You can auto-arrange up to four **MMP** windows using Ctrl-**[9]**<br /> 
@@ -42,36 +45,42 @@ _In the original incarnation of **MMP** is was 9 windows, hence the [9] key_
     - **MMP** will display them in a single row across the desktop
     - you can then arrange and resize them as you want
 
-=== Controlling Multiple Videos - Universal Controls ===
+**Controlling Multiple Videos - Universal Controls**
 
 A number of the existing controls that you use to control **MMP** video playback are **_universal_**
-  _ universal commands are sent to all running instances of **MMP**
-    Whether a command controls one video or all videos is determined by whether you have **NUMLOCK** set ON or OFF.\\
-    - your command will be sent to all running copies of **MMP**
-Or, you can use the same commands to control just one particular video.\\
-With **NUMLOCK** ON, the following commands will be sent to all **MMP** video windows.\\
+  - universal controls can be sent to all running instances of **MMP**
+  - having **[Numlock]** set ON or OFF determines whether a control affects one **MMP* window or all **MMP** windows
+  - you can of course turn **[Numlock]** OFF temporarily to control one video in isolation, if required
+
+With **NUMLOCK** ON, the following controls will be sent to all **MMP** windows
 
 | Control | Action |
 | ------ | ------ |
-|**[Spacebar]** | Pause / Play. //You can right-click a video to pause/play an individual window//|
-|**[TAB]** | Tab forwards 1 second. plus **Shift** = 2 seconds|
-|**Ctrl [TAB]** | Tab backwards 1 second. plus **Shift** = 2 seconds|
-|**[T]** | Tab forwards 1/100th the duration of the video|
-|**Ctrl [T]** | Tab backwards 1/100th the duration of the video|
-|**CAPS LOCK ON + [T]** | Tab forwards 1/200th the duration of the video|
-|**CAPS LOCK ON + CTRL [T]** | Tab backwards 1/200th the duration of the video|
-|**Shift [T]** | Tab forwards 1/50th the duration of the video|
-|**Ctrl Shift [T]** | Tab backwards 1/50th the duration of the video|
-|**[#]** | Display the playlist caption and file's # in the playlist|
-|**[C]** | toggle the timestamp caption show/hide|
-|**Ctrl [C]** | toggle video metadata and timestamp caption show/hide|
-|**[E]** | [E]ars. mute/unmute - the volume of an individual window can still be controlled using the up **[(u)]** / down **[(d)]** arrow keys or the mouse wheel |
-|**Ctrl [E]** | toggle the **Audio & Video Timeline Editor** opened or closed in each **MMP** window |
-|**[G]** | [G]reater window size|
-|**Ctrl [G]** | un[G]reater (i.e. smaller) window size|
-|**Ctrl [R]** | toggle infinite [R]epeat on and off |
-|**[S]** | re[S]tart video / [S]tartover|
-|**[V]** | sync all [V]ideos to the same timestamp //e.g. click on one window's progress bar to set its timestamp position, then press **[V]** to sync all the other videos to the same timestamp//|
+| **[Spacebar]** | pause / resume<br />_you can right-click a video to pause/resume an individual window_|
+| **[E]** | [E]ars: mute / unmute<br />the volume of an individual window can still be controlled independently using the up **[&uarr;]** / down **[&darr;]** arrow keys or the mouse wheel |
+| &nbsp; ||
+| Tabbing ||
+| **[TAB]** | Tab forwards 1 second. plus **Shift** = 2 seconds|
+| Ctrl-**[TAB]** | Tab backwards 1 second. plus **Shift** = 2 seconds|
+| **[T]** | Tab forwards 1/100th the duration of the video|
+| Ctrl-**[T]** | Tab backwards 1/100th the duration of the video|
+| CAPS LOCK ON - **[T]** | Tab forwards 1/200th the duration of the video|
+| CAPS LOCK ON - Ctrl-**[T]** | Tab backwards 1/200th the duration of the video|
+| **Shift [T]** | Tab forwards 1/50th the duration of the video|
+| Ctrl-Shift-**[T]** | Tab backwards 1/50th the duration of the video|
+| &nbsp; ||
+| Captions ||
+| **[#]** | Ddsplay the playlist caption and file's # in the playlist|
+| **[C]** | toggle the timestamp caption show/hide|
+| Ctrl-**[C]** | toggle video metadata and timestamp caption show/hide|
+mouse wheel |
+| Ctrl-**[E]** | toggle the **Audio & Video Timeline Editor** opened or closed in each **MMP** window |
+| **[G]** | [G]reater window size|
+| Ctrl-**[G]** | un[G]reater (i.e. smaller) window size|
+| Ctrl-**[R]** | toggle infinite [R]epeat on and off |
+| **[S]** | re[S]tart video / [S]tartover / re[S]et to the beginning  |
+| **[`]** (back tick) | _same_ |
+| **[V]** | sync all [V]ideos to the same timestamp _e.g. click on one window's progress bar to set its timestamp position, then press **[V]** to sync all the other videos to the same timestamp_ |
 
 The following commands are always sent to all **MMP** windows, regardless of whether **NUMLOCK** is ON or OFF
 | Control | Action |
