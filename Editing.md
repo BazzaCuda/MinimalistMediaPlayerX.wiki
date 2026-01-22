@@ -62,5 +62,7 @@ N.B. **_All other controls operate on the **Main Media Window** as normal_**
 | Ctrl-**[S]**                | toggle [S]kip excluded segments during playback |
 | Shift-**[S]**               | [S]kip to the next segment |
 | Ctrl-Shift-**[S]**          | [S]kip to the previous segment |
+| &nbsp; ||
+| Export Button Operation ||
 | **Ctrl**                    | change the Export button to Join after a manual adjustment to the .seg file and/or the .segnn exported segment files, to bypass the Export stage |
 | **Ctrl-Shift**              | change the Export button to Copy after export errors, to work on an FFmpeg-copied duplicate of the original file |
