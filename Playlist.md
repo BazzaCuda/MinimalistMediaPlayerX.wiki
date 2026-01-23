@@ -18,13 +18,16 @@ the new playlist will only contain files that match your filter
 - set the filter to Audio, Video or Audio & Video
 - set "Open Image in Browser" and "Exit Browser = Exit MMP"
 
-NB: _With the filter format set to Image, Ctrl-[P]laylist Filter on/off is now the same as [Spacebar] slideshow on/off_<br />
-_For audio and video formats, Ctrl-[P] in the **Main Media Window** is now redundant because the Main Media Window playlist will always match your filter_
+Note:<br />
+_With the filter format set to Image, Ctrl-[P]laylist Filter on/off is now the same as [Spacebar] slideshow on/off_
+<br />
+<br />
+_For audio and video formats, Ctrl-[P] in the **Main Media Window** is now redundant because the Main Media Window playlist will always match your Playlist Filter_
 
 <br />
 <br />
 
-**When navigating to another folder MMP will search for the next folder on the drive that contains media files that match your Playlist Filter**
+**When navigating to another folder, MMP will search for the next folder on the drive that contains media files that match your Playlist Filter**
 <br />
 <br />
 
