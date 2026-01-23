@@ -8,9 +8,15 @@ From the _External Apps_ tab of the Ctrl-**[\\]** Config Dialog you can define u
 - **MMP** has no inherent knowledge of any of the apps or their purpose or suitability to the current media file
 - consequently, as far as **MMP** is concerned, you can quite legitimately send a video to Photoshop. Photoshop will complain; **MMP** won't
 
-Control | Action
-------- | ------
-**[F10]**  | launch external app passing the current media file as a parameter
-**[F11]**  | _same_
-**[F12]**  | _same_
+| Control | Action |
+| ------- | ------ |
+| Main Media Window ||
+| **[F10]**  | launch external app passing the current media file as a parameter |
+| **[F11]**  | _same_ |
+| **[F12]**  | _same_ |
+| &nbsp; ||
+| Image & Thumbnail Browser ||
+| Ctrl-**[F10]**  | launch external app passing the current media file as a parameter |
+| Ctrl-**[F11]**  | _same_ |
+| Ctrl-**[F12]**  | _same_ |
 
