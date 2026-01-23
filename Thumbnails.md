@@ -9,6 +9,7 @@ When viewing an image in the **Image & Thumbnail Browser**, you can switch to [*
 - you can browse through pages of thumbnails the same way you browse through individual images
 - you can navigate up and down to other folders on the same drive
 - in the Image & Thumbnail Browser, the four arrow keys are very powerful, whether in Image Mode or Thumbnail Mode
+- you can browse through an entire drive with just the arrow keys, automatically skipping folders which don't contain images
 <br />
 <br />
 
