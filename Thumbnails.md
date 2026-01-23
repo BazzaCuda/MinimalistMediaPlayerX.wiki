@@ -4,7 +4,7 @@
 <br />
 
 When viewing an image in the **Image & Thumbnail Browser**, you can switch to [**T**]humbnail mode
-- a page of thumbnails will be displayed starting with the image you were viewing*<br />_(* assuming there are enough to fill more than one page, otherwise the one page of thumbnails will contain all the images in the current folder)_
+- a page of thumbnails will be displayed starting with the image you were viewing*<br />_(* assuming there are enough thumbnails to fill more than one page, otherwise the one page of thumbnails will contain all the images in the current folder)_
 - left-click on any thumbnail to view the full size image
 - you can browse through pages of thumbnails the same way you browse through individual images
 - you can navigate up and down to other folders on the same drive
