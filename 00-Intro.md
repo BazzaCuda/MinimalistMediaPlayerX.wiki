@@ -1,4 +1,4 @@
-_To close this help panel, either hit **[Escape]** or use Ctrl-Shift-**[H]** again_
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;_To close this help panel, either hit **[Escape]** or use Ctrl-Shift-**[H]** again_
 <br />
 <br />
 [Help Page: Best Practice](Image_Browser)<br />
