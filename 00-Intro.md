@@ -35,6 +35,7 @@ All of the alphabetical controls (and many of the others, too) were chosen so th
     - for example, the natural inclination when watching a video to want the mouse wheel to alter the volume up and down
 <br />
 <br />
+
   - this was [and is] a concerted effort to make all the controls as straight-forward to remember as possible
   - the ability for users to define custom keyboard overrides is in the development pipeline for **MMP**
 <br />
