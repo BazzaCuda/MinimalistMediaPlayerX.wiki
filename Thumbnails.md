@@ -75,7 +75,7 @@ When showing a page of thumbnails, you can resize the window to show more thumbn
 - because of this redrawing, it is preferable to not resize by dragging the window border
 - **[G]** will recalculate the window size required to accommodate another column and another row of thumbnails
 - Ctrl-**[G]** will recalculate the window size required to reduce the display by one column and one row of thumbnails
-- resizing the window and redrawing the thumbnails is quicker this way
+- resizing the window and redrawing the thumbnails is quicker using **[G]** and Ctrl-**[G]**
 - once you have reached the maximum number of rows (with **[M]** or **[G]**), subsequently pressing **[G]** will expand the number of columns width-ways until the maximum window size is reached
 
 **Auto-Center**<br />
