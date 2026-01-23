@@ -28,7 +28,7 @@ _For audio and video formats, Ctrl-[P] in the **Main Media Window** is now redun
 <br />
 
 **When navigating to another folder, MMP will search for the next folder on the drive that contains media files that match your Playlist Filter**
-- this is the case regardless of the direction in which you navigate, up or down, in your drive's folder structure
+- this is regardless of the direction in which you navigate, up or down, in your drive's folder structure
 <br />
 <br />
 
