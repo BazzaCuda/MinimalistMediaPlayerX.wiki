@@ -15,7 +15,7 @@ the new playlist will only contain files that match your filter
 - you view this playlist by switching to the [**T**]humbnail view of the current folder
 
 \* [Best Practice](Image_Browser) is to 
-- set the filter to Audio, Video or Audio & Video
+- set the Playlist Filter to Audio, Video or Audio & Video
 - set "Open Image in Browser" and "Exit Browser = Exit MMP"
 
 Note:<br />
