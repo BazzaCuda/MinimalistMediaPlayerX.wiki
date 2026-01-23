@@ -22,6 +22,16 @@ When exporting your edited audio or video file from the **Audio & Video Timeline
 - the Ctrl-Shift-[**C**]leanup process will not delete any "cover.jpg" files in the current folder
 - as this is the standard filename for audio cover art, it cannot assume that every "cover.jpg" file it finds was created by **MMP**
 
+In the **Audio & Video Timeline Editor** you can turn on chapter display just while you're editing but not have the chapters written to the exported file
+- this is dependent on three new settings in the _**MinimalistMediaPlayer.conf**_ file
+    - chaptersShow=yes | no
+    - chaptersAudioWrite=yes | no
+    - chaptersVideoWrite=yes | no
+<br />
+These are the default settings
+<br />
+<br />
+
 **TroubleShooting**
 
 FFmpeg is a very robust application and is able to process practically any media file
