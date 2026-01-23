@@ -32,7 +32,7 @@ Viewing images in the **Main Media Window** and in the **Image & Thumbnail Brows
 **Image & Thumbnail Browser**
 - using the mouse, you can resize both the width and height of the window
 - resizing can be done much quicker using **[G]** and Ctrl-**[G]** (_see the table below_)
-- using **G** / Ctrl-**[G]** is recommended when resizing pages of Thumbnails
+- using **G** / Ctrl-**[G]** is recommended when resizing Thumbnail pages
 
 
 
@@ -40,7 +40,9 @@ Viewing images in the **Main Media Window** and in the **Image & Thumbnail Brows
 | ------- | ------ |
 | **[G]**               | [G]reater window size. Can be held down for rapid increase. Auto-Center stays ON |
 | Ctrl-**[G]**          | reduce, i.e. un[G]reater, the window size. Can be held down for rapid decrease. Auto-Center stays ON |
-| **[J]**               | ad[J]ust the window's Aspect Ratio to match the image's Aspect Ratio
+| **[H]**               | center the window [H]orizontally _(and vertically)_. Auto-Center is turned ON |
+| **[J]**               | ad[J]ust the window's Aspect Ratio to match the image's Aspect Ratio |
+| **[M]**               | [M]aximize the window to the screen's height while maintaining the correct Aspect Ratio for width. Auto-Center is turned ON |
 | **Left click** the window and hold | the window can be dragged/repositioned. Auto-Center is turned OFF |
 | **Left double-click** the window   | toggle fullscreen mode |
 | grab bottom edge and drag          | resize the window. Auto-Center is turned OFF |
