@@ -28,7 +28,11 @@ In the **Audio & Video Timeline Editor** you can turn on chapter display just wh
     - chaptersAudioWrite=yes | no
     - chaptersVideoWrite=yes | no
 <br />
-These are the default settings
+
+- The default settings are
+    - chaptersShow=yes
+    - chaptersAudioWrite=no
+    - chaptersVideoWrite=no
 <br />
 <br />
 
