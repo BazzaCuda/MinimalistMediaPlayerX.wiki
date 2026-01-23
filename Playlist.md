@@ -19,7 +19,7 @@ the new playlist will only contain files that match your filter
 - set "Open Image in Browser" and "Exit Browser = Exit MMP"
 
 Note:<br />
-_With the filter format set to Image, Ctrl-[P]laylist Filter on/off is now the same as [Spacebar] slideshow on/off_
+_With the Playlist Filter format set to Image, Ctrl-[P]laylist Filter on/off is now the same as [Spacebar] slideshow on/off_
 <br />
 <br />
 _For audio and video formats, Ctrl-[P] in the **Main Media Window** is now redundant because the Main Media Window playlist will always match your Playlist Filter_
