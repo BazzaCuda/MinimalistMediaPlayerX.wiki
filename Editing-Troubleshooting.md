@@ -31,7 +31,7 @@ Letting FFmpeg make its own copy of a media file
 - if the media file was playing, the copy will continue at the exact same point
 - if you had the media file muted while you were editing, the copy will be muted too
 - quite often with this category of FFmpeg problem, you can immediately click the Export button and your export will succeed
-- occasionally, FFmpeg seems to have a problem creating .m4v files. For this reason **MMP** will also copy a .m4v file to a .mp4 file
+- occasionally, FFmpeg seems to have a problem creating .m4v files. For this reason **MMP** will always copy a .m4v file to a .mp4 file
 
 **Joining Existing .Segnn. Files**
 
