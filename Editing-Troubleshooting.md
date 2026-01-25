@@ -2,6 +2,8 @@
 [Wiki Page: Video Editing Example](https://minimalistmediaplayer.com/video/editingexample)<br />
 [Wiki Page: 4-Key Edits](https://minimalistmediaplayer.com/video/fourkeyedits)<br />
 [Help Page: Main Editing Topic](Editing)<br />
+[Help Page: Editing Audio](Editing_Audio)<br />
+[Help Page: Editing Chapters](Editing_Chapters)<br />
 [Help Page: Keyframes](Keyframes)<br />
 <br />
 [Config Dialog: Keyframes](ConfigDialog:Keyframes)<br />
@@ -53,6 +55,6 @@ You can certainly edit and export excerpts of .flac audio files but you will lik
 - **MMP** deliberately doesn't support re-encoding of audio and video files
 - this is what makes editing and exporting of editing files so quick; it is basically a copy/paste operation
 - the option to re-encode files might be considered if there is enough demand for it
-<br />                                        
-<br />                                        
+<br />
+<br />
 
