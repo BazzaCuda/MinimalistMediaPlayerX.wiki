@@ -3,6 +3,8 @@
 [Wiki Page: 4-Key Edits](https://minimalistmediaplayer.com/video/fourkeyedits)<br />
 [Help Page: Main Editing Topic](Editing)<br />
 [Help Page: Keyframes](Keyframes)<br />
+[Help Page: Editing Chapters](Editing_Chapters)<br />
+[Help Page: Editing Troubleshooting](Editing_Troubeshooting)<br />
 <br />
 [Config Dialog: Keyframes](ConfigDialog:Keyframes)<br />
 <br />
