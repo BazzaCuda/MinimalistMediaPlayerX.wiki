@@ -42,7 +42,7 @@ Occasionally, simply copying the source file does not resolve the problem and yo
 - if the problem is with an individual segment, you may be able to correct the problem and re-export a segment yourself
 - the .log file can be very handy for seeing the **FFmpeg** commands that **MMP** ran to export each segment and then concatenate them
 - if you are able to correct the .segnn. file for a segment you can instruct **MMP** to only perform the final **Join** stage
-- in this case you can hold a **[Ctrl]** while hovering your mouse over the Export button
+- in this case you can hold down a **[Ctrl]** key while hovering your mouse over the Export button
 - the Export button will change to **Join**
 - when you click the **Join** button, **MMP** will not re-export your segments and will leave your manual corrections as they are
 - the export process will jump straight to the Join/Concatenate stage which joins all the files listed in the .seg file
