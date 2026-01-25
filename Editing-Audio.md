@@ -16,6 +16,7 @@
 
 
 **.flac Lossless Audio Files**
+
 You can certainly edit and export excerpts of .flac audio files but you will likely find that the _reported_ duration of every exported segment and the final exported file is the same as the duration of the original file, even though the _actual_ duration isn't
 - this is because FFmpeg will only rewrite the .flac header if you re-encode the audio stream
 - **MMP** deliberately doesn't support re-encoding of audio and video files
