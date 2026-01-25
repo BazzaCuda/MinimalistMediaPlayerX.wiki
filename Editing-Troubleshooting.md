@@ -40,7 +40,7 @@ Occasionally, simply copying the source file does not resolve the problem and yo
 - a Windows Console will open so you can watch FFmpeg try to export the segment
 - the progress dialog will wait until you close the console window before proceeding with the export
 - if the problem is with an individual segment, you may be able to correct the problem and re-export a segment yourself
-- the .log file can be very handy for seeing the **FFmpeg** command that **MMP** ran to export each segment
+- the .log file can be very handy for seeing the **FFmpeg** commands that **MMP** ran to export each segment and then concatenate them
 - if you are able to correct the .segnn. file for a segment you can instruct **MMP** to only perform the final **Join** stage
 - in this case you can hold a **[Ctrl]** while hovering your mouse over the Export button
 - the Export button will change to **Join**
