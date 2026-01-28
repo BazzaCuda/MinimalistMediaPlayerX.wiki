@@ -21,7 +21,8 @@
 - for general editing purposes, the "rough cut" approach is often enough
 - for videos, if you want to be more specific about where an included segment starts, you should use Keyframes
 - the vertical cursor coincides with the currently viewed position of the video file (or the audio file being listened to)
-- a segment will always contain at least the audio/video content you require, give or take a few frames - keyframes are not a factor in where segments end
+- a segment will always contain at least the audio/video content you require, give or take a few frames
+- keyframes are not a factor in where segments end
 <br />
 <br />
 
