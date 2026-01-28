@@ -5,7 +5,7 @@
 
 The **Main Media Window** can be resized using either keyboard controls or the mouse
 
-- as you resize the window, the new dimensions will be displayed in the Notification Area (bottom right corner)
+- as you resize the window, the new dimensions will be displayed in the [Notification Area](Notification_Area)
 - if you take an **MMP** screenshot, the High Definition .png file will have the same dimensions as the window*
 
 * actually, the height will have one pixel extra - in the Image & Thumbnail Browser both width and height will be exact
