@@ -9,6 +9,8 @@
 [Config Dialog: Keyframes](ConfigDialog:Keyframes)<br />
 <br />
 
+**Editing Audio & Video**
+
 **MMP** provides excellent audio and video editing facilities<br />
 - for the user, editing is really fast and non-fiddly
 - you can edit and export the finished product without even stopping playback!
