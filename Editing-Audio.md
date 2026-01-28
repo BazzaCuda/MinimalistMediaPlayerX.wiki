@@ -36,7 +36,7 @@ FFmpeg's production of audio files is a little more involved than its handling o
 **Cover Art**
 - if your audio file contains Cover Art in the form of an image attachment, this will be copied to your exported audio file
 - the image is extracted first to a "cover.jpg" file
-- the individual exported segments will not contain the cover art image
+- the individual exported segments will not contain the Cover Art image
 - the Cover Art will be re-attached during the final export stage
 - if the folder already contains a "cover.jpg" file, **MMP** will _not_ overwrite it
 - if the existing "cover.jpg" is not what you want, you should copy the audio file to a different folder and edit it there
