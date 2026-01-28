@@ -36,7 +36,7 @@ In **MMP** this is called _tabbing_
 | ------- | ------ |
 | [Ctrl] and mouse | hold down a Ctrl key and move your mouse along the progress bar<br />**MMP** will rapidly "scrub"/"jog" backwards and forwards through your audio or video file |
 | &nbsp; ||
-| Audio & Video Timeline Editor | [Editing](Editing) |
+| Audio & Video Timeline Editor | [Editing Audio & Video](Editing_Audio_&_Video) |
 | vertical cursor | grab the vertical cursor and drag it along the Timeline<br />**MMP** will rapidly "scrub"/"jog" backwards and forwards through your audio or video file |
 
 <div align="center">
