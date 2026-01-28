@@ -47,7 +47,7 @@ FFmpeg's production of audio files is a little more involved than its handling o
 - if the audio file does _not_ contain Cover Art in the form of an image attachment, you can add it
 - simply have any "cover.jpg" file in the same folder as your edited audio file
 - the Cover Art image will be attached during the final stage of the export
-- if you don't want your audio file to have Cover Art, copy it to a different folder and edit it there
+- if you don't want add Cover Art, just ensure that you're editing the file in a folder that doesn't already contain a "cover.jpg" file
 
 **.flac Lossless Audio Files**
 
