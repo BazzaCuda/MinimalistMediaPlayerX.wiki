@@ -3,7 +3,7 @@
 [Help Page: Auto-Center](Auto-Center)<br />
 <br />
 
-You can resize the window so that the image is displayed at the exact dimensions you require
+You can resize the **Image & Thumbnail Browser** window so that the image is displayed at the exact dimensions you require
 
 - as you resize the window, the new dimensions will be displayed in the status bar
 - the status bar displays the dimensions of the image file itself, e.g. **800 x 600**
