@@ -38,7 +38,7 @@ FFmpeg's production of audio files is a little more involved than its handling o
 - the image is extracted first to a "cover.jpg" file
 - the individual exported segments will not contain the Cover Art image
 - the Cover Art will be re-attached during the final export stage
-- if the folder already contains a "cover.jpg" file, **MMP** will _not_ overwrite it
+- if the folder already contains a "cover.jpg" file, **MMP** will **_not_** overwrite it
 - if the existing "cover.jpg" is not what you want, you should copy the audio file to a different folder and edit it there
 - any "cover.jpg" file that exists in the folder during the final export stage will be attached to the exported audio file
 - consequently, you can replace the audio file's current Cover Art image with a new one
