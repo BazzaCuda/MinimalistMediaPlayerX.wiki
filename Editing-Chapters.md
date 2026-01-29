@@ -34,4 +34,3 @@ In the **Audio & Video Timeline Editor** you can turn on chapter display just wh
     - chaptersVideoWrite=no
 <br />
 <br />
-
