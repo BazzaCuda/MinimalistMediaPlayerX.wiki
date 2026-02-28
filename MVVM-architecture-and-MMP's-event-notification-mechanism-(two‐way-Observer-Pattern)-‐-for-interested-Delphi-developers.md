@@ -137,7 +137,7 @@ There are two types of notice:
 1. Application-wide notices which subscribed objects filter in order to respond only to those they're interested in.
 2. Object-specific notices which an object can subscribe to, to receive information direct from a particular class object.
 
-The way objects react to certain event notices is very reminiscent of the Windows messaging system, e.g. WM_MOUSEMOVE and the way Delphi programs can choose to respond to such a message or ignore it. In fact, the Windows messaging system was a direct influence on the writing of `MMP`'s event notices.
+The way objects react to certain event notices is very reminiscent of the Windows messaging system, e.g. WM_MOUSEMOVE and the way Delphi programs can choose to respond to such a message or ignore it. In fact, the Windows messaging system was a direct influence on the writing of `MMP`'s event notices. However, the major difference is that `MMP`'s event notification mechanism is synchronous rather than asynchronous (think SendMessage rather than PostMessage); consequently, after issuing a notification, the next line of code can be confident that, all other things being equal, an object should have responded to the notification in the same way that any other method "reacts" when you call it to carry out an action or provide data.
 
 ### Specific Examples
 It's probably easier to give some specific examples at this point.
