@@ -304,7 +304,7 @@ begin
   inherited;
 end;
 ```
-My advice, as a general principle, would be to always store the `ISubscriber` instances created by each call to newSubscriber and to deliberately unsubscribe in .Destroy() or sooner. This prevents any subscribed object from trying to respond to a notification while it's in the process of being freed, and for it to try to call code when the SELF reference is no longer valid, as this will likely cause elusive access violations.
+My advice, as a general principle, would be to always store the `ISubscriber` instances created by each call to newSubscriber and to deliberately unsubscribe in .Destroy() or sooner. This prevents any subscribed object from trying to respond to a notification while it's in the process of being freed, and for it to then still try to call any of its code when the SELF reference is no longer valid, as this will likely cause elusive access violations.
 
 ### Interface Rejig
 Now that we fully understand our two-way Observer Pattern, it's time to slightly modify the interfaces in keeping with common OOP practices, common applications of the Observer Pattern, and a possibly unwritten rule about interfaces.
